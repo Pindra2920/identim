@@ -1,0 +1,165 @@
+<div class="shipping-header-pdp-social">
+<div class="ed-social-proof-banner">
+<div class="container-bg" style="background:{{ section.settings.social_proof_background }}">
+<div class="Wearing__Wrapper-sc-kxytb2-0 eRxizD">
+    <div class="Wearing__Avatars-sc-kxytb2-1 fXzBFz">
+        <div class="Wearing__Avatar-sc-kxytb2-2 eOwbSc">
+            <span class="image__cirlce">
+              <img src=" {{ section.settings.social_proof_image_1 | img_url }}">
+            </span>
+        </div>
+        <div class="Wearing__Avatar-sc-kxytb2-2 eOwbSc">
+            <span class="image__cirlce">
+             <img src="{{ section.settings.social_proof_image_2 | img_url }}">
+            </span>
+        </div>
+    </div>
+    <span class="Typo__Span-sc-zggg7h-0 Wearing__Label-sc-kxytb2-3 btIBWJ iABqZZ">
+        <span class="Wearing__Name-sc-kxytb2-4 gziXoO" style="color: {{ section.settings.social_proof_text }}">
+            {{ section.settings.ppl_social_proof }}<span class="checker">{% if section.settings.check %}{% render 'check-icon' %}{% endif %}</span>
+        </span>
+        <span class="social_proof_text" style="color: {{ section.settings.social_proof_text }}; {% if section.settings.enable_text_bold %} font-weight: 500;{% endif %}">{{ section.settings.text_social_proof }}</span>
+    </span>
+</div>
+</div>
+</div>
+</div>
+
+    <style>
+  
+.ed-social-proof-banner .eRxizD {
+  display: flex;
+  -webkit-box-align: center;
+  align-items: center;
+}
+.ed-social-proof-banner .fXzBFz {
+  display: inline-flex;
+  -webkit-box-align: center;
+  align-items: center;
+  margin-right: 8px;
+}
+.ed-social-proof-banner .eOwbSc {
+  overflow: hidden;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  min-width: 24px;
+  background: rgb(239, 239, 239);
+}
+.ed-social-proof-banner .eOwbSc:not(:first-child) {
+  margin-left: -4px;
+}
+.ed-social-proof-banner .eOwbSc .image__cirlce {
+  box-sizing: border-box;
+  display: block;
+  overflow: hidden;
+  width: initial;
+  height: initial;
+  background: none;
+  opacity: 1;
+  border: 0px;
+  margin: 0px;
+  padding: 0px;
+  position: absolute;
+  inset: 0px;
+}
+.ed-social-proof-banner .eOwbSc .image__cirlce img {
+  position: absolute;
+  inset: 0px;
+  box-sizing: border-box;
+  padding: 0px;
+  border: none;
+  margin: auto;
+  display: block;
+  width: 0px;
+  height: 0px;
+  min-width: 100%;
+  max-width: 100%;
+  min-height: 100%;
+  max-height: 100%;
+  object-fit: cover;
+}
+.ed-social-proof-banner .iABqZZ {
+  font-size: 12px;
+  line-height: 12px;
+  letter-spacing: -0.2px;
+  color: rgb(128, 128, 128);
+}
+.ed-social-proof-banner .btIBWJ {
+  font-weight: 400;
+  font-size: 12px;
+  color: rgb(0, 0, 0);
+  display: inline-block;
+}
+.ed-social-proof-banner .gziXoO {
+  display: inline-flex;
+  -webkit-box-align: center;
+  align-items: center;
+  font-weight: 500;
+  font-weight: 400;
+  line-height: normal;
+  color: rgb(74, 71, 84);
+}
+@media only screen and (min-width: 1000px) {
+  .ed-social-proof-banner .gziXoO {
+    font-family: 'Futura' !Important;
+    font-size: 14px;
+    font-weight: bold;
+  }
+}
+@media only screen and (max-width: 999px) {
+  .ed-social-proof-banner .gziXoO {
+    font-family: 'Futura' !Important;
+    font-size: 12px;
+    font-weight: bold;
+  }
+}
+
+@media only screen and (max-width: 999px) {
+.ed-social-proof-banner .social_proof_text {
+  color: rgb(74, 71, 84);
+  font-size: 12px;
+}
+  }
+      
+@media only screen and (min-width: 1000px) {
+  .ed-social-proof-banner .social_proof_text {
+    font-size: 14px;
+  }
+}
+.ed-social-proof-banner .social_proof_icon {
+  margin-left: 5px;
+}
+
+.ed-social-proof-banner-cart {
+  margin: 0;
+  padding-left: var(--container-gutter);
+  padding-right: var(--container-gutter);
+}
+
+.ed-social-proof-banner-main-cart {
+  margin-bottom: 0;
+  padding-left: var(--container-gutter);
+  padding-right: var(--container-gutter);
+}
+
+.Wearing__Wrapper-sc-kxytb2-0 {
+  padding: 3%;
+}
+
+@media only screen and (min-width: 568px) {
+  .Wearing__Wrapper-sc-kxytb2-0 {
+    padding: 3%;
+  }
+}
+
+.checker {
+  margin-left: 4px;
+}
+
+.shipping-header-pdp-social {
+  margin-bottom: 17px;
+}
+
+</style>

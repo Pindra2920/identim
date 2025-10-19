@@ -1,0 +1,33 @@
+{% assign current_variant = product.selected_or_first_available_variant %}
+
+<div class="grid-product__upsell{% if popover_id %} has-addcart{% endif %}">
+  <div class="grid-product__image">
+    {% if has_variant %}
+      {%- assign preview_image = current_variant.featured_image -%}
+    {% else %}
+      {%- assign preview_image = product.featured_media.preview_image -%}
+    {% endif %}
+    
+    <img class="lazyload" src="{{ preview_image | img_url: '200x' }}" alt="{{ preview_image.alt | escape }}">
+  </div>
+  {%- if product.metafields.my_fields.produktmaterial_ != blank -%}
+    <div class="grid-product__material" style="background-color:{{ settings.background_material_banner }};">
+      {{- product.metafields.my_fields.produktmaterial_ -}}
+    </div>
+  {%- endif -%}
+  <div class="grid-product__content">                      
+    <div class="grid-product__title grid-product__title--{{ settings.type_product_style }}">{{ product.title }}</div>
+    <div class="ruk_rating_snippet" data-reviewsio-sku="{{ product.handle }};{{ product.variants | map:'sku' | join: ';' }};{{ product.variants | map: 'id' | join: ';' }}"></div>
+    <div class="grid-product__price">
+      {%- if current_variant.compare_at_price > current_variant.price -%}
+        <span class="compare-price">{{ current_variant.compare_at_price | money }}</span>
+      {%- endif -%}
+      <span class="original-price{% if current_variant.compare_at_price > current_variant.price %} on-sale{% endif %}">{{ current_variant.price | money }}</span>
+    </div>
+  </div>
+  {% if popover_id %}
+    <div class="grid-product__addcart-btn upsell-product-addcart-btn" data-product-id="{{ popover_id }}">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M5.96905 6.625L5.30205 3.625H3.37305" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path fill-rule="evenodd" clip-rule="evenodd" d="M7.73124 14.835L5.96924 6.625H18.6272C19.2642 6.625 19.7382 7.212 19.6052 7.835L18.1032 14.835C18.0042 15.296 17.5972 15.625 17.1252 15.625H8.70824C8.23724 15.625 7.83024 15.296 7.73124 14.835Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M17.4648 19.25C17.2578 19.25 17.0898 19.418 17.0918 19.625C17.0918 19.832 17.2598 20 17.4668 20C17.6738 20 17.8418 19.832 17.8418 19.625C17.8408 19.418 17.6728 19.25 17.4648 19.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.85593 19.25C8.64893 19.25 8.48093 19.418 8.48293 19.625C8.48193 19.832 8.64993 20 8.85693 20C9.06393 20 9.23193 19.832 9.23193 19.625C9.23193 19.418 9.06393 19.25 8.85593 19.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+  {% endif %}
+</div>

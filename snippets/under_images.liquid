@@ -1,0 +1,86 @@
+
+{% comment %}
+<div class="under_images">
+  {% for block in section.blocks %}
+  <div class="under_images_wrap">
+    <div class="under_imagesP_content">
+      <img src="{{ block.settings.undre_img | img_url : '10x100' }}">
+      <p>{{block.settings.under_text}}</p>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% endcomment %}
+
+{% comment %}<style>{% endcomment %}
+  {% style %}
+  	.parent_flex {
+      display: flex;
+      flex-direction: column;
+    }
+    .parent_flex *{
+      font-size: 12px;
+    }
+    .child_flex.item {
+      display: flex;
+      align-items: center;
+      margin: 5px 0;
+    }
+	.child_flex.item svg {
+      width: 35px;
+      height: 35px;
+      fill: transparent;
+      margin-right: 10px;
+    }
+	.child_flex.item svg g {
+      stroke: #000;
+    }
+	.child_flex.item h4 {
+      margin: 0;
+    }
+  {% endstyle %}
+{% comment %}<style>{% endcomment %}
+
+<div class="" hidden1>
+    <div class="">
+      <div class="parent_flex icon_large">
+        <div class="item child_flex">
+          <div class="child_flex_item">
+			{% render 'icons' with 'shipment' %}
+          </div>
+          <div class="child_flex_item">
+            <h4>KOSTENLOSER VERSAND & RÜCKVERSAND</h4>
+            <p>Wir versenden alle Pakete kostenlos innerhalb von 24h mit Trackingnummer. Falls Dir Dein Schmuck nicht gefällt, kannst Du sie auch wieder kostenlos zurücksenden!</p>
+          </div>
+        </div>
+        <div class="item child_flex">
+          <div class="child_flex_item">
+			{% render 'icons' with 'support-headphones' %}
+          </div>
+          <div class="child_flex_item">
+            <h4>TOP SERVICE</h4>
+            <p>Ob Telefonisch, per E-Mail oder Whatsapp. Gerne stehen wir Dir für jegliche Fragen zur Verfügung.</p>
+          </div>
+        </div>
+        <div class="item child_flex">
+          <div class="child_flex_item">
+          	{% render 'icons' with 'rating' %}
+          </div>
+          <div class="child_flex_item">
+            <h4>"HANDMADE" MIT LEIDENSCHAFT</h4>
+            <p>Jedes unserer Produkte wird mit viel Leidenschaft und Können gefertigt. Es werden lediglich die besten Materialien verwendet.</p>
+          </div>
+        </div>
+		<div class="item child_flex">
+          <div class="child_flex_item">
+          	{% render 'icons' with 'payment' %}
+          </div>
+          <div class="child_flex_item">
+            <h4>EINFACH, SICHER & SCHNELL BEZAHLEN</h4>
+            <p>Bei uns kannst Du mit vielen Zahlungsmöglichkeiten bezahlen. Egal ob Paypal, AmazonPay oder Klarna. Bei uns ist alles möglich.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+</div>
+

@@ -1,0 +1,79 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "custom_css": [],
+      "settings": {}
+    },
+    "featured_video_pEJ4Tg": {
+      "type": "featured-video",
+      "custom_css": [
+        "h2 {text-align: center; margin-bottom: 0; font-size: 2em; /* Dies stellt das h1-Element größer dar */}"
+      ],
+      "settings": {
+        "title": "UNSERE MATERIALIEN",
+        "video_url": "https://youtu.be/sp_prUlAHZY",
+        "divider": false
+      }
+    },
+    "rich_text_XLp4tU": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_ArNQGh": {
+          "type": "heading",
+          "settings": {
+            "title": "Zusammenfassung"
+          }
+        },
+        "text_BjMnWN": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p><strong>Was ist 925 Sterlingsilber?</strong><br/>Sterlingsilber, auch bekannt als 925 Silber, besteht aus einer Mischung von 92,5% purem Silber und 7,5% anderen Edelmetallen. Diese Kombination sorgt für die charakteristische kühle Eleganz des Silbers. Unser Silberschmuck enthält keinen Nickel, was bedeutet, dass er keine allergischen Reaktionen oder Ausschläge verursacht.</p><p><strong>Rhodiniertes Silber</strong><br/>Unser Silberschmuck ist immer rhodiniert. Dies macht den Schmuck etwas dunkler und verleiht ihm einen strahlenden Look. Die Beschichtung bietet dabei einen zusätzlichen Schutz vor Anlaufen. Rhodium ist zudem eines der teuersten Edelmetalle der Welt und auch teurer als Gold.</p><p><strong>Was macht Gold so besonders?</strong><br/>Gold ist eines der wertvollsten Edelmetalle der Welt. Seit Jahrhunderten wird es für die Herstellung der exklusivsten Waren verwendet. Sein warm leuchtender Glanz passt sich mühelos jedem Hautton an und oxidiert nicht. Diese Eigenschaften machen Gold zu einem der beliebtesten Materialien in der Schmuckwelt.</p><p><strong>Goldlegierungen</strong><br/>Gold ist von Natur aus weich. Daher werden bei der Herstellung von Gold Schmuck Silber und Kupfer beigemischt, um langlebige Schmuckstücke zu fertigen. Aus diesen Mischungen entstehen die Legierungen 333er, 585er, 750er Gold und weitere Legierungen. Euer Goldschmuck soll schließlich für die Ewigkeit geschaffen sein.</p><p><strong>Was ist 18 Karat Vergoldung?</strong><br/>Unsere vergoldeten Schmuckstücke bestehen im Inneren aus reinem 925er Silber. Dieser edle Kern wird mit einer 2 Mikron dicken Schicht aus 18-karätigem Gold umschlossen. Die Vergoldung verleiht dem Schmuck einen langanhaltenden Glanz, der optisch nicht von purem Gold zu unterscheiden ist.</p><p><strong>Die Vorteile von 18 Karat vergoldetem Schmuck</strong><br/>Vergoldeter Schmuck kombiniert die Eleganz von Gold mit der Stabilität von Silber. Wer Wert auf hochwertigen Schmuck zu einem kleineren Preis legt, wird hier auf jeden Fall fündig.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_ArNQGh",
+        "text_BjMnWN"
+      ],
+      "settings": {
+        "align_text": "left",
+        "narrow_column": false,
+        "divider": false
+      }
+    },
+    "hero_video_wHMNra": {
+      "type": "hero-video",
+      "settings": {
+        "title": "erfahre mehr über uns & unsere Marke",
+        "title_size": 40,
+        "subheading": "",
+        "link_text": "ÜBER IDENTIM",
+        "link": "shopify://pages/unsere-story",
+        "color_accent": "#ffffff",
+        "text_align": "vertical-center horizontal-left",
+        "video_url": "https://youtu.be/LNxPnBIo-CQ",
+        "overlay_opacity": 0,
+        "section_height": "650px",
+        "mobile_height": "auto"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "featured_video_pEJ4Tg",
+    "rich_text_XLp4tU",
+    "hero_video_wHMNra"
+  ]
+}

@@ -1,0 +1,547 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "collection_row_mND9xj": {
+      "type": "collection-row",
+      "blocks": {
+        "text_t9YwaQ": {
+          "type": "text",
+          "settings": {
+            "collection": "shopify://collections/bestseller",
+            "icon_svg_code": "",
+            "icon_image": "shopify://shop_images/BESTSELLER_13_2f8df6f7-93f5-4a55-93ae-ceffac81654c.png",
+            "catText": "Bestseller"
+          }
+        },
+        "text_zKixya": {
+          "type": "text",
+          "settings": {
+            "collection": "shopify://collections/bundels",
+            "icon_svg_code": "",
+            "icon_image": "shopify://shop_images/DSC00114-2_1_efe5c51e-f722-4c84-9a43-e6d15629cad4.jpg",
+            "catText": "Sets/Bundles"
+          }
+        },
+        "text_qig8i7": {
+          "type": "text",
+          "settings": {
+            "collection": "shopify://collections/herren-halsschmuck-silber-vergoldet",
+            "icon_svg_code": "",
+            "icon_image": "shopify://shop_images/Halsketten_mit_Anh_nger.png",
+            "catText": "Halsketten"
+          }
+        },
+        "text_cNQbnQ": {
+          "type": "text",
+          "settings": {
+            "collection": "shopify://collections/herren-ringe",
+            "icon_svg_code": "",
+            "icon_image": "shopify://shop_images/ringe.png",
+            "catText": "Ringe"
+          }
+        },
+        "text_VzA7d9": {
+          "type": "text",
+          "settings": {
+            "collection": "shopify://collections/herren-halsketten",
+            "icon_svg_code": "",
+            "icon_image": "shopify://shop_images/Halsketten.png",
+            "catText": "Basic Ketten"
+          }
+        },
+        "text_AzYxzp": {
+          "type": "text",
+          "settings": {
+            "collection": "shopify://collections/herren-armbander",
+            "icon_svg_code": "",
+            "icon_image": "shopify://shop_images/Armb_nder.png",
+            "catText": "Armbänder"
+          }
+        },
+        "text_G39CKm": {
+          "type": "text",
+          "settings": {
+            "collection": "shopify://collections/gravuren-herren-halsketten",
+            "icon_svg_code": "",
+            "icon_image": "shopify://shop_images/Gravurhalsketten.png",
+            "catText": "Gravuren"
+          }
+        },
+        "text_CzaQek": {
+          "type": "text",
+          "settings": {
+            "collection": "shopify://collections/herren-kreuz-halsketten",
+            "icon_svg_code": "",
+            "icon_image": "shopify://shop_images/Kreuzketten.png",
+            "catText": "Kreuz Ketten"
+          }
+        },
+        "text_MaP7hc": {
+          "type": "text",
+          "settings": {
+            "collection": "shopify://collections/gravuren-herren-armbaender",
+            "icon_svg_code": "",
+            "icon_image": "shopify://shop_images/Gravurarmb_nder.png",
+            "catText": "Gravurarmband"
+          }
+        }
+      },
+      "block_order": [
+        "text_t9YwaQ",
+        "text_zKixya",
+        "text_qig8i7",
+        "text_cNQbnQ",
+        "text_VzA7d9",
+        "text_AzYxzp",
+        "text_G39CKm",
+        "text_CzaQek",
+        "text_MaP7hc"
+      ],
+      "settings": {
+        "color_icons_bg": "#ffffff",
+        "color_icons_text": "#333333",
+        "background_transparent": false
+      }
+    },
+    "hero_video_kwRpYY": {
+      "type": "hero-video",
+      "name": "Video hero",
+      "settings": {
+        "title": "FUTURE OF BRILLIANCE\nCOLLECTION",
+        "title_size": 40,
+        "subheading": "JETZT NEU",
+        "link_text": "",
+        "link": "",
+        "color_accent": "rgba(0,0,0,0)",
+        "text_align": "vertical-center horizontal-center",
+        "video_url": "https://youtu.be/gTg7FeIrv-I",
+        "overlay_opacity": 0,
+        "section_height": "450px",
+        "mobile_height": "300px"
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "enable": true,
+        "collection_image_enable": true,
+        "parallax": false
+      }
+    },
+    "promo_grid_f4P7WE": {
+      "type": "promo-grid",
+      "blocks": {
+        "banner_ppbydK": {
+          "type": "banner",
+          "settings": {
+            "heading": "LUXUS NEU DEFINIERT - LAB DIAMONDS gefasst in 585 GOLD",
+            "text": "Limitierte Stückzahl!",
+            "link": "",
+            "label": "",
+            "color_tint": "#595959",
+            "color_tint_opacity": 20,
+            "framed": false
+          }
+        }
+      },
+      "block_order": [
+        "banner_ppbydK"
+      ],
+      "settings": {
+        "full_width": true,
+        "gutter_size": 0,
+        "space_above": false,
+        "space_below": false
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": false,
+            "per_row": 4,
+            "rows_per_page": 7,
+            "mobile_flush_grid": true
+          }
+        },
+        "collection_description": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "ca3f1f8a-1860-466b-a3d6-286072939927": {
+          "type": "text",
+          "settings": {
+            "collection": "damen-halsschmuck",
+            "links_menu": "damen-halsketten-gold"
+          }
+        },
+        "9003e677-ae81-474a-85d4-f7066bc0f32f": {
+          "type": "text",
+          "settings": {
+            "collection": "damen-ohrringe",
+            "links_menu": "ohrstecker-damen-gold"
+          }
+        },
+        "a6ba2a6c-54c0-485b-af11-d2a92a95997c": {
+          "type": "text",
+          "settings": {
+            "collection": "gravuren-herren",
+            "links_menu": "herren-gravuren"
+          }
+        },
+        "f23b7355-f132-4679-8e8a-1451b351018b": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-halskette-mit-anhanger",
+            "links_menu": "halsketten-herren-silber-und-vergoldet"
+          }
+        },
+        "0404f5ac-1f44-4982-b46d-eaf0b0e2d8bc": {
+          "type": "text",
+          "settings": {
+            "collection": "bundels",
+            "links_menu": "bundles"
+          }
+        },
+        "text_MB638j": {
+          "type": "text",
+          "settings": {
+            "collection": "gravuren-herren-halsketten",
+            "links_menu": "sub-herren-gravurhalsketten"
+          }
+        },
+        "text_MpghVf": {
+          "type": "text",
+          "settings": {
+            "collection": "gravuren-herren-armbaender",
+            "links_menu": "sub-herren-gravurarmb-nder"
+          }
+        },
+        "text_gkFrqT": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-halsketten",
+            "links_menu": "sub-herren-halsketten"
+          }
+        },
+        "text_6fV3y9": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-halsketten-silber-vergoldet-mit-anhanger",
+            "links_menu": "sub-herren-halsketten-silber-vergoldet-mit-anh-nger"
+          }
+        },
+        "text_t6WDD9": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-halsschmuck-silber-vergoldet",
+            "links_menu": "sub-herren-halsketten-mit-anh-nger"
+          }
+        },
+        "text_dTCBAU": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-armbander",
+            "links_menu": "sub-herren-armb-nder"
+          }
+        },
+        "text_VFMEGM": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-armbander-silber-vergoldet-1",
+            "links_menu": "sub-herren-armb-nder-silber-vergoldet"
+          }
+        },
+        "text_NkkgE8": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-ringe",
+            "links_menu": "sub-herren-ringe"
+          }
+        },
+        "text_LTXEhN": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-armbander-silber-vergoldet",
+            "links_menu": "herren-armb-nder-silber-vergoldet"
+          }
+        },
+        "text_qw3GDH": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-halsketten-silber-vergoldet-ohne-anhanger",
+            "links_menu": "sub-herren-halsketten-silber-rhodiniert"
+          }
+        },
+        "text_BJfajy": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-halsketten-silber-vergoldet",
+            "links_menu": "sub-herren-halsketten-silber-vergoldet"
+          }
+        },
+        "text_fnXJ8P": {
+          "type": "text",
+          "settings": {
+            "collection": "gravuren-herren-halsketten-silber-rhodiniert",
+            "links_menu": "sub-herren-gravurhalsketten-silber-rhodiniert"
+          }
+        },
+        "text_UFdR7m": {
+          "type": "text",
+          "settings": {
+            "collection": "gravuren-herren-halsketten-silber-vergoldet",
+            "links_menu": "sub-herren-gravurhalsketten-silber-vergoldet"
+          }
+        },
+        "text_4FfkVi": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-halsketten-gold-ohne-anhanger",
+            "links_menu": "sub-herren-halsketten-echtgold"
+          }
+        },
+        "text_bqQ7bK": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-halsketten-gold",
+            "links_menu": "sub-herren-halsketten-gelbgold"
+          }
+        },
+        "text_ra83KV": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-halsketten-weissgold",
+            "links_menu": "sub-herren-halsketten-wei-gold"
+          }
+        },
+        "text_DAJkKY": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-armbander-echtgold",
+            "links_menu": "sub-herren-armb-nder-echtgold"
+          }
+        },
+        "text_Q3yGAV": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-armbander-gelbgold",
+            "links_menu": "sub-herren-armb-nder-gelbgold"
+          }
+        },
+        "text_jcjLrG": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-armbander-weissgold",
+            "links_menu": "sub-herren-armb-nder-weissgold"
+          }
+        },
+        "text_AUFQBp": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-halsketten-gold-mit-anhanger",
+            "links_menu": "sub-herren-halsketten-gold-mit-anh-nger"
+          }
+        },
+        "text_naYizQ": {
+          "type": "text",
+          "settings": {
+            "collection": "die-perfekte-geschenkidee-fur-jungs-zur-kommunion-und-konfirmation-eine-kette-mit-kreuz",
+            "links_menu": "sub-die-perfekte-geschenkidee-f-r-jungs-zur-kommunion-und-konfirmation-eine-kette-mit-kreuz"
+          }
+        },
+        "text_ztxQxb": {
+          "type": "text",
+          "settings": {
+            "collection": "schmuck-herren",
+            "links_menu": "sub-schmuck-herren"
+          }
+        },
+        "text_DiM6PD": {
+          "type": "text",
+          "settings": {
+            "collection": "schmuck-herren-gold",
+            "links_menu": "sub-schmuck-herren"
+          }
+        },
+        "text_xm7G4F": {
+          "type": "text",
+          "settings": {
+            "collection": "schmuck-herren-silber",
+            "links_menu": "sub-schmuck-herren"
+          }
+        },
+        "text_nPHMjW": {
+          "type": "text",
+          "settings": {
+            "collection": "halsketten-herren-mit-und-ohne-anhanger",
+            "links_menu": "sub-halsketten-herren-mit-und-ohne-anh-nger"
+          }
+        },
+        "text_A4LeER": {
+          "type": "text",
+          "settings": {
+            "collection": "halsketten-gold-herren",
+            "links_menu": "sub-halsketten-gold-herren"
+          }
+        },
+        "text_g46T6Y": {
+          "type": "text",
+          "settings": {
+            "collection": "halsketten-silber-herren",
+            "links_menu": "sub-halsketten-silber-herren"
+          }
+        },
+        "text_e8dKjm": {
+          "type": "text",
+          "settings": {
+            "collection": "armbander-silber-herren",
+            "links_menu": "sub-armb-nder-silber-herren"
+          }
+        },
+        "text_JrChfM": {
+          "type": "text",
+          "settings": {
+            "collection": "armbander-gold-herren",
+            "links_menu": "sub-armb-nder-gold-herren"
+          }
+        },
+        "text_3DNVqz": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-kreuz-halsketten",
+            "links_menu": "su-herren-kreuz-halsketten"
+          }
+        },
+        "text_jMwFwf": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-kreuz-halsketten-gold",
+            "links_menu": "su-herren-kreuz-halsketten"
+          }
+        },
+        "text_U3MBAT": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-halsschmuck-echtgold",
+            "links_menu": "sub-herren-halsschmuck-aus-gold"
+          }
+        },
+        "text_4wwXw3": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-halsketten-silber-vergoldet-mit-kreuz",
+            "links_menu": "sub-herren-kreuz-halsketten-silber-rhodiniert"
+          }
+        },
+        "text_99VaEW": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-halsketten-silber-vergoldet-mit-kreuz-1",
+            "links_menu": "sub-herren-kreuz-halsketten-silber-rhodiniert-1"
+          }
+        },
+        "text_cHFmDH": {
+          "type": "text",
+          "settings": {
+            "collection": "herren-schmuck-925-silber-18-karat-vergoldet",
+            "links_menu": "sub-herren-schmuck-925-silber-18-karat-vergoldet"
+          }
+        }
+      },
+      "block_order": [
+        "product_grid",
+        "collection_description",
+        "ca3f1f8a-1860-466b-a3d6-286072939927",
+        "9003e677-ae81-474a-85d4-f7066bc0f32f",
+        "a6ba2a6c-54c0-485b-af11-d2a92a95997c",
+        "f23b7355-f132-4679-8e8a-1451b351018b",
+        "0404f5ac-1f44-4982-b46d-eaf0b0e2d8bc",
+        "text_MB638j",
+        "text_MpghVf",
+        "text_gkFrqT",
+        "text_6fV3y9",
+        "text_t6WDD9",
+        "text_dTCBAU",
+        "text_VFMEGM",
+        "text_NkkgE8",
+        "text_LTXEhN",
+        "text_qw3GDH",
+        "text_BJfajy",
+        "text_fnXJ8P",
+        "text_UFdR7m",
+        "text_4FfkVi",
+        "text_bqQ7bK",
+        "text_ra83KV",
+        "text_DAJkKY",
+        "text_Q3yGAV",
+        "text_jcjLrG",
+        "text_AUFQBp",
+        "text_naYizQ",
+        "text_ztxQxb",
+        "text_DiM6PD",
+        "text_xm7G4F",
+        "text_nPHMjW",
+        "text_A4LeER",
+        "text_g46T6Y",
+        "text_e8dKjm",
+        "text_JrChfM",
+        "text_3DNVqz",
+        "text_jMwFwf",
+        "text_U3MBAT",
+        "text_4wwXw3",
+        "text_99VaEW",
+        "text_cHFmDH"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": false,
+        "filter_style": "drawer",
+        "enable_color_swatches": true,
+        "enable_sort": true,
+        "background_color": "#f6f6f6"
+      }
+    },
+    "1653980334c171b7e0": {
+      "type": "advanced-content",
+      "blocks": {
+        "165398033433a30108-1": {
+          "type": "liquid",
+          "settings": {
+            "code": "<script src=\"https://widget.reviews.io/carousel-inline-iframeless/dist.js?_t=2023111710\"></script>\n<link rel=\"stylesheet\" href=\"https://assets.reviews.io/css/widgets/carousel-widget.css?_t=2023111710\">\n<link rel=\"stylesheet\" href=\"https://assets.reviews.io/iconfont/reviewsio-icons/style.css?_t=2023111710\">\n<div id=\"reviewsio-carousel-widget\"></div>\n<script>\n\nnew carouselInlineWidget('reviewsio-carousel-widget',{\n      /*Your REVIEWS.io account ID:*/\n      store: 'www.identim.de',\n      sku: '',\n      lang: 'de',\n      carousel_type: 'default',\n      styles_carousel: 'CarouselWidget--sideHeader--withcards',\n\n      /*Widget settings:*/\n      options:{\n        general:{\n          /*What reviews should the widget display? Available options: company, product, third_party. You can choose one type or multiple separated by comma.*/\n          review_type: 'company, product, third_party',\n          /*Minimum number of reviews required for widget to be displayed*/\n          min_reviews: '1',\n          /*Maximum number of reviews to include in the carousel widget.*/\n          max_reviews: '20',\n          address_format: 'CITY, COUNTRY',\n          /*Carousel auto-scrolling speed. 3000 = 3 seconds. If you want to disable auto-scroll, set this value to false.*/\n          enable_auto_scroll: 10000,\n        },\n        header:{\n          /*Show overall rating stars*/\n          enable_overall_stars: true,\n          rating_decimal_places: 2,\n        },\n        reviews: {\n          /*Show customer name*/\n          enable_customer_name: true,\n          /*Show customer location*/\n          enable_customer_location: true,\n          /*Show \"verified review\" badge*/\n          enable_verified_badge: true,\n          /*Show \"verified subscriber\" badge*/\n          enable_subscriber_badge: true,\n          /*Show \"I recommend this product\" badge (Only for product reviews)*/\n          enable_recommends_badge: true,\n          /*Show photos attached to reviews*/\n          enable_photos: true,\n          /*Show videos attached to reviews*/\n          enable_videos: true,\n          /*Show when review was written*/\n          enable_review_date: true,\n          /*Hide reviews written by the same customer (This may occur when customer reviews multiple products)*/\n          disable_same_customer: true,\n          /*Minimum star rating*/\n          min_review_percent: 4,\n          /*Show 3rd party review source*/\n          third_party_source: true,\n          /*Hide reviews without comments (still shows if review has a photo)*/\n          hide_empty_reviews: true,\n          /*Show product name*/\n          enable_product_name: true,\n          /*Show only reviews which have specific tags (multiple semicolon separated tags allowed i.e tag1;tag2)*/\n          tags: \"\",\n          /*Show branch, only one input*/\n          branch: \"\",\n          enable_branch_name: false,\n        },\n        popups: {\n          /*Make review items clickable (When they are clicked, a popup appears with more information about a customer and review)*/\n          enable_review_popups:  false,\n          /*Show \"was this review helpful\" buttons*/\n          enable_helpful_buttons: false,\n          /*Show how many times review was upvoted as helpful*/\n          enable_helpful_count: false,\n          /*Show share buttons*/\n          enable_share_buttons: false,\n        },\n    },\n    translations: {\n      verified_customer:  \"Verifizierter Kunde\",\n    },\n    styles:{\n      /*Base font size is a reference size for all text elements. When base value gets changed, all TextHeading and TexBody elements get proportionally adjusted.*/\n      '--base-font-size': '16px',\n      '--base-maxwidth':'100%',\n\n      /*Logo styles:*/\n      '--reviewsio-logo-style':'var(--logo-inverted)',\n\n      /*Star styles:*/\n      '--common-star-color':'#FFDC0F',\n      '--common-star-disabled-color':' rgba(0,0,0,0.25)',\n      '--medium-star-size':' 22px',\n      '--small-star-size':'19px', /*Modal*/\n      '--x-small-star-size':'16px',\n      '--x-small-star-display':'inline-flex',\n\n      /*Header styles:*/\n      '--header-order':'1',\n      '--header-width':'280px',\n      '--header-bg-start-color':'#434343',\n      '--header-bg-end-color':'#0E1311',\n      '--header-gradient-direction':'135deg',\n      '--header-padding':'1.5em',\n      '--header-border-width':'0px',\n      '--header-border-color':'rgba(0,0,0,0.1)',\n      '--header-border-radius':'0px',\n      '--header-shadow-size':'10px',\n      '--header-shadow-color':'rgba(0, 0, 0, 0.05)',\n\n      /*Header content styles:*/\n      '--header-star-color':'#FFDC0F',\n      '--header-disabled-star-color':'inherit',\n      '--header-heading-text-color':'#ffffff',\n      '--header-heading-font-size':'inherit',\n      '--header-heading-font-weight':'inherit',\n      '--header-heading-line-height':'inherit',\n      '--header-heading-text-transform':'inherit',\n      '--header-subheading-text-color':'#ffffff',\n      '--header-subheading-font-size':'inherit',\n      '--header-subheading-font-weight':'300',\n      '--header-subheading-line-height':'inherit',\n      '--header-subheading-text-transform':'inherit',\n\n      /*Review item styles:*/\n      '--item-maximum-columns':'5',/*Must be 3 or larger*/\n      '--item-background-start-color':'#ffffff',\n      '--item-background-end-color':'#ffffff',\n      '--item-gradient-direction':'135deg',\n      '--item-padding':'1.5em',\n      '--item-border-width':'1',\n      '--item-border-color':'#000000',\n      '--item-border-radius':'1',\n      '--item-shadow-size':'10px',\n      '--item-shadow-color':'#000000',\n\n      /*Heading styles:*/\n      '--heading-text-color':' #0E1311',\n      '--heading-text-font-weight':' 600',\n      '--heading-text-font-family':' inherit',\n      '--heading-text-line-height':' 1.4',\n      '--heading-text-letter-spacing':'0',\n      '--heading-text-transform':'none',\n\n      /*Body text styles:*/\n      '--body-text-color':' #0E1311',\n      '--body-text-font-weight':'400',\n      '--body-text-font-family':' inherit',\n      '--body-text-line-height':' 1.4',\n      '--body-text-letter-spacing':'0',\n      '--body-text-transform':'none',\n\n      /*Scroll button styles:*/\n      '--scroll-button-icon-color':'#0E1311',\n      '--scroll-button-icon-size':'24px',\n      '--scroll-button-bg-color':'transparent',\n\n      '--scroll-button-border-width':'0px',\n      '--scroll-button-border-color':'rgba(0,0,0,0.1)',\n\n      '--scroll-button-border-radius':'60px',\n      '--scroll-button-shadow-size':'0px',\n      '--scroll-button-shadow-color':'rgba(0,0,0,0.1)',\n      '--scroll-button-horizontal-position':'3px',\n      '--scroll-button-vertical-position':'0px',\n\n      /*Badge styles:*/\n      '--badge-icon-color':'#23A973',\n      '--badge-icon-font-size':'15px',\n      '--badge-text-color':'#0E1311',\n      '--badge-text-font-size':'inherit',\n      '--badge-text-letter-spacing':'inherit',\n      '--badge-text-transform':'inherit',\n\n      /*Author styles:*/\n      '--author-font-size':'inherit',\n      '--author-font-weight':'inherit',\n      '--author-text-transform':'inherit',\n\n      /*Product photo or review photo styles:*/\n      '--photo-video-thumbnail-size':'60px',\n      '--photo-video-thumbnail-border-radius':'0px',\n\n      /*Popup styles:*/\n      '--popup-backdrop-color':'rgba(0,0,0,0.75)',\n      '--popup-color':'#ffffff',\n      '--popup-star-color':'inherit',\n      '--popup-disabled-star-color':'inherit',\n      '--popup-heading-text-color':'inherit',\n      '--popup-body-text-color':'inherit',\n      '--popup-badge-icon-color':'inherit',\n      '--popup-badge-icon-font-size':'19px',\n      '--popup-badge-text-color':'inherit',\n      '--popup-badge-text-font-size':'14px',\n      '--popup-border-width':'0px',\n      '--popup-border-color':'rgba(0,0,0,0.1)',\n      '--popup-border-radius':'0px',\n      '--popup-shadow-size':'0px',\n      '--popup-shadow-color':'rgba(0,0,0,0.1)',\n      '--popup-icon-color':'#0E1311',\n\n      /*Tooltip styles:*/\n      '--tooltip-bg-color':'#0E1311',\n      '--tooltip-text-color':'#ffffff',\n    },\n});\n\n</script>",
+            "width": "100%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "165398033433a30108-1"
+      ],
+      "settings": {
+        "full_width": true,
+        "space_around": false
+      }
+    }
+  },
+  "order": [
+    "collection_row_mND9xj",
+    "hero_video_kwRpYY",
+    "collection-header",
+    "promo_grid_f4P7WE",
+    "main-collection",
+    "1653980334c171b7e0"
+  ]
+}

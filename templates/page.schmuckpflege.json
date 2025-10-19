@@ -1,0 +1,64 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "featured_video_aQCTxx": {
+      "type": "featured-video",
+      "custom_css": [
+        "h2 {text-align: center; margin-bottom: 0; font-size: 2em; /* Dies stellt das h1-Element größer dar */}"
+      ],
+      "settings": {
+        "title": "Die richtige Schmuckpflege & Aufbewahrung",
+        "video_url": "https://youtu.be/7QbxBvP-aVk",
+        "divider": false
+      }
+    },
+    "featured_content_R6P8nA": {
+      "type": "featured-content",
+      "settings": {
+        "title": "Zusammenfassung:",
+        "text": "<p><strong>ALLGEMEINES:</strong><br/>Es ist immer Schade, wenn der Lieblingsschmuck an dem man so hängt, irgendwann nicht mehr so schön aussieht. Deshalb haben wir folgend ein paar Tipps und Tricks für dich ausgearbeitet, sodass du lange Freude an deinen Schätzen hast.</p><p><strong>AUFBEWAHRUNG:</strong><br/>Um Kratzer auf der Oberfläche deiner Schmuckstücke zu vermeiden, empfehlen wir dir deinen Schmuck in einer Schmuckschatulle mit einem weichen Untergrund aufzubewahren. Somit ist dein Schmuck gut sortiert und kratzsicher aufbewahrt.</p><p><strong>PFLEGE:</strong><br/><em><strong>Goldschmuck:</strong></em> Goldschmuck ist im Gegensatz zu Silberschmuck relativ unempfindlich. Dieser läuft nicht so schnell an und behält lange seinen Glanz. Solltest du deinen Schmuck jedoch trotzdem gerne von Zeit zu Zeit neuen Glanz verpassen wollen, empfehlen wir dir günstige Schmuckpflege Artikel wie ein Goldreinigungsbad und Poliertuch zu verwenden. Diese gibt es günstig im Internet oder in einem Schmuckfachgeschäft zu kaufen. <br/><em><strong>Silberschmuck:</strong></em> Unser Silberschmuck ist mit einer Rhodium Schicht überzogen, welche das Silber darunter vor der natürlich Oxidation schützen soll. Dennoch kann diese gereinigt werden. Die Reinigung ist dieselbe wie im Falle von Goldschmuck. Auch hier empfehlen wir dir günstige Schmuckpflege Artikel wie ein Silberreinigungsbad und Poliertuch zu verwenden. Diese gibt es günstig im Internet oder in einem Schmuckfachgeschäft zu kaufen.</p><p><strong>ALLTAG:</strong><br/>Viele Einflüsse im Alltag können deinen Schmuck schneller Oxidieren und Ihn damit matt und farblos aussehen lassen. Deshalb empfehlen wir dir den direkten Kontakt deines Schmucks mit folgenden Mitteln zu vermeiden:<br/>1.) Cremes und Lotionen, Puder, Haarspray & Deodorants, Alkoholhaltigen Kosmetika & Parfum, Nagellack, Sonnencreme und Jegliche Putzmittel.<br/>2.) Auch einige Aktivitäten im Alltag können deinen geliebten Schmuck angreifen. Deshalb empfehlen wir dir bei folgenden Aktivitäten deinen Schmuck abzulegen, sodass dieser noch lange glänzend bleibt und weiterhin strahlen kann: Saunabesuch, Schwimmbadbesuch, Strand- und Meeraufenthalt, Sonnenbaden, Baden, Sport und Putzen.</p>",
+        "link": "",
+        "link_text": "",
+        "align_text": "left",
+        "narrow_column": false,
+        "enlarge_text": false,
+        "divider": false
+      }
+    },
+    "hero_video_7xEKbX": {
+      "type": "hero-video",
+      "settings": {
+        "title": "ERFAHRE MEHR ÜBER UNSERE MATERIALIEN",
+        "title_size": 40,
+        "subheading": "",
+        "link_text": "UNSERE MATERIALIEN",
+        "link": "shopify://pages/unsere-materialien",
+        "color_accent": "#ffffff",
+        "text_align": "vertical-center horizontal-left",
+        "video_url": "https://youtu.be/sp_prUlAHZY",
+        "overlay_opacity": 0,
+        "section_height": "650px",
+        "mobile_height": "auto"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "featured_video_aQCTxx",
+    "featured_content_R6P8nA",
+    "hero_video_7xEKbX"
+  ]
+}

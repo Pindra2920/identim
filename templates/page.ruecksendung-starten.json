@@ -1,0 +1,197 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "custom_css": [
+        "h1 {text-align: center; margin-bottom: 0;}"
+      ],
+      "settings": {}
+    },
+    "advanced_content_RyCrcJ": {
+      "type": "advanced-content",
+      "blocks": {
+        "liquid_MqVLtk": {
+          "type": "liquid",
+          "settings": {
+            "code": "<h2>RÜCKSENDUNGEN AUS DEUTSCHLAND</h2><p>\n<b>Rücksendewert unter 500€:</b><br />\nJetzt ganz einfach und bequem Deinen DHL Retourenschein Online beantragen. Bitte fülle hierzu den Retourenschein unter folgendem Link vollständig mit <b>DEINEN</b> Daten und Deiner <b>BESTELLNUMMER</b> aus. Im zweiten Schritt kannst Du Dir den DHL Retourenschein direkt ausdrucken oder per Mail zusenden.  Auch kannst Du den QR-Code auf Deinem Smartphone in der Filiale vorzeigen, falls Du gerade keinen Drucker parat hast.\n<p>\n<b>Rücksendewert über 500€:</b><br /> \nFür Bestellwerte über 500€ kontaktiere bitte den Kundenservice um einen Retourenschein zu erhalten: <b><a href=\"mailto:shop@identim.de\">shop@identim.de</a></b>\n<p>\n<i>Bitte beachte, dass <b>personalisierte/gravierte Artikel von der Rücknahme ausgenommen sind!</b> Falls diese doch an uns zurück geschickt werden, müssen wir die Versandkosten in Rechnung stellen.</i>",
+            "width": "100%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "liquid_MqVLtk"
+      ],
+      "custom_css": [
+        "h2 {margin-top: 0;}"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": false
+      }
+    },
+    "08b90362-7796-40cc-be2e-020ead07955f": {
+      "type": "rich-text",
+      "blocks": {
+        "6ec6bb91-533b-4172-844f-e23b9ba7ac02": {
+          "type": "button",
+          "settings": {
+            "link": "https://www.dhl.de/retoure/gw/rpcustomerweb/OrderEntry.action?hash=e195cf3caeb24fdc4263df64e35d620bddb5af1815c784e572ce50dee59b5d0d",
+            "link_text": "DHL RETOURENSCHEIN BEANTRAGEN"
+          }
+        }
+      },
+      "block_order": [
+        "6ec6bb91-533b-4172-844f-e23b9ba7ac02"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "advanced_content_ynKrwY": {
+      "type": "advanced-content",
+      "blocks": {
+        "liquid_3XbgRx": {
+          "type": "liquid",
+          "settings": {
+            "code": "<h2>RÜCKSENDUNGEN AUS DEM AUSLAND (EU)</h2><p>\nBitte beachte, dass der Retouren Service nur für Bestellungen aus Deutschland verfügbar ist. In diesem Fall, frankiere und versichere bitte das Paket ausreichend und sende es an folgende Adresse:\n<p>\nIDENTIM\n<br />\nLorcher Straße 141/5\n<br />\nD-73529 Schwäbisch Gmünd",
+            "width": "100%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "liquid_3XbgRx"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "advanced_content_FYX46L": {
+      "type": "advanced-content",
+      "blocks": {
+        "liquid_PeHKdw": {
+          "type": "liquid",
+          "settings": {
+            "code": "<h2>RÜCKSENDUNGEN AUS DER SCHWEIZ & ENGLAND </h2><p>\nBitte kontaktiere hierfür unseren Kundensupport unter <b><a href=\"mailto:shop@identim.de\">shop@identim.de</a></b>",
+            "width": "100%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "liquid_PeHKdw"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "4aa1988f-281e-4dc0-ae13-f0804ff5f10c": {
+      "type": "rich-text",
+      "blocks": {
+        "template--16163517956362__4aa1988f-281e-4dc0-ae13-f0804ff5f10c-16686132339518158a-0": {
+          "type": "heading",
+          "settings": {
+            "title": "UNSERE RÜCKGABEBEDINGUNGEN"
+          }
+        },
+        "template--16163517956362__4aa1988f-281e-4dc0-ae13-f0804ff5f10c-16686132339518158a-1": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>• Du hast ein Rückgaberecht von 100 Tagen<br/>• Alle Retouren aus Deutschland sind kostenlos. <br/>• Für Rücksendungen aus dem Ausland, bitten wir dich die Sendung ausreichend Frankiert an uns zurück zu senden. Folge hierzu trotzdessen der nleitung.<br/>• <strong>Artikel mit Personalisierung sind von der Rückgabe ausgenommen!<br/></strong>• Zurück geschickte Artikel müssen unbeschädigt und unbenutzt in der Originalverpackung zurück geschickt werden, andernfalls behalten wir uns das Recht vor, etwaige Versandksten zu berechnen.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--16163517956362__4aa1988f-281e-4dc0-ae13-f0804ff5f10c-16686132339518158a-0",
+        "template--16163517956362__4aa1988f-281e-4dc0-ae13-f0804ff5f10c-16686132339518158a-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "align_text": "left",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "c8566b77-7d9d-4b92-8469-e4a8be6388f1": {
+      "type": "text-with-icons",
+      "blocks": {
+        "template--16163517956362__c8566b77-7d9d-4b92-8469-e4a8be6388f1-1668613038b7761d3f-0": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-box",
+            "custom_icon": "shopify://shop_images/1.png",
+            "custom_icon_width": 150,
+            "title": "1. RÜCKSENDUNG ANMELDEN",
+            "content": "<p>Halte hierzu bitte deine Bestellnummer und Email Adresse bereit und folge einfach der Anleitung und klicke im Anschluss ganz unten auch Rücksendung starten.</p>"
+          }
+        },
+        "template--16163517956362__c8566b77-7d9d-4b92-8469-e4a8be6388f1-1668613038b7761d3f-1": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-phone",
+            "custom_icon": "shopify://shop_images/2.png",
+            "custom_icon_width": 150,
+            "title": "2. VERPACKEN",
+            "content": "<p>Verpacke die Artikel, die du zurücksenden möchtest, und klebe den DHL Schein auf das Paket oder nutze den QR Code, welchen du im Rücksendeportal erhalten wirst. Vergiss nicht, das alte Versandetikett zu entfernen.</p>"
+          }
+        },
+        "template--16163517956362__c8566b77-7d9d-4b92-8469-e4a8be6388f1-1668613038b7761d3f-2": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-lock",
+            "custom_icon": "shopify://shop_images/3.png",
+            "custom_icon_width": 150,
+            "title": "3. VERSAND",
+            "content": "<p>Bring dein Paket innerhalb von14 Tagen nach der Anmeldung zu einer DHL Postfiliale. Den Einlieferungsbeleg bitte gut aufbewahren.</p>"
+          }
+        },
+        "template--16163517956362__c8566b77-7d9d-4b92-8469-e4a8be6388f1-1668613038b7761d3f-3": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-email",
+            "custom_icon": "shopify://shop_images/4.png",
+            "custom_icon_width": 150,
+            "title": "4. ERSTATTUNG",
+            "content": "<p>Sobald wir deine Rücksendung erhalten haben, erhältst du eine Rückerstattung oder eine angepasste Klarna-Rechnung. Ein Umtausch ist leider nicht möglich. Bitte bestelle deine gewünschte Länge/Größe regulär im Shop.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--16163517956362__c8566b77-7d9d-4b92-8469-e4a8be6388f1-1668613038b7761d3f-0",
+        "template--16163517956362__c8566b77-7d9d-4b92-8469-e4a8be6388f1-1668613038b7761d3f-1",
+        "template--16163517956362__c8566b77-7d9d-4b92-8469-e4a8be6388f1-1668613038b7761d3f-2",
+        "template--16163517956362__c8566b77-7d9d-4b92-8469-e4a8be6388f1-1668613038b7761d3f-3"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Wie funktionierts?",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "advanced_content_RyCrcJ",
+    "08b90362-7796-40cc-be2e-020ead07955f",
+    "advanced_content_ynKrwY",
+    "advanced_content_FYX46L",
+    "4aa1988f-281e-4dc0-ae13-f0804ff5f10c",
+    "c8566b77-7d9d-4b92-8469-e4a8be6388f1"
+  ]
+}

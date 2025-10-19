@@ -1,0 +1,29 @@
+<div class="product-status--inner">
+    <p class="shipping-eta goodchoic labelit"
+    {% unless product.selected_or_first_available_variant.available  %}style="display: none;" {% endunless %}>
+    <!-- <svg fill="#138A36" version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="22px" height="22px" viewBox="0 0 335.765 335.765" xml:space="preserve" stroke="#138A36"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <g> <g> <polygon points="311.757,41.803 107.573,245.96 23.986,162.364 0,186.393 107.573,293.962 335.765,65.795 "></polygon> </g> </g> </g></svg> -->
+    {% assign ship_days = product.metafields.custom.shipping_days %}
+    {% if ship_days != blank %}
+        {% assign current_date = 'now' | date: "%s" %}
+        {% assign seconds_in_a_day = 86400 %}
+        {% assign days_later = ship_days | times: seconds_in_a_day %}
+        {% assign ship_date = current_date | plus: days_later %}
+        {% assign ship_date_formatted = ship_date | date: "%d.%m." %}
+        
+        {% assign additional_days = settings.day_gaps | times: seconds_in_a_day %}
+        {% assign ship_date_plus_three = ship_date | plus:additional_days %}
+        {% assign ship_date_plus_three_formatted = ship_date_plus_three | date: "%d.%m." %}
+        {% assign final_date = ship_date_formatted | append:" - " | append:ship_date_plus_three_formatted %}
+      
+        <img width="20px" src="https://cdn.shopify.com/s/files/1/0193/0251/4754/files/icons8-truck-100.png?v=1734958634"/>
+        {{ settings.shipping_text | replace:"'date'",final_date }}
+      {% else %}
+        <svg fill="#138A36" version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="22px" height="22px" viewBox="0 0 335.765 335.765" xml:space="preserve" stroke="#138A36"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <g> <g> <polygon points="311.757,41.803 107.573,245.96 23.986,162.364 0,186.393 107.573,293.962 335.765,65.795 "></polygon> </g> </g> </g></svg>
+        {{ settings.shipping_default_text }}
+      {% endif %}
+    </p>
+    <p class="shipping-eta soldout labelit"
+    {% if product.selected_or_first_available_variant.available %}style="display: none;" {% endif %}>
+    {{ 'products.general.notavailable_prod' | t }}
+    </p>
+</div>

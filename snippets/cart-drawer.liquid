@@ -1,0 +1,229 @@
+{%- if settings.cart_type == 'drawer' -%}
+  {% assign upsell_in_cart = false %}
+  {% for product in settings.cart_upsell_products %}
+    {% for item in cart.items %}
+       {% if item.product.id == product.id %}
+           {% assign upsell_in_cart = true %}
+         {% endif %}
+      {% endfor %}
+    {% if forloop.index == 1 %}
+    {% assign product = product %}
+      {% elsif forloop.index == 2 %}
+    {% assign product2 = product %}
+      {% endif %}
+    {% endfor %}
+
+
+  <div id="CartDrawer" class="drawer drawer--right drawer-sidebar-inner {% if upsell_in_cart %} upsell_product_in_cart {% endif %}" upsell="{{ product.id }}" upsell2="{{ product2.id }}">
+    <form id="CartDrawerForm" action="{{ routes.cart_url }}" method="post" novalidate class="drawer__contents">
+      <div class="drawer__fixed-header">
+        <div class="drawer__header appear-animation appear-delay-1">
+          <div class="h2 drawer__title">{{ 'cart.general.title' | t }}</div>
+          <div class="drawer__close">
+            <button type="button" class="drawer__close-button js-drawer-close">
+              <svg aria-hidden="true" focusable="false" role="presentation" class="icon icon-close" viewBox="0 0 64 64"><path d="M19 17.61l27.12 27.13m0-27.12L19 44.74"/></svg>
+              <span class="icon__fallback-text">{{ 'cart.general.close_cart' | t }}</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="drawer__inner">
+          <div class="shipping-header appear-animation appear-delay-2">
+            <span class="icon"><img src="{{ 'check-icon.svg' | asset_url }}" >   </span>
+            {% assign lowest_day = null %}
+            {% assign highest_day = null %}
+            {% assign drawer_ship_text = 'cart.general.info_message_html' | t %}
+            {% for item in cart.items %}
+              {% if lowest_day == null or item.product.metafields.custom.shipping_days < lowest_day %}
+                {% assign lowest_day = item.product.metafields.custom.shipping_days %}
+              {% endif %}
+              {% if highest_day == null or item.product.metafields.custom.shipping_days > highest_day %}
+                {% assign highest_day = item.product.metafields.custom.shipping_days %}
+              {% endif %}
+            {% endfor %}
+            {% if lowest_day != blank %}
+                {% assign current_date = 'now' | date: "%s" %}
+                {% assign seconds_in_a_day = 86400 %}
+                {% assign days_later = lowest_day | times: seconds_in_a_day %}
+                {% assign ship_date = current_date | plus: days_later %}
+                {% assign ship_date_formatted = ship_date | date: "%d.%m." %}
+                
+                {% assign additional_days = highest_day | plus:settings.day_gaps | times: seconds_in_a_day %}
+                {% assign high_date = current_date | plus: additional_days %}
+                {% assign ship_date_plus_three_formatted = high_date | date: "%d.%m." %}
+                {% assign final_date = ship_date_formatted | append:" - " | append:ship_date_plus_three_formatted %}
+              
+                <span class="goodchoice">{{ settings.drawer_shipping_text | replace:"'date'",final_date }}</span>
+              {% else %}
+                <span class="goodchoice">{{ settings.drawer_default_text }}</span>
+              {% endif %}
+          </div>
+
+      {% if settings.show_productcertificate != false %}
+           <div class="certificate-wrapper appear-animation appear-delay-2" style="background:{{ settings.info_container_color_bg }}">
+               <span class="certificate">{% render 'icon' with 'certificate' %}</span>
+      {% if settings.text_productcertificate != false %}              
+            <span class="certificate-text"><span>{{ settings.text_productcertificate }}</span></span>
+        {%- endif -%}
+           {% if settings.certificate_icon != blank %}
+               <div class="info-icon"><div class="more-info-cart">mehr Info</div>
+                  <i class="info-icon-2">{%- render 'info-icon-black' -%}</i>
+                    </div>
+                    <div class="info-content-container-cart" style="background: {{ settings.info_container_color_pop }}">
+                      <div class="inner-cart">
+                        <span>{{ settings.certificate_icon }}</span>
+                      </div>
+                    </div>
+                 {% endif %}
+              </div>          
+          {%- endif -%}
+        
+        <div class="drawer__scrollable">
+          <div data-products class="appear-animation appear-delay-2" lead_days="{{ settings.day_gaps }}" lead_deafult="{{ settings.drawer_default_text }}" lead_dynamic="{{ settings.drawer_shipping_text }}"></div>
+          {% if settings.cart_notes_enable %}
+          {%comment%}
+            <div class="appear-animation appear-delay-3">
+              <label for="CartNoteDrawer">{{ 'cart.general.note' | t }}</label>
+              <textarea name="note" class="input-full cart-notes" id="CartNoteDrawer">{{ cart.note }}</textarea>
+            </div>
+          {%endcomment%}
+          <div class="shipping-header appear-animation appear-delay-4 note-drawer-item onlymobile hide-gutters">
+            <span>{{ 'cart.general.note_message_html' | t }}</span>
+          </div>
+        {% endif %}
+          <div class="drawer__footer appear-animation appear-delay-4 onlymobile hide-gutters">
+            <div class="cart__item-sub cart__item-row ">
+              <div class="ajaxcart__subtotal">{{ 'cart.general.subtotal' | t }}</div>
+              <div data-subtotal>{{ cart.total_price | money | replace: ' ','' | replace: '.',',' }}</div>
+            </div>
+            <div class="cart__item-sub cart__item-row">
+              <div class="ajaxcart__subtotal">{{ 'cart.general.livrason' | t }}</div>
+              <div class="money">{{ 'cart.general.versand_label' | t }}</div>
+            </div>
+            <div class="cart__item-sub cart__item-row last-child-elm">
+              <div class="ajaxcart__subtotal">{{ 'cart.general.total' | t }}</div>
+              <div data-total>{{ cart.total_price | money | replace: ' ','' | replace: '.',',' }}</div>
+            </div>
+            </div>
+
+        </div>
+
+        {% render 'cart-product-specific-upsell', cart: cart %}
+  
+        {% if settings.enable_cart_upsell and settings.cart_upsell_products != blank %}
+           {% for product in  settings.cart_upsell_products  %}
+            <div class="upsell-area upsell_{{ forloop.index }} cart__item appear-animation appear-delay-5">
+              <div class="media cart__image">
+                <img src="{{ product.featured_image | img_url: '200x' }}">
+              </div>
+              <div class="product-details cart__item-details">
+                <p class="title">{{ product.title }}</p>
+                <p class="price" product-price="{{ product.price }}">{{ product.price | money }}</p>
+                <div class="variants-cart-button">
+                  {% unless product.has_only_default_variant %}
+                  <div class="variants">
+                    <select class="upsell-product-id">
+                    {% for variant in product.variants %}
+                      <option price="{{ variant.price | money }}" value="{{ variant.id }}"{% if variant.featured_image != blank %} image="{{ variant.featured_image | img_url: '200x' }}"{% endif %}>{{ variant.title }}</option>
+                    {% endfor %}
+                    </select>
+                  </div>
+  <!--                   {%- for option in product.options_with_values -%}
+                      {%- for value in option.values -%}
+                        {{ value }}
+                      {% endfor %}
+                    {% endfor %} -->
+                    {% else %}
+                    <input type="hidden" class="upsell-product-id" value="{{ product.selected_or_first_available_variant.id }}">
+                  {% endunless %}
+                  <button type="button" class="btn upsell-add-to-cart" >Hinzufügen</button>
+                </div>
+              </div>
+            </div>
+             {% endfor %}
+        {% endif %}
+        {% if settings.cart_notes_enable %}
+          {%comment%}
+            <div class="appear-animation appear-delay-3">
+              <label for="CartNoteDrawer">{{ 'cart.general.note' | t }}</label>
+              <textarea name="note" class="input-full cart-notes" id="CartNoteDrawer">{{ cart.note }}</textarea>
+            </div>
+          {%endcomment%}
+          <div class="shipping-header appear-animation appear-delay-4 note-drawer-item">
+            <span>{{ 'cart.general.note_message_html' | t }}</span>
+          </div>
+        {% endif %}
+        <div class="drawer__footer appear-animation appear-delay-4 hidden-padd">
+          
+          <div data-discounts>
+            {% if cart.cart_level_discount_applications != blank %}
+              <div class="cart__discounts cart__item-sub cart__item-row">
+                <div>{{ 'cart.general.discounts' | t }}</div>
+                <div class="text-right">
+                  {% for cart_discount in cart.cart_level_discount_applications %}
+                    <div class="cart__discount">
+                      {{ cart_discount.title }} (-{{ cart_discount.total_allocated_amount | money }})
+                    </div>
+                  {% endfor %}
+                </div>
+              </div>
+            {% endif %}
+          </div>
+          <div>
+            <div class="cart__item-sub cart__item-row ">
+              <div class="ajaxcart__subtotal">{{ 'cart.general.subtotal' | t }}</div>
+              <div data-subtotal-ad>{{ cart.total_price | money | replace: ' ','' | replace: '.',',' }}</div>
+            </div>
+            <div class="cart__item-sub cart__item-row">
+              <div class="ajaxcart__subtotal">{{ 'cart.general.livrason' | t }}</div>
+              <div class="money">{{ 'cart.general.versand_label' | t }}</div>
+            </div>
+            <div class="cart__item-sub cart__item-row last-child-elm">
+              <div class="ajaxcart__subtotal">{{ 'cart.general.total' | t }}</div>
+              <div data-total-ad>{{ cart.total_price | money | replace: ' ','' | replace: '.',',' }}</div>
+            </div>
+          </div>
+
+          
+          {%comment%}
+          <div class="cart__item-row text-center">
+            <small>
+              {{ 'cart.general.shipping_at_checkout' | t }}<br />
+            </small>
+          </div>
+          {%endcomment%}
+          {% if settings.cart_terms_conditions_enable %}
+            <div class="cart__item-row cart__terms">
+              <input type="checkbox" id="CartTermsDrawer" class="cart__terms-checkbox">
+              <label for="CartTermsDrawer">
+                {% if settings.cart_terms_conditions_link != blank %}
+                  {{ 'cart.general.terms_html' | t: url: settings.cart_terms_conditions_link }}
+                {% else %}
+                  {{ 'cart.general.terms' | t }}
+                {% endif %}
+              </label>
+            </div>
+          {% endif %}
+
+          <div class="cart__checkout-wrapper">
+            <button type="submit" name="checkout" data-terms-required="{{ settings.cart_terms_conditions_enable }}" class="btn cart__checkout">
+              {{ 'cart.general.checkout' | t }}
+            </button>
+            {%- render 'methods-of-payments' with classname:'displayflex forcart'-%}
+            {% if additional_checkout_buttons and settings.cart_additional_buttons %}
+              <div class="additional-checkout-buttons additional-checkout-buttons--vertical">{{ content_for_additional_checkout_buttons }}</div>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+
+      <div class="drawer__cart-empty appear-animation appear-delay-2">
+        <div class="drawer__scrollable">
+          {{ 'cart.general.empty' | t }}
+        </div>
+      </div>
+    </div>
+  </form>
+</div>
+{%- endif -%}

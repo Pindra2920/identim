@@ -1,0 +1,415 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "separator_xUUj9X": {
+          "type": "separator",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "size_chart": "",
+            "variant_labels": true,
+            "picker_type": "button",
+            "color_swatches": false
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "surface_pickup_enable": true
+          }
+        },
+        "6d1816f0-6814-4064-95a4-7d7a9a5b1ec8": {
+          "type": "payment_methods",
+          "settings": {}
+        },
+        "df9b03bf-be37-48b8-bfda-b95ec378f104": {
+          "type": "avantage_product",
+          "settings": {
+            "content": "585 Gold (Recycelt)",
+            "image": "<!--?xml version=\"1.0\" standalone=\"no\"?-->\n\n<svg version=\"1.0\" xmlns=\"http://www.w3.org/2000/svg\" width=\"17.000000pt\" height=\"17.000000pt\" viewbox=\"0 0 200.000000 200.000000\" preserveaspectratio=\"xMidYMid meet\">\n\n<g transform=\"translate(0.000000,200.000000) scale(0.100000,-0.100000)\" fill=\"#000000\" stroke=\"none\">\n<path d=\"M938 1681 c-72 -23 -444 -207 -527 -261 -52 -34 -67 -50 -89 -98\nl-26 -57 2 -255 c4 -346 6 -350 235 -462 73 -36 177 -93 232 -127 101 -62 201\n-101 259 -101 50 0 118 25 205 74 44 25 83 46 86 46 20 0 356 177 379 200 l29\n28 9 284 c11 311 7 347 -40 398 -15 16 -114 73 -227 131 -110 55 -233 121\n-273 146 -122 76 -159 84 -254 54z m129 -83 c15 -7 84 -44 153 -83 69 -39 171\n-95 227 -124 60 -32 119 -71 145 -98 l43 -44 0 -254 c0 -299 4 -287 -120 -350\n-190 -95 -442 -214 -467 -220 -15 -4 -52 0 -85 10 -79 23 -436 202 -484 244\n-73 61 -74 67 -74 331 0 220 1 238 22 282 31 68 119 123 413 259 130 60 175\n70 227 47z\"></path>\n<path d=\"M938 1265 c-71 -39 -87 -138 -33 -209 l27 -36 -31 -35 c-26 -30 -31\n-44 -31 -89 0 -39 6 -60 21 -80 28 -35 90 -66 134 -66 44 0 106 31 134 66 46\n59 36 130 -26 184 l-35 31 19 26 c45 63 53 80 53 109 0 36 -30 78 -70 99 -37\n19 -127 19 -162 0z m126 -71 c24 -23 19 -60 -12 -95 -25 -28 -31 -30 -50 -20\n-20 11 -52 59 -52 79 0 4 9 18 20 30 24 26 72 29 94 6z m-31 -215 c71 -37 90\n-100 41 -138 -35 -28 -56 -26 -93 5 -39 32 -41 71 -5 113 29 35 28 35 57 20z\"></path>\n<path d=\"M1244 1250 c-3 -8 -8 -64 -11 -124 l-6 -108 59 2 c85 3 92 2 114 -20\n29 -29 28 -105 -2 -124 -40 -25 -67 -28 -100 -12 -40 21 -51 20 -72 -3 -24\n-27 -13 -54 29 -74 49 -24 112 -21 165 6 57 29 82 64 88 126 10 103 -67 187\n-165 179 -35 -3 -38 -1 -35 22 7 67 11 72 43 65 81 -18 139 -1 139 40 0 36\n-24 43 -137 42 -82 -1 -104 -4 -109 -17z\"></path>\n<path d=\"M564 1246 c-17 -13 -19 -28 -19 -128 l0 -113 60 -3 c91 -3 105 -9\n121 -47 17 -42 7 -74 -34 -104 -39 -27 -53 -27 -82 4 -29 31 -65 32 -80 4 -20\n-36 -4 -63 49 -88 39 -19 58 -22 94 -17 58 9 107 42 129 86 25 49 24 136 -2\n178 -27 44 -92 73 -144 65 l-39 -6 6 33 c4 18 7 39 7 48 0 13 12 14 74 9 63\n-6 76 -4 90 12 9 9 16 27 16 39 0 26 -11 29 -136 36 -69 4 -95 2 -110 -8z\"></path>\n</g>\n</svg>",
+            "content1": "Lab Grown Diamanten",
+            "image1": "<!--?xml version=\"1.0\" standalone=\"no\"?-->\n\n<svg version=\"1.0\" xmlns=\"http://www.w3.org/2000/svg\" width=\"17.000000pt\" height=\"15.000000pt\" viewbox=\"0 0 200.000000 200.000000\" preserveaspectratio=\"xMidYMid meet\">\n\n<g transform=\"translate(0.000000,200.000000) scale(0.100000,-0.100000)\" fill=\"#000000\" stroke=\"none\">\n<path d=\"M980 1790 c-30 -5 -156 -13 -280 -20 -264 -13 -253 -9 -360 -135 -39\n-47 -113 -130 -165 -186 -52 -56 -95 -105 -95 -109 0 -4 36 -53 80 -108 76\n-95 93 -121 70 -107 -5 3 -10 2 -10 -4 0 -5 4 -13 10 -16 5 -3 37 -45 71 -93\n65 -91 218 -286 304 -387 29 -33 80 -98 115 -145 81 -107 219 -269 259 -303\n17 -14 31 -31 31 -38 0 -18 49 40 107 126 26 39 75 106 109 150 60 78 187 269\n315 473 91 146 148 232 235 352 115 160 109 151 94 160 -7 4 -9 13 -6 19 4 6\n1 11 -6 11 -8 0 -69 69 -136 153 -67 83 -134 164 -150 179 l-29 27 -199 0\nc-109 1 -224 3 -254 5 -30 2 -80 0 -110 -4z m-87 -37 c-7 -2 -19 -2 -25 0 -7\n3 -2 5 12 5 14 0 19 -2 13 -5z m515 -150 c-39 -76 -76 -144 -83 -151 -10 -11\n-18 -8 -43 13 -18 15 -32 35 -32 44 0 10 -44 60 -97 111 -97 92 -97 93 -61 87\n20 -3 39 -2 43 1 6 6 208 26 307 30 l37 2 -71 -137z m214 3 c60 -75 74 -103\n42 -78 -5 4 4 -4 20 -18 37 -30 106 -103 106 -111 0 -6 -430 -22 -435 -17 -2\n2 35 81 83 177 81 164 86 172 101 153 9 -11 46 -58 83 -106z m-682 107 c0 -2\n-51 -58 -112 -125 -62 -67 -127 -137 -143 -156 l-30 -34 -63 146 c-34 80 -62\n152 -62 160 0 13 30 15 205 14 113 0 205 -3 205 -5z m207 -146 c99 -98 143\n-149 143 -165 0 -21 -3 -22 -102 -22 -57 0 -192 -3 -302 -7 -178 -5 -198 -5\n-190 9 18 32 285 328 296 328 6 0 76 -64 155 -143z m-646 72 c65 -206 81 -255\n85 -266 4 -9 -5 -11 -33 -8 -97 11 -274 14 -328 6 -33 -5 -62 -7 -64 -5 -4 4\n57 57 75 64 7 3 38 38 68 79 68 90 158 189 170 187 5 -1 17 -27 27 -57z m625\n-10 c19 -22 19 -22 -3 -8 -13 8 -23 17 -23 21 0 12 6 9 26 -13z m-500 -257\nc-10 -9 -15 2 -21 39 l-5 34 15 -34 c9 -18 14 -36 11 -39z m1171 -18 c-3 -3\n-12 -4 -19 -1 -8 3 -5 6 6 6 11 1 17 -2 13 -5z m-512 -76 c-31 -96 -114 -316\n-115 -302 0 14 77 240 91 266 6 12 6 18 -1 18 -5 0 -10 -2 -10 -4 0 -2 -16\n-47 -35 -100 -38 -109 -71 -228 -73 -267 -1 -14 -17 -75 -35 -135 -29 -92 -49\n-172 -116 -449 -6 -26 -12 -16 -45 90 -74 236 -158 502 -191 605 -41 128 -71\n231 -84 288 l-9 43 236 -7 c237 -7 377 0 367 17 -4 5 5 9 18 9 l25 0 -23 -72z\nm493 57 c3 -3 -9 -24 -27 -48 -18 -23 -80 -114 -138 -202 -302 -458 -585 -875\n-594 -875 -14 0 -10 21 12 69 11 25 27 85 35 135 9 50 38 159 65 241 28 83 66\n204 85 270 34 116 76 243 116 352 l19 52 62 5 c146 14 352 15 365 1z m-1134\n-147 c22 -78 75 -246 118 -373 152 -441 188 -558 166 -538 -18 16 -74 91 -267\n358 -35 50 -88 119 -116 155 -128 163 -362 488 -367 511 -4 16 81 24 292 27\nl135 2 39 -142z m1144 107 c-13 -19 -27 -35 -32 -35 -8 0 0 14 33 53 23 28 23\n19 -1 -18z\"></path>\n<path d=\"M1603 1132 c-110 -169 -197 -312 -191 -317 2 -2 32 44 67 103 35 59\n100 160 143 226 43 65 77 120 75 122 -2 2 -44 -58 -94 -134z\"></path>\n</g>\n</svg>",
+            "content2": "",
+            "image2": "",
+            "content3": "",
+            "image3": "",
+            "content4": "Inkl. Schmuck Etui",
+            "image4": "<svg width=\"21\" height=\"21\" xmlns=\"http://www.w3.org/2000/svg\" zoomandpan=\"magnify\" viewbox=\"0 0 150 149.999998\" preserveaspectratio=\"xMidYMid meet\" version=\"1.0\" xmlns:xlink=\"http://www.w3.org/1999/xlink\"><defs><clippath id=\"6d15ea393b\"><path d=\"M 30 4.214844 L 106 4.214844 L 106 42 L 30 42 Z M 30 4.214844 \" clip-rule=\"nonzero\"></path></clippath><clippath id=\"4422c85464\"><path d=\"M 3.5 105 L 67 105 L 67 145.964844 L 3.5 145.964844 Z M 3.5 105 \" clip-rule=\"nonzero\"></path></clippath><clippath id=\"1b3e182622\"><path d=\"M 71 105 L 136 105 L 136 145.964844 L 71 145.964844 Z M 71 105 \" clip-rule=\"nonzero\"></path></clippath><clippath id=\"223eaa99b4\"><path d=\"M 97 28 L 146.75 28 L 146.75 100 L 97 100 Z M 97 28 \" clip-rule=\"nonzero\"></path></clippath></defs><g clip-path=\"url(#6d15ea393b)\"><path fill=\"#100f0d\" d=\"M 42.085938 4.292969 L 30.59375 19.316406 L 93.828125 41.035156 L 94.722656 39.867188 L 105.324219 26.007812 L 42.085938 4.292969 \" fill-opacity=\"1\" fill-rule=\"nonzero\"></path></g><path fill=\"#100f0d\" d=\"M 127.492188 96.59375 L 93.128906 45.988281 L 32.875 25.292969 L 69.105469 77.40625 L 82.0625 82.011719 L 127.492188 96.59375 \" fill-opacity=\"1\" fill-rule=\"nonzero\"></path><g clip-path=\"url(#4422c85464)\"><path fill=\"#100f0d\" d=\"M 66.945312 127.015625 L 3.515625 105.878906 L 3.515625 124.789062 L 66.945312 145.925781 L 66.945312 127.015625 \" fill-opacity=\"1\" fill-rule=\"nonzero\"></path></g><g clip-path=\"url(#1b3e182622)\"><path fill=\"#100f0d\" d=\"M 135.292969 105.945312 C 135.25 105.949219 135.210938 105.976562 135.164062 105.976562 C 135.140625 105.976562 135.117188 105.976562 135.097656 105.976562 C 135.078125 105.976562 135.066406 105.960938 135.046875 105.960938 L 71.863281 127.015625 L 71.863281 145.925781 L 135.292969 124.789062 L 135.292969 105.945312 \" fill-opacity=\"1\" fill-rule=\"nonzero\"></path></g><path fill=\"#100f0d\" d=\"M 69.40625 122.65625 L 71.285156 122.027344 L 127.347656 103.347656 L 80.449219 86.65625 L 69.40625 83.113281 L 8.960938 102.511719 L 67.523438 122.027344 L 69.40625 122.65625 \" fill-opacity=\"1\" fill-rule=\"nonzero\"></path><g clip-path=\"url(#223eaa99b4)\"><path fill=\"#100f0d\" d=\"M 146.773438 84.292969 L 109.230469 28.996094 L 97.738281 44.019531 L 129.890625 91.371094 L 135.09375 99.035156 L 135.421875 99.140625 L 146.773438 84.292969 \" fill-opacity=\"1\" fill-rule=\"nonzero\"></path></g></svg>",
+            "content5": "2 Jahre Garantie",
+            "image5": "<svg width=\"20\" height=\"20\" xmlns=\"http://www.w3.org/2000/svg\" zoomandpan=\"magnify\" viewbox=\"0 0 150 149.999998\" preserveaspectratio=\"xMidYMid meet\" version=\"1.0\" xmlns:xlink=\"http://www.w3.org/1999/xlink\"><defs><clippath id=\"6e3f3f1f38\"><path d=\"M 10 3.273438 L 140 3.273438 L 140 146.523438 L 10 146.523438 Z M 10 3.273438 \" clip-rule=\"nonzero\"></path></clippath></defs><g clip-path=\"url(#6e3f3f1f38)\"><path fill=\"#100f0d\" d=\"M 130.566406 79.203125 C 122.109375 112.140625 103.433594 133.136719 75.046875 141.609375 C 46.699219 133.148438 28.03125 112.199219 19.558594 79.332031 C 14.25 58.738281 14.808594 39.605469 15.183594 33.386719 C 41.683594 32.550781 63.796875 16.953125 75.050781 8.808594 C 86.234375 16.875 108.40625 32.546875 134.90625 33.386719 C 135.28125 39.585938 135.847656 58.628906 130.566406 79.203125 Z M 139.492188 30.804688 C 139.371094 29.589844 138.34375 28.664062 137.121094 28.664062 C 110.679688 28.664062 88.914062 12.949219 77.21875 4.503906 L 76.445312 3.945312 C 75.609375 3.34375 74.480469 3.34375 73.648438 3.945312 L 73.046875 4.382812 C 62.171875 12.265625 39.546875 28.664062 12.96875 28.664062 C 11.746094 28.664062 10.71875 29.589844 10.597656 30.804688 C 10.5 31.761719 8.292969 54.601562 14.910156 80.382812 C 23.753906 114.832031 44.316406 137.648438 74.382812 146.375 C 74.597656 146.4375 74.824219 146.46875 75.046875 146.46875 C 75.273438 146.46875 75.496094 146.4375 75.710938 146.375 C 105.773438 137.648438 126.339844 114.832031 135.179688 80.382812 C 141.800781 54.601562 139.589844 31.761719 139.492188 30.804688 \" fill-opacity=\"1\" fill-rule=\"nonzero\"></path></g><path fill=\"#100f0d\" d=\"M 101.359375 56.378906 L 70.796875 96.085938 C 70 97.121094 68.816406 97.789062 67.515625 97.9375 C 67.332031 97.960938 67.148438 97.972656 66.960938 97.972656 C 65.851562 97.972656 64.765625 97.589844 63.898438 96.878906 L 48.5 84.300781 C 46.433594 82.609375 46.128906 79.570312 47.820312 77.507812 C 49.515625 75.445312 52.5625 75.140625 54.628906 76.832031 L 66.164062 86.257812 L 93.683594 50.5 C 95.3125 48.382812 98.347656 47.988281 100.46875 49.613281 C 102.585938 51.234375 102.984375 54.265625 101.359375 56.378906 Z M 75.046875 18.089844 C 64.714844 25.527344 45.921875 38.203125 23.304688 39.589844 C 22.707031 55.414062 23.789062 116.765625 75.046875 132.582031 C 126.296875 116.765625 127.375 55.414062 126.785156 39.589844 C 104.164062 38.195312 85.320312 25.476562 75.046875 18.089844 \" fill-opacity=\"1\" fill-rule=\"nonzero\"></path></svg>"
+          }
+        },
+        "trust_badge_4nKrcq": {
+          "type": "trust_badge",
+          "settings": {
+            "trust_image": "shopify://shop_images/INKLUSIVE_1_e2b96601-e738-4f7f-8dc0-4b55f6bbd5b7.png"
+          }
+        },
+        "custom_AKFwt8": {
+          "type": "custom",
+          "settings": {
+            "code": "<p>\n  <strong>Dein Rabattcode: Paperclipforfree</strong>\n</p>\n<p>\n  <strong>Wichtig:</strong> Damit du dein <strong>kostenloses Paperclip-Armband</strong> auch erhältst, musst du das gewünschte Armband zuerst selbst in den Warenkorb legen.\n</p>\n<p>\n  Wähle hier dein Lieblingsarmband aus:\n  <ul>\n    <li>\n      <a href=\"https://identim.de/products/paperclip-armband-925-silber-18-karat-vergoldet?_pos=2&_psq=paperclip&_ss=e&_v=1.0&_atid=IYRMhnBDhZcKTbwmQMCRgBbv7BxBFc\" target=\"_blank\">\n        ➜ Paperclip-Armband 925 Silber 18 Karat Vergoldet\n      </a>\n    </li>\n    <li>\n      <a href=\"https://identim.de/products/paperclip-armband-925-silber-rhodiniert?_pos=1&_sid=44e8cf531&_ss=r&_atid=IYRMhnBDhZcKTbwmQMCRgBbv7BxBFZ\" target=\"_blank\">\n        ➜ Paperclip-Armband 925 Silber Rhodiniert\n      </a>\n    </li>\n  </ul>\n</p>\n<p>\n  Nur wenn du das Armband im Warenkorb hast, kannst du deinen Rabattcode einlösen und bekommst es <strong>kostenlos</strong> dazu!\n</p>"
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "is_tab": true
+          }
+        },
+        "tab": {
+          "type": "tab",
+          "settings": {
+            "title": "VERSAND",
+            "content": "<p></p>",
+            "page": "versand-1"
+          }
+        },
+        "ae38ce14-33f3-4d1d-a522-eeb74810a6d0": {
+          "type": "tab",
+          "settings": {
+            "title": "RÜCKVERSAND",
+            "content": "<p></p>",
+            "page": "ruckversand"
+          }
+        },
+        "contact": {
+          "type": "contact",
+          "settings": {
+            "title": "HAST DU EINE FRAGE?",
+            "phone": false
+          }
+        }
+      },
+      "block_order": [
+        "separator_xUUj9X",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "6d1816f0-6814-4064-95a4-7d7a9a5b1ec8",
+        "df9b03bf-be37-48b8-bfda-b95ec378f104",
+        "trust_badge_4nKrcq",
+        "custom_AKFwt8",
+        "description",
+        "tab",
+        "ae38ce14-33f3-4d1d-a522-eeb74810a6d0",
+        "contact"
+      ],
+      "custom_css": [],
+      "settings": {
+        "sku_enable": false,
+        "text_nav": "<p>Über <strong>130.000 </strong>zufriedene Kunden</p>",
+        "show_top_nav": true,
+        "social_proof_background": "#f2f2f2",
+        "social_proof_text": "#000000",
+        "social_proof_image_1": "shopify://shop_images/2_7b0caeb7-2dc2-4b96-aaa2-bb0bb4f9b538.png",
+        "social_proof_image_2": "shopify://shop_images/1_4a374da3-1cb5-46ae-933f-a5eb5e8673d1.png",
+        "ppl_social_proof": "Yannick, Alex",
+        "text_social_proof": "und 30.000 lieben unsere Produkte",
+        "check": true,
+        "image_position": "left",
+        "image_size": "large",
+        "product_zoom_enable": true,
+        "thumbnail_position": "beside",
+        "thumbnail_arrows": false,
+        "mobile_layout": "full",
+        "enable_video_looping": true,
+        "product_video_style": "muted"
+      }
+    },
+    "hero_video_8qwcAL": {
+      "type": "hero-video",
+      "name": "Video hero",
+      "settings": {
+        "title": "FUTURE OF BRILLIANCE\nCOLLECTION",
+        "title_size": 40,
+        "subheading": "JETZT NEU",
+        "link_text": "",
+        "link": "",
+        "color_accent": "rgba(0,0,0,0)",
+        "text_align": "vertical-center horizontal-center",
+        "video_url": "https://youtu.be/gTg7FeIrv-I",
+        "overlay_opacity": 0,
+        "section_height": "750px",
+        "mobile_height": "auto"
+      }
+    },
+    "faq_ENCKGr": {
+      "type": "faq",
+      "blocks": {
+        "question_YzBeNb": {
+          "type": "question",
+          "settings": {
+            "title": "Lab-Grown Diamanten",
+            "text": "<p><strong>Echte Brillanz – verantwortungsvoll gefertigt</strong><br/>Unsere im Labor geschaffenen Diamanten sind zu 100 % echt – identisch in ihrer chemischen, physikalischen und optischen Struktur mit klassischen Minendiamanten, jedoch ganz ohne die negativen Folgen für Umwelt und Gesellschaft.</p><p>Jeder einzelne Stein steht für kompromisslose Qualität, transparente Herkunft und faire Bedingungen. Produziert wird unter strengen Standards – ressourcenschonend und ethisch einwandfrei.</p><p>Für unsere Schmuckstücke wählen wir ausschließlich erstklassige Diamanten nach dem 4C-Prinzip – mit einer Farbe im Bereich D–F (hochfeines Weiß) und einer Reinheit ab VS+ (keine sichtbaren Einschlüsse). So entsteht zeitlose Schönheit, die nicht nur äußerlich glänzt, sondern auch in ihrer Herkunft überzeugt.</p>"
+          }
+        },
+        "question_j8fpzA": {
+          "type": "question",
+          "settings": {
+            "title": "Recyceltes Gold",
+            "text": "<p><strong>Massives Gold mit Verantwortung – für Schmuck, der bleibt</strong><br/>Für unsere Schmuckstücke verwenden wir ausschließlich recyceltes Echtgold in 14 Karat – gewonnen in zertifizierten Scheideanstalten. So entsteht ein geschlossener Goldkreislauf, der Ressourcen schont und höchste Reinheit garantiert.</p><p>Jedes Stück wird in sorgfältiger Handarbeit in Italien gefertigt – mit Liebe zum Detail und einem klaren Bekenntnis zu Qualität und Nachhaltigkeit.</p>"
+          }
+        },
+        "question_LiEHG3": {
+          "type": "question",
+          "settings": {
+            "title": "Handgefertigt in Italien",
+            "text": "<p><strong>Hochwertige Handarbeit aus Italien – Schmuck mit Seele</strong><br/>Unsere Schmuckstücke und Verlobungsringe entstehen in präziser Handarbeit in einer traditionsreichen Manufaktur in Italien. Jeder Arbeitsschritt folgt höchsten handwerklichen Ansprüchen – vom ersten Entwurf bis zur finalen Kontrolle.</p><p>Durch einen aufwendigen Herstellungsprozess und sorgfältige Qualitätsprüfungen entsteht Schmuck, der nicht nur funkelt, sondern Generationen überdauert.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_YzBeNb",
+        "question_j8fpzA",
+        "question_LiEHG3"
+      ],
+      "custom_css": [
+        "@media screen and (min-width: 1024px) {p, li, span, div, a {font-size: 1rem; /* entspricht etwa 18px – passe ggf. an */ } h1, h2, h3, h4, h5, h6 {font-size: unset; /* stellt sicher, dass Überschriften nicht verändert werden */ }}"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "title": "Häufig gestellte Fragen"
+      }
+    },
+    "text_and_image_LkN8yg": {
+      "type": "text-and-image",
+      "name": "Image with text",
+      "settings": {
+        "image": "shopify://shop_images/icelandic-fields-nature.jpg",
+        "image2": "shopify://shop_images/facets-of-a-gemstone.jpg",
+        "image_width": 700,
+        "subtitle": "Echte Diamanten – neu gedacht:",
+        "title": "Nachhaltig, modern & kompromisslos schön",
+        "text": "<p>Mit innovativer Technologie und Respekt für unseren Planeten entstehen heute echte Diamanten – geschaffen im Labor, aber in Qualität und Schönheit nicht von natürlichen zu unterscheiden. Unsere Diamanten werden unter kontrollierten Bedingungen gefertigt – ganz ohne Minenabbau, ohne Kinderarbeit und ohne schädliche Auswirkungen auf Mensch und Umwelt.</p><p>Dabei stehen Nachhaltigkeit und Verantwortung im Mittelpunkt: Für jeden Karat sparen wir tausende Liter Wasser, verhindern massive Erdbewegungen und reduzieren CO₂-Emissionen auf ein Minimum. Das Ergebnis: Hochwertige Edelsteine mit strahlender Klarheit – ohne Kompromisse.</p><p>Willkommen in der Zukunft des Schmucks.</p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "layout": "right",
+        "divider": true
+      }
+    },
+    "16472789589d0fc33e": {
+      "type": "advanced-content",
+      "blocks": {
+        "1647278958523bc9ce-1": {
+          "type": "liquid",
+          "settings": {
+            "code": "<script src=\"https://widget.reviews.io/carousel-inline-iframeless/dist.js?_t=2023111710\"></script>\n<link rel=\"stylesheet\" href=\"https://assets.reviews.io/css/widgets/carousel-widget.css?_t=2023111710\">\n<link rel=\"stylesheet\" href=\"https://assets.reviews.io/iconfont/reviewsio-icons/style.css?_t=2023111710\">\n<div id=\"reviewsio-carousel-widget\"></div>\n<script>\n\nnew carouselInlineWidget('reviewsio-carousel-widget',{\n      /*Your REVIEWS.io account ID:*/\n      store: 'www.identim.de',\n      sku: '',\n      lang: 'de',\n      carousel_type: 'default',\n      styles_carousel: 'CarouselWidget--sideHeader--withcards',\n\n      /*Widget settings:*/\n      options:{\n        general:{\n          /*What reviews should the widget display? Available options: company, product, third_party. You can choose one type or multiple separated by comma.*/\n          review_type: 'company, product, third_party',\n          /*Minimum number of reviews required for widget to be displayed*/\n          min_reviews: '1',\n          /*Maximum number of reviews to include in the carousel widget.*/\n          max_reviews: '20',\n          address_format: 'CITY, COUNTRY',\n          /*Carousel auto-scrolling speed. 3000 = 3 seconds. If you want to disable auto-scroll, set this value to false.*/\n          enable_auto_scroll: 10000,\n        },\n        header:{\n          /*Show overall rating stars*/\n          enable_overall_stars: true,\n          rating_decimal_places: 2,\n        },\n        reviews: {\n          /*Show customer name*/\n          enable_customer_name: true,\n          /*Show customer location*/\n          enable_customer_location: true,\n          /*Show \"verified review\" badge*/\n          enable_verified_badge: true,\n          /*Show \"verified subscriber\" badge*/\n          enable_subscriber_badge: true,\n          /*Show \"I recommend this product\" badge (Only for product reviews)*/\n          enable_recommends_badge: true,\n          /*Show photos attached to reviews*/\n          enable_photos: true,\n          /*Show videos attached to reviews*/\n          enable_videos: true,\n          /*Show when review was written*/\n          enable_review_date: true,\n          /*Hide reviews written by the same customer (This may occur when customer reviews multiple products)*/\n          disable_same_customer: true,\n          /*Minimum star rating*/\n          min_review_percent: 4,\n          /*Show 3rd party review source*/\n          third_party_source: true,\n          /*Hide reviews without comments (still shows if review has a photo)*/\n          hide_empty_reviews: true,\n          /*Show product name*/\n          enable_product_name: true,\n          /*Show only reviews which have specific tags (multiple semicolon separated tags allowed i.e tag1;tag2)*/\n          tags: \"\",\n          /*Show branch, only one input*/\n          branch: \"\",\n          enable_branch_name: false,\n        },\n        popups: {\n          /*Make review items clickable (When they are clicked, a popup appears with more information about a customer and review)*/\n          enable_review_popups:  false,\n          /*Show \"was this review helpful\" buttons*/\n          enable_helpful_buttons: false,\n          /*Show how many times review was upvoted as helpful*/\n          enable_helpful_count: false,\n          /*Show share buttons*/\n          enable_share_buttons: false,\n        },\n    },\n    translations: {\n      verified_customer:  \"Verifizierter Kunde\",\n    },\n    styles:{\n      /*Base font size is a reference size for all text elements. When base value gets changed, all TextHeading and TexBody elements get proportionally adjusted.*/\n      '--base-font-size': '16px',\n      '--base-maxwidth':'100%',\n\n      /*Logo styles:*/\n      '--reviewsio-logo-style':'var(--logo-inverted)',\n\n      /*Star styles:*/\n      '--common-star-color':'#FFDC0F',\n      '--common-star-disabled-color':' rgba(0,0,0,0.25)',\n      '--medium-star-size':' 22px',\n      '--small-star-size':'19px', /*Modal*/\n      '--x-small-star-size':'16px',\n      '--x-small-star-display':'inline-flex',\n\n      /*Header styles:*/\n      '--header-order':'1',\n      '--header-width':'280px',\n      '--header-bg-start-color':'#434343',\n      '--header-bg-end-color':'#0E1311',\n      '--header-gradient-direction':'135deg',\n      '--header-padding':'1.5em',\n      '--header-border-width':'0px',\n      '--header-border-color':'rgba(0,0,0,0.1)',\n      '--header-border-radius':'0px',\n      '--header-shadow-size':'10px',\n      '--header-shadow-color':'rgba(0, 0, 0, 0.05)',\n\n      /*Header content styles:*/\n      '--header-star-color':'#FFDC0F',\n      '--header-disabled-star-color':'inherit',\n      '--header-heading-text-color':'#ffffff',\n      '--header-heading-font-size':'inherit',\n      '--header-heading-font-weight':'inherit',\n      '--header-heading-line-height':'inherit',\n      '--header-heading-text-transform':'inherit',\n      '--header-subheading-text-color':'#ffffff',\n      '--header-subheading-font-size':'inherit',\n      '--header-subheading-font-weight':'300',\n      '--header-subheading-line-height':'inherit',\n      '--header-subheading-text-transform':'inherit',\n\n      /*Review item styles:*/\n      '--item-maximum-columns':'5',/*Must be 3 or larger*/\n      '--item-background-start-color':'#ffffff',\n      '--item-background-end-color':'#ffffff',\n      '--item-gradient-direction':'135deg',\n      '--item-padding':'1.5em',\n      '--item-border-width':'1',\n      '--item-border-color':'#000000',\n      '--item-border-radius':'1',\n      '--item-shadow-size':'10px',\n      '--item-shadow-color':'#000000',\n\n      /*Heading styles:*/\n      '--heading-text-color':' #0E1311',\n      '--heading-text-font-weight':' 600',\n      '--heading-text-font-family':' inherit',\n      '--heading-text-line-height':' 1.4',\n      '--heading-text-letter-spacing':'0',\n      '--heading-text-transform':'none',\n\n      /*Body text styles:*/\n      '--body-text-color':' #0E1311',\n      '--body-text-font-weight':'400',\n      '--body-text-font-family':' inherit',\n      '--body-text-line-height':' 1.4',\n      '--body-text-letter-spacing':'0',\n      '--body-text-transform':'none',\n\n      /*Scroll button styles:*/\n      '--scroll-button-icon-color':'#0E1311',\n      '--scroll-button-icon-size':'24px',\n      '--scroll-button-bg-color':'transparent',\n\n      '--scroll-button-border-width':'0px',\n      '--scroll-button-border-color':'rgba(0,0,0,0.1)',\n\n      '--scroll-button-border-radius':'60px',\n      '--scroll-button-shadow-size':'0px',\n      '--scroll-button-shadow-color':'rgba(0,0,0,0.1)',\n      '--scroll-button-horizontal-position':'3px',\n      '--scroll-button-vertical-position':'0px',\n\n      /*Badge styles:*/\n      '--badge-icon-color':'#23A973',\n      '--badge-icon-font-size':'15px',\n      '--badge-text-color':'#0E1311',\n      '--badge-text-font-size':'inherit',\n      '--badge-text-letter-spacing':'inherit',\n      '--badge-text-transform':'inherit',\n\n      /*Author styles:*/\n      '--author-font-size':'inherit',\n      '--author-font-weight':'inherit',\n      '--author-text-transform':'inherit',\n\n      /*Product photo or review photo styles:*/\n      '--photo-video-thumbnail-size':'60px',\n      '--photo-video-thumbnail-border-radius':'0px',\n\n      /*Popup styles:*/\n      '--popup-backdrop-color':'rgba(0,0,0,0.75)',\n      '--popup-color':'#ffffff',\n      '--popup-star-color':'inherit',\n      '--popup-disabled-star-color':'inherit',\n      '--popup-heading-text-color':'inherit',\n      '--popup-body-text-color':'inherit',\n      '--popup-badge-icon-color':'inherit',\n      '--popup-badge-icon-font-size':'19px',\n      '--popup-badge-text-color':'inherit',\n      '--popup-badge-text-font-size':'14px',\n      '--popup-border-width':'0px',\n      '--popup-border-color':'rgba(0,0,0,0.1)',\n      '--popup-border-radius':'0px',\n      '--popup-shadow-size':'0px',\n      '--popup-shadow-color':'rgba(0,0,0,0.1)',\n      '--popup-icon-color':'#0E1311',\n\n      /*Tooltip styles:*/\n      '--tooltip-bg-color':'#0E1311',\n      '--tooltip-text-color':'#ffffff',\n    },\n});\n\n</script>",
+            "width": "100%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "1647278958523bc9ce-1"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": false
+      }
+    },
+    "sub": {
+      "type": "product-full-width",
+      "disabled": true,
+      "settings": {
+        "max_width": true
+      }
+    },
+    "50b49ee7-a2e9-4107-8c6f-6bf88f7fe69b": {
+      "type": "text-columns",
+      "blocks": {
+        "template--17985082097930__50b49ee7-a2e9-4107-8c6f-6bf88f7fe69b-text_block-1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/5.jpg",
+            "image_width": 650,
+            "title": "DESIGNEND IN DEUTSCHLAND",
+            "text": "<p>Jedes Schmuckstück wird inhouse von uns designed und so gestaltet, wie wir es auch selber tragen würden. Daher stehen wir zu 100% hinter allem, was wir releasen. auf unseren Social-Media Kanälen kannst du einen Blick hinter die Kulissen werfen und sehen, wie unser Team arbeitet.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "template--17985082097930__50b49ee7-a2e9-4107-8c6f-6bf88f7fe69b-text_block-2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/4.jpg",
+            "image_width": 650,
+            "title": "AUSWAHL FEINSTER MATERIALIEN",
+            "text": "<p>Bei IDENTIM® verwenden wir die hochwertigsten Materialien in der Schmuck Industrie. 925er Sterlingsilber & echtes Gold machen alle Schmuckstücke hypoallergen und natürlich nickelfrei.<br/>Es kommt niemals zu Abfärbungen oder Irritationen an der Haut.<br/>Mehr zu <a href=\"/pages/unsere-materialien\" title=\"Unsere Materialien\"><strong>UNSEREN MATERIALIEN</strong></a></p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "template--17985082097930__50b49ee7-a2e9-4107-8c6f-6bf88f7fe69b-text_block-3": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/2.jpg",
+            "image_width": 650,
+            "title": "EINMAL KAUFEN, FÜR IMMER TRAGEN",
+            "text": "<p>Jedes Schmuckstück wird mit Blick auf Langlebigkeit hergestellt, vom Entwurf über die Prototypenerstellung und Entwicklung bis hin zur Endfertigung. Wir freuen uns, dass wir mit erfahrenen Manufakturen aus Italien & Deutschland zusammenarbeiten können.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "1541b207-68c8-4ef4-af66-9d87cf6a5ad7": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/7.jpg",
+            "image_width": 650,
+            "title": "ETUI-SERVICE & ECHTHEITSZERTIFIKAT",
+            "text": "<p>Dein Schmuckstück wird immer in einem Gratis Etui geliefert! Die hochwertige Verarbeitung und die goldene Aufschrift, rücken deinen Schmuck repräsentativ ins richtige Licht. Zudem erhätst du ein Echtheitszertifikat zu jedem Piece geliefert, welches den genauen Gold- oder Silberanteil deines Schmuckstückes beschreibt und Zertifiziert.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--17985082097930__50b49ee7-a2e9-4107-8c6f-6bf88f7fe69b-text_block-1",
+        "template--17985082097930__50b49ee7-a2e9-4107-8c6f-6bf88f7fe69b-text_block-2",
+        "template--17985082097930__50b49ee7-a2e9-4107-8c6f-6bf88f7fe69b-text_block-3",
+        "1541b207-68c8-4ef4-af66-9d87cf6a5ad7"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "left",
+        "divider": false
+      }
+    },
+    "c1a9805f-8f20-4538-b62c-933dbe030db7": {
+      "type": "advanced-content",
+      "blocks": {
+        "template--17985082097930__c1a9805f-8f20-4538-b62c-933dbe030db7-liquid-1": {
+          "type": "liquid",
+          "settings": {
+            "code": "<script src=\"https://widget.reviews.io/polaris/build.js\"></script>\n<div id=\"ReviewsWidget\"></div>\n<script>\nnew ReviewsWidget('#ReviewsWidget', {\n//Your REVIEWS.io Store ID and widget type:\nstore: 'www.identim.de',\nwidget: 'polaris',\n\n//Content settings (store_review,product_review,third_party_review,questions). Choose what to display in this widget:\noptions: {\n    types: 'product_review',\n    lang: 'de',\n    //Possible layout options: bordered, large and reverse.\n    layout: '',\n    //How many reviews & questions to show per page?\n    per_page: 3,\n    store_review:{\n      hide_if_no_results: true,\n    },\n    third_party_review:{\n      hide_if_no_results: true,\n    },\n    product_review: {\n      sku: \"{{ product.variants | map: 'sku' | join: ';' }};{{ product.variants | map: 'id' | join: ';' }}\",\n      enable_rich_snippets: true,\n\n      /* Your custom Structured Data */\n      structured_data: {\n\n        category: {{ product.type | json }},\n        {% capture gtin_length %}{{ product.variants.first.barcode | size }}{% endcapture %}\n\n\n        {% if gtin_length == \"14\" %}\n           gtin14:\"{{product.variants.first.barcode}}\",\n        {% elsif gtin_length == \"13\" %}\n           gtin13:\"{{product.variants.first.barcode}}\",\n        {% elsif gtin_length == \"12\" %}\n           gtin12:\"{{product.variants.first.barcode}}\",\n        {% endif %}\n\n        url: \"{{ shop.url }}{{ product.url }}\",\n\n        {%- if product.featured_image -%}\n          image: \"https:{{ product.featured_image | product_img_url: 'grande' }}\",\n        {%- endif -%}\n\n        {% if variant.image %}\n          {% assign variant_image_size = variant.image.width | append: 'x' %}\n          image: \"http:{{ variant.image.src | img_url: variant_image_size }}\",\n        {% endif %}\n\n        description: \"{{ product.description | strip_html | strip_newlines | escape }}\",\n        {% assign ruk_current_variant = product.selected_or_first_available_variant %}\n        {% assign ruk_variant_count = product.variants | size %}\n        {% assign ruk_count = 0 %}\n\n        {% if product.variants %}\n          {% assign ruk_count = ruk_count | plus: 1 %}\n\n          offers: [{\n              type: \"Offer\",\n              priceCurrency: \"{{ cart.currency.iso_code }}\",\n              price: \"{{ ruk_current_variant.price | money_without_currency }}\",\n              itemCondition: \"http://schema.org/NewCondition\",\n              availability: \"http://schema.org/{% if product.available %}InStock{% else %}OutOfStock{% endif %}\",\n              url: \"{{ shop.url }}{{ ruk_current_variant.url }}\",\n\n              {% if ruk_current_variant.image %}\n                  {% assign variant_image_size = ruk_current_variant.image.width | append: 'x' %}\n                  image: \"https:{{ ruk_current_variant.image.src | img_url: variant_image_size }}\",\n              {% else %}\n                  image: \"https:{{ product.featured_image.src | img_url: 'grande' }}\",\n              {% endif %}\n\n              {% if ruk_current_variant.title != 'Default Title' %}\n                  name: \"{{ product.title | strip_html | escape }} - {{ fa_current_variant.title | escape }}\",\n              {% else %}\n                  name: \"{{ product.title | strip_html | escape }}\",\n              {% endif %}\n\n              {% if ruk_current_variant.barcode.size == 12 %}\n                  gtin12: \"{{ ruk_current_variant.barcode }}\",\n              {% endif %}\n\n              {% if ruk_current_variant.barcode.size == 13 %}\n                  gtin13: \"{{ ruk_current_variant.barcode }}\",\n              {% endif %}\n\n              {% if ruk_current_variant.barcode.size == 14 %}\n                  gtin14: \"{{ ruk_current_variant.barcode }}\",\n              {% endif %}\n\n              {% if ruk_current_variant.sku != blank %}\n                  sku: \"{{ ruk_current_variant.sku }}\",\n              {% else %}\n                  sku: \"{{ ruk_current_variant.id }}\",\n              {% endif %}\n\n              {% if product.description != blank %}\n                  description: \"{{ product.description | strip_html | escape | strip_newlines }}\",\n              {% endif %}\n\n              priceValidUntil: \"{{ 'now' | date: '%s' | plus: 31536000 | date: '%Y-%m-%d' | uri_encode | replace:'+','%20' }}\"\n          }],\n        {% endif %}\n\n        brand: {\n          type: 'Brand',\n          name: '{{ product.vendor | escape }}',\n        },\n      },\n    },\n\n    /* Toggle Options */\n    questions:{\n          hide_if_no_results:false,\n          enable_ask_question:true,\n          show_dates:true,\n          grouping:\"{{ product.variants | map: 'sku' | join: ';' }};{{ product.variants | map: 'id' | join: ';' }}\"\n    },\n\n    //Header settings:\n    header:{\n        enable_summary: true, //Show overall rating & review count\n        enable_ratings: true,\n        enable_attributes: true,\n        enable_image_gallery: true, //Show photo & video gallery\n        enable_percent_recommended: false, //Show what percentage of reviewers recommend it\n        enable_write_review: true, //Show \"Write Review\" button\n        enable_ask_question: false, //Show \"Ask Question\" button\n        enable_sub_header: false, //Show subheader\n        rating_decimal_places: 2,\n        use_write_review_button:  false, //Show \"be the first to leave a review\" text as a button\n    },\n\n    //Filtering settings:\n    filtering:{\n        enable: false, //Show filtering options\n        enable_text_search: false, //Show search field\n        enable_sorting: true, //Show sorting options (most recent, most popular)\n        enable_product_filter: true, //Show product options filter\n        enable_media_filter: false, //Show reviews with images/video/media options\n        enable_overall_rating_filter: false, //Show overall rating breakdown filter\n        enable_language_filter: false, // Filter by review language\n        enable_language_filter_language_change: false, // Update widget language based on language selected\n        enable_ratings_filters: true, //Show product attributes filter\n        enable_attributes_filters: true, //Show author attributes filter\n    },\n\n    //Review settings:\n    reviews:{\n        enable_avatar: false, //Show author avatar\n        enable_reviewer_name:  true, //Show author name\n        enable_reviewer_address:  true, //Show author location\n        reviewer_address_format: 'city, country', //Author location display format\n        enable_verified_badge: true, //Show \"Verified Customer\" badge\n        enable_subscriber_badge: true, //Show \"Verified Subscriber\" badge\n        review_content_filter: 'undefined', //Filter content\n        enable_reviewer_recommends: true, //Show \"I recommend it\" badge\n        enable_attributes: true, //Show author attributes\n        enable_product_name: true, //Show display product name\n        enable_review_title: true, //Show review title\n        enable_replies: false, //Show review replies\n        enable_images: true, //Show display review photos\n        enable_ratings: true, //Show product attributes (additional ratings)\n        enable_share: false, //Show share buttons\n        enable_helpful_vote: false, //Show \"was this helpful?\" section\n        enable_helpful_display: false, //Show how many times times review upvoted\n        enable_report: false, //Show report button\n        enable_date: true, //Show when review was published\n        enable_third_party_source: true, // Show third party source\n\n\n    },\n},\n//Translation settings\ntranslations: {\n    'Verifizierter Kunde': 'Verifizierter Kunde'\n},\n//Style settings:\nstyles: {\n    //Base font size is a reference size for all text elements. When base value gets changed, all TextHeading and TexBody elements get proportionally adjusted.\n    '--base-font-size': '16px',\n\n    //Button styles (shared between buttons):\n    '--common-button-font-family': 'inherit',\n    '--common-button-font-size':'16px',\n    '--common-button-font-weight':'500',\n    '--common-button-letter-spacing':'0',\n    '--common-button-text-transform':'none',\n    '--common-button-vertical-padding':'10px',\n    '--common-button-horizontal-padding':'20px',\n    '--common-button-border-width':'2px',\n    '--common-button-border-radius':'0px',\n\n    //Primary button styles:\n    '--primary-button-bg-color': '#0E1311',\n    '--primary-button-border-color': '#0E1311',\n    '--primary-button-text-color': '#ffffff',\n\n    //Secondary button styles:\n    '--secondary-button-bg-color': 'transparent',\n    '--secondary-button-border-color': '#0E1311',\n    '--secondary-button-text-color': '#0E1311',\n\n    //Star styles:\n    '--common-star-color': '#FFDC0F',\n    '--common-star-disabled-color': 'rgba(0,0,0,0.25)',\n    '--medium-star-size': '22px',\n    '--small-star-size': '19px',\n\n    //Heading styles:\n    '--heading-text-color': '#0E1311',\n    '--heading-text-font-weight': '600',\n    '--heading-text-font-family': 'inherit',\n    '--heading-text-line-height': '1.4',\n    '--heading-text-letter-spacing': '0',\n    '--heading-text-transform': 'none',\n\n    //Body text styles:\n    '--body-text-color': '#0E1311',\n    '--body-text-font-weight': '400',\n    '--body-text-font-family': 'inherit',\n    '--body-text-line-height': '1.4',\n    '--body-text-letter-spacing': '0',\n    '--body-text-transform': 'none',\n\n    //Input field styles:\n    '--inputfield-text-font-family': 'inherit',\n    '--input-text-font-size': '14px',\n    '--inputfield-text-font-weight': '400',\n    '--inputfield-text-color': '#0E1311',\n    '--inputfield-border-color': 'rgba(0,0,0,0.2)',\n    '--inputfield-background-color': 'transparent',\n    '--inputfield-border-width': '1px',\n    '--inputfield-border-radius': '0px',\n\n    '--common-border-color': 'rgba(0,0,0,0.15)',\n    '--common-border-width': '1px',\n    '--common-sidebar-width': '190px',\n\n    //Slider indicator (for attributes) styles:\n    '--slider-indicator-bg-color': 'rgba(0,0,0,0.1)',\n    '--slider-indicator-button-color': '#0E1311',\n    '--slider-indicator-width': '190px',\n\n    //Badge styles:\n    '--badge-icon-color': '#2FB898',\n    '--badge-icon-font-size': 'inherit',\n    '--badge-text-color': '#0E1311',\n    '--badge-text-font-size': 'inherit',\n    '--badge-text-letter-spacing': 'inherit',\n    '--badge-text-transform': 'inherit',\n\n    //Author styles:\n    '--author-font-size': 'inherit',\n    '--author-text-transform': 'none',\n\n    //Author avatar styles:\n    '--avatar-thumbnail-size': '60px',\n    '--avatar-thumbnail-border-radius': '100px',\n    '--avatar-thumbnail-text-color': '#0E1311',\n    '--avatar-thumbnail-bg-color': 'rgba(0,0,0,0.1)',\n\n    //Product photo or review photo styles:\n    '--photo-video-thumbnail-size': '80px',\n    '--photo-video-thumbnail-border-radius': '0px',\n\n    //Media (photo & video) slider styles:\n    '--mediaslider-scroll-button-icon-color': '#0E1311',\n    '--mediaslider-scroll-button-bg-color': 'rgba(255, 255, 255, 0.85)',\n    '--mediaslider-overlay-text-color': '#ffffff',\n    '--mediaslider-overlay-bg-color': 'rgba(0, 0, 0, 0.8))',\n    '--mediaslider-item-size': '110px',\n\n    //Pagination & tabs styles (normal):\n    '--pagination-tab-text-color': '#0E1311',\n    '--pagination-tab-text-transform': 'none',\n    '--pagination-tab-text-letter-spacing': '0',\n    '--pagination-tab-text-font-size': '14px',\n    '--pagination-tab-text-font-weight': '600',\n\n    //Pagination & tabs styles (active):\n    '--pagination-tab-active-text-color': '#0E1311',\n    '--pagination-tab-active-text-font-weight': '600',\n    '--pagination-tab-active-border-color': '#0E1311',\n    '--pagination-tab-border-width': '3px',\n},\n});\n</script>",
+            "width": "100%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "template--17985082097930__c1a9805f-8f20-4538-b62c-933dbe030db7-liquid-1"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": false
+      }
+    },
+    "recently-viewed": {
+      "type": "recently-viewed",
+      "settings": {
+        "recent_count": 5
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "settings": {
+        "show_product_recommendations": true,
+        "product_recommendations_heading": "Das wird Dir auch gefallen",
+        "related_count": 5
+      }
+    },
+    "e5852d96-6b51-4efe-b067-70abad60fc82": {
+      "type": "text-with-icons",
+      "blocks": {
+        "template--17985082097930__e5852d96-6b51-4efe-b067-70abad60fc82-item-1": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-box",
+            "custom_icon": "shopify://shop_images/Kopie_von_Design_ohne_Titel_5.png",
+            "custom_icon_width": 50,
+            "title": "Über 130.000 zufriedene Kunden",
+            "content": ""
+          }
+        },
+        "template--17985082097930__e5852d96-6b51-4efe-b067-70abad60fc82-item-2": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-phone",
+            "custom_icon": "shopify://shop_images/Kopie_von_Design_ohne_Titel_6.png",
+            "custom_icon_width": 50,
+            "title": "Wasserfester Schmuck",
+            "content": ""
+          }
+        },
+        "template--17985082097930__e5852d96-6b51-4efe-b067-70abad60fc82-item-3": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-lock",
+            "custom_icon": "shopify://shop_images/Kopie_von_Design_ohne_Titel_3.png",
+            "custom_icon_width": 50,
+            "title": "Schneller & Kostenloser Versand in DE",
+            "content": ""
+          }
+        },
+        "template--17985082097930__e5852d96-6b51-4efe-b067-70abad60fc82-item-4": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-email",
+            "custom_icon": "shopify://shop_images/Kopie_von_Design_ohne_Titel_8.png",
+            "custom_icon_width": 50,
+            "title": "Verschiedenste Gravurmöglichkeiten",
+            "content": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--17985082097930__e5852d96-6b51-4efe-b067-70abad60fc82-item-1",
+        "template--17985082097930__e5852d96-6b51-4efe-b067-70abad60fc82-item-2",
+        "template--17985082097930__e5852d96-6b51-4efe-b067-70abad60fc82-item-3",
+        "template--17985082097930__e5852d96-6b51-4efe-b067-70abad60fc82-item-4"
+      ],
+      "custom_css": [
+        "h2 {text-align: center;}"
+      ],
+      "settings": {
+        "title": "WAS UNSBESONDERS MACHT!",
+        "background": "#f2f2f2",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "collection-return": {
+      "type": "collection-return",
+      "disabled": true,
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "hero_video_8qwcAL",
+    "faq_ENCKGr",
+    "text_and_image_LkN8yg",
+    "16472789589d0fc33e",
+    "sub",
+    "50b49ee7-a2e9-4107-8c6f-6bf88f7fe69b",
+    "c1a9805f-8f20-4538-b62c-933dbe030db7",
+    "recently-viewed",
+    "product-recommendations",
+    "e5852d96-6b51-4efe-b067-70abad60fc82",
+    "collection-return"
+  ]
+}

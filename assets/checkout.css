@@ -1,0 +1,111 @@
+.benefits_sec h4 {
+    text-align: center;
+    font-weight: 400;
+    color: #000;
+    margin: 20px;
+    font-size: 14px;
+      width: 100%;
+    white-space: nowrap;
+}
+.order-summary__sections {
+    height: auto;
+}
+  .main_wrap-benefits_sec {
+    padding-top: 10px;
+}
+.benefits_sec {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.benefits_sec .benefits_inner {
+    display: flex;
+}
+.benefits_sec .benefits_inner img {
+    width: 40px;
+  margin-right: 10px;
+  height:100%;
+}
+.benefits_sec .benefits_inner .benefits_heading {
+    font-weight: 700;
+    font-size: 14px;
+      color: #000;
+}
+.benefits_sec .benefits_inner .desc_benefits {
+    font-size: 14px;
+    font-weight: 400;
+      color: #000;
+}
+      .for_mob .main_wrap-benefits_sec {
+        display: none;
+    }
+
+.benefit_heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.benefit_heading .line {
+    background: #C8C8C8;
+    height: 1px;
+    width: 100%;
+}
+
+  @media screen and (max-width:999px){
+    .for_desk .main_wrap-benefits_sec {
+        display: none;
+    }
+   .for_mob .main_wrap-benefits_sec {
+        display: block;
+        border: 0;
+        padding-top: 20px;
+    }
+    .benefits_sec .benefits_inner {
+        flex-direction: row;
+    }
+    .benefits_sec .benefits_inner img {
+        margin-right: 10px;
+        width: 35px;
+    }
+    .benefits_sec {
+        gap: 15px;
+    }
+    .benefits_sec .benefits_inner .benefits_heading {
+        font-size: 13px;
+    }
+    
+    .benefits_sec .benefits_inner .desc_benefits {
+        font-size: 13px;
+    }
+    .benefits_sec h4 {
+        margin: 10px 15px;
+    }
+  }
+
+@media screen and (max-width: 768px) {
+.methods-of-payment-checkout {
+  text-align:center; 
+  padding-bottom: 10px;
+}
+  }
+
+@media screen and (min-width: 769px) {
+.methods-of-payment-checkout {
+  text-align:center; 
+  padding-top: 10px;
+}
+  }
+
+.methods-of-payment-checkout {
+  display:none
+}
+
+.benefits_section{
+  display:none;
+}
+
+
+.content-box__row[data-gateway-name="paypal"]+div.content-box__row{
+  order: -1; 
+}
+

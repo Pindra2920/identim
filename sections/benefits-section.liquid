@@ -1,0 +1,53 @@
+<div class="main_wrap-benefits_sec">
+<div class="benefits_sec">
+  <div class="benefit_heading">
+    <span class="line"></span>
+  <h4>{{ section.settings.main_heading }}</h4>
+     <span class="line"></span>
+  </div>
+  {% for block in section.blocks %}
+      <div class="benefits_inner">
+        <img src="{{ block.settings.trst_img | img_url : 'master' }}">
+        <div class="benefits_content">
+          <p class="benefits_heading">{{ block.settings.trst_heading }}</p>
+          <p class="desc_benefits">{{ block.settings.trst_desc }}</p>
+        </div>
+      </div>
+    {% endfor %}
+</div>
+</div>
+{% schema %}
+  {
+    "name": "Benefits section",
+    "settings": 
+    [        {
+          "id": "main_heading",
+          "type": "text",
+          "label": "Main Heading"
+    }
+    ],
+    "blocks": [
+    {
+      "type": "text",
+      "name": "Benefit",
+      "settings": [
+        {
+          "id": "trst_img",
+          "type": "image_picker",
+          "label": "Benefits Icon"
+        },
+        {
+          "id": "trst_heading",
+          "type": "text",
+          "label": "Benefits Heading"
+        },
+        {
+          "id": "trst_desc",
+          "type": "textarea",
+          "label": "Benefits description"
+        }
+      ]
+    }
+    ]
+  }
+{% endschema %}

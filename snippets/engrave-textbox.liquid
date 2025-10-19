@@ -1,0 +1,178 @@
+<div class="engrave-textbox">
+  {%- comment -%}
+  <div class="line-item-property__field">
+    <label for="" style="margin-bottom: 10px;">Engrave Text</label><br>
+    <input type="hidden" name="properties[_Front side]" value="No">
+    <input type="hidden" name="properties[_Back side]" value="No">
+    <label for="front-side" class="label-cbx">
+      <input id="front-side" type="checkbox" class="invisible" name="properties[_Front side]" value="Yes" onchange="onChangeEngrave(this, '.front-side__field')">
+      <div class="checkbox">
+        <svg width="20px" height="20px" viewBox="0 0 20 20">
+          <path d="M3,1 L17,1 L17,1 C18.1045695,1 19,1.8954305 19,3 L19,17 L19,17 C19,18.1045695 18.1045695,19 17,19 L3,19 L3,19 C1.8954305,19 1,18.1045695 1,17 L1,3 L1,3 C1,1.8954305 1.8954305,1 3,1 Z"></path>
+          <polyline points="4 11 8 15 16 6"></polyline>
+        </svg>
+      </div>
+      <span>Front Side</span>
+    </label>
+    &nbsp;&nbsp;
+    <label for="back-side" class="label-cbx">
+      <input id="back-side" type="checkbox" class="invisible" name="properties[_Back side]" value="Yes" onchange="onChangeEngrave(this, '.back-side__field')">
+      <div class="checkbox">
+        <svg width="20px" height="20px" viewBox="0 0 20 20">
+          <path d="M3,1 L17,1 L17,1 C18.1045695,1 19,1.8954305 19,3 L19,17 L19,17 C19,18.1045695 18.1045695,19 17,19 L3,19 L3,19 C1.8954305,19 1,18.1045695 1,17 L1,3 L1,3 C1,1.8954305 1.8954305,1 3,1 Z"></path>
+          <polyline points="4 11 8 15 16 6"></polyline>
+        </svg>
+      </div>
+      <span>Back Side</span>
+    </label>
+    <br>
+  </div>
+  {%- endcomment -%}
+  
+  <div class="line-property__field front-side__field" style="display: none;">
+    <label for="front-side-engraving-text">Gravur Text auf der Vorderseite</label><br>
+    <input required class="required" disabled id="front-side-engraving-text" type="text" name="properties[Gravur Vorderseite]">
+  </div>
+  <div class="line-property__field back-side__field" style="display: none;">
+    <label for="back-side-engraving-text">Gravur Text auf der Rückseite</label><br>
+    <input required class="required" disabled id="back-side-engraving-text" type="text" name="properties[Gravur Rückseite]">
+  </div>
+  <p></p>
+  
+  <script>
+    {%- comment -%}
+    function onChangeEngrave(input, elem) {
+      console.log(input.checked);
+      $(elem).toggle(input.checked).find('input').prop('disabled', !input.checked);
+    }
+    {%- endcomment -%}
+  </script>
+  
+  <style>
+    .line-property__field input{
+      width: 100%;
+    }
+    
+    .line-property__field label{
+      margin-top: 10px;
+    }
+    
+    .engrave-textbox label{
+      font-size: 11.4px;
+      display: inline-block;
+    }
+    
+    {%- comment -%}
+    .label-cbx {
+      user-select: none;
+      cursor: pointer;
+      margin-bottom: 0;
+      display: inline-block;
+      line-height: 20px;
+    }
+    .label-cbx input:checked + .checkbox {
+      border-color: {{ settings.accent_secondary }};
+    }
+    .label-cbx input:checked + .checkbox svg path {
+      fill: {{ settings.accent_secondary }};
+    }
+    .label-cbx input:checked + .checkbox svg polyline {
+      stroke-dashoffset: 0;
+    }
+    .label-cbx:hover .checkbox svg path {
+      stroke-dashoffset: 0;
+    }
+    .label-cbx .checkbox {
+      position: relative;
+      top: 2px;
+      float: left;
+      margin-right: 8px;
+      width: 20px;
+      height: 20px;
+      border: 2px solid #C8CCD4;
+      border-radius: 3px;
+    }
+    .label-cbx .checkbox svg {
+      position: absolute;
+      top: -2px;
+      left: -2px;
+    }
+    .label-cbx .checkbox svg path {
+      fill: none;
+      stroke: {{ settings.accent_secondary }};
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 71px;
+      stroke-dashoffset: 71px;
+      transition: all 0.6s ease;
+    }
+    .label-cbx .checkbox svg polyline {
+      fill: none;
+      stroke: #FFF;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 18px;
+      stroke-dashoffset: 18px;
+      transition: all 0.3s ease;
+    }
+    .label-cbx > span {
+      pointer-events: none;
+      vertical-align: middle;
+    }
+
+    .cntr {
+      position: absolute;
+      top: 45%;
+      left: 0;
+      width: 100%;
+      text-align: center;
+    }
+
+    .invisible {
+      position: absolute;
+      z-index: -1;
+      width: 0;
+      height: 0;
+      opacity: 0;
+    }
+    {%- endcomment -%}
+  </style>
+  
+  <script>
+    {%- if product.handle contains "gravur" -%}
+      document.addEventListener('jQuery:loaded', function() {
+        //console.log('variantChange....In....');
+        document.addEventListener('variant:change', function() { //console.log('variantChange....trigg....');
+          gravur_val = $('label[for^="SingleOptionSelector-{{ product.id }}"]:contains("Gravur")+.variant-input-wrap>.variant__input-{{ product.id }}').val();
+          
+//           nodelist = document.querySelectorAll('label[for^="SingleOptionSelector-{{ product.id }}"]');
+//           gravur_val = nodelist.item(nodelist.length - 1).innerText;
+//           var items = document.getElementsByTagName("*");
+//           for (var i = 0; i < items.length; i++) {
+//             if (items[i].innerHTML.indexOf("word") != -1) { 
+//               // Do your magic
+//             }
+//           }
+                                                                
+          if (gravur_val) {
+            $('.line-property__field').hide().find('input').prop('disabled', true);
+            if (gravur_val.indexOf("VORDER") != -1) {
+              $('.front-side__field').show().find('input').prop('disabled', false);
+            } 
+            if (gravur_val.indexOf("RÜCKSEITE") != -1) {
+              $('.back-side__field').show().find('input').prop('disabled', false);
+            }
+          }
+        });
+        
+        var event = document.createEvent("Event");
+        event.initEvent("variant:change", false, true); 
+        
+        document.dispatchEvent(event);
+        
+      });
+    {%- endif -%}
+  </script>
+</div>

@@ -1,0 +1,49 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "16473476458fba370a": {
+      "type": "rich-text",
+      "blocks": {
+        "1647347645e4994911-0": {
+          "type": "heading",
+          "settings": {
+            "title": "Unsere Story"
+          }
+        },
+        "1647347645e4994911-1": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Seit 2009 steht unser Familienunternehmen mit Sitz in Deutschland für stilvollen und modernen Schmuck aus echtem Gold & Silber. Unser inhabergeführtes Unternehmen wird von den Söhnen Yasin und Kubilay in zweiter Generation geführt, wodurch es neuen frischen Wind bekommt.</p><p>Im ortsansässigen Juweliergeschäft entstand der Wunsch, mit unserer Marke hochwertigen und bezahlbaren Schmuck aus echtem Gold und Silber für jeden zu ermöglichen. Durch unseren Onlineshop können wir Kunden in Deutschland und Österreich erfreuen.</p><p>Die große Vielfalt an modischem Schmuck für Damen und Herren aus eigener Produktion repräsentiert unsere Leidenschaft für unsere Arbeit.</p><p>Der Prozess vom Entwerfen der Designs bis zum fertigen Schmuckstück benötigt nicht nur Kreativität und Geduld, sondern auch Passion, welche wir mit viel Herz einbringen. Gemeinsam mit Herstellern aus aller Welt verwirklichen wir unsere Vorstellungen von außergewöhnlichen Schmuckstücken in feinster Qualität, um die Ansprüche unserer Kunden zu erfüllen.</p><p>Der direkte Kontakt zum Hersteller ermöglicht uns ein hohes Maß an Ersparnis, das wir gerne an unsere Kunden weitergeben.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "1647347645e4994911-0",
+        "1647347645e4994911-1"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "16473476458fba370a"
+  ]
+}

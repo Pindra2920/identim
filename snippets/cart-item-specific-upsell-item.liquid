@@ -1,0 +1,69 @@
+<div class="grid-product__upsell grid-product grid-product__has-quick-shop" data-product-handle="{{ product.handle }}" data-product-id="{{ product.id }}">
+  {%- liquid
+    assign preview_image = product.featured_media.preview_image
+    assign img_url = preview_image | img_url: '1x1' | replace: '_1x1.', '_{width}x.'
+    -%}
+  <div class="grid-product__image">
+    <img class="lazyload"
+      data-src="{{ img_url }}" data-widths="[360, 540, 720, 900, 1080]"
+      data-aspectratio="{{ preview_image.aspect_ratio }}" data-sizes="auto"
+      alt="{{ preview_image.alt | escape }}">
+  </div>
+  {%- if product.metafields.my_fields.produktmaterial_ != blank -%}
+    <div class="grid-product__material" style="background-color:{{ settings.background_material_banner }};">
+      {{- product.metafields.my_fields.produktmaterial_ -}}
+    </div>
+  {%- endif -%}
+  <div class="grid-product__content">                      
+    <div class="grid-product__title grid-product__title--{{ settings.type_product_style }}">{{ product.title }}</div>
+    <div class="ruk_rating_snippet" data-reviewsio-sku="{{ product.handle }};{{ product.variants | map:'sku' | join: ';' }};{{ product.variants | map: 'id' | join: ';' }}"></div>
+    <div class="grid-product__price">
+      {%- if on_sale -%}
+        <span class="visually-hidden">{{ 'products.general.regular_price' | t }}</span>
+        <span class="grid-product__price--original">{{ product.compare_at_price | money }}</span>
+        <span class="visually-hidden">{{ 'products.general.sale_price' | t }}</span>
+      {%- endif -%}
+      {%- if product.price_varies -%}
+        {%- assign price = product.price_min | money -%}
+        {{ 'products.general.from_text_html' | t: price: price }}
+      {%- else -%}
+        {{ product.price | money }}
+      {%- endif -%}
+      {%- if on_sale -%}
+        {%- if settings.product_save_amount -%}
+          {%- if settings.product_save_type == 'dollar' -%}
+            {%- capture saved_amount -%}
+              {{ product.compare_at_price | minus: product.price | money }}
+            {%- endcapture -%}
+          {%- else -%}
+            {%- capture saved_amount -%}
+              {{ product.compare_at_price | minus: product.price | times: 100.0 | divided_by: product.compare_at_price | round }}%
+            {%- endcapture -%}
+          {%- endif -%}
+          <span class="grid-product__price--savings">
+            {{ 'products.general.save_html' | t: saved_amount: saved_amount }}
+          </span>
+        {%- endif -%}
+      {%- endif -%}
+
+      {%- assign product_variant = product.selected_or_first_available_variant -%}
+      {%- if product_variant.unit_price_measurement -%}
+        <div class="product__unit-price">
+          {%- capture unit_price_base_unit -%}
+            {%- if product_variant.unit_price_measurement -%}
+              {%- if product_variant.unit_price_measurement.reference_value != 1 -%}
+                {{ product_variant.unit_price_measurement.reference_value }}
+              {%- endif -%}
+              {{ product_variant.unit_price_measurement.reference_unit }}
+            {%- endif -%}
+          {%- endcapture -%}
+
+          {{ product_variant.unit_price | money }} / {{ unit_price_base_unit }}
+        </div>
+      {%- endif -%}
+    </div>
+  </div>
+  <button class="btn grid-product__addcart-btn quick-product__btn quick-product__btn--not-ready js-modal-open-quick-modal-{{ product.id }}">
+    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28"><path d="M20.94 19h-8.88c-1.38 0-2.58-.94-2.91-2.27L7.03 8.24A1 1 0 0 1 8 7h17a1.003 1.003 0 0 1 .97 1.24l-2.12 8.48A2.995 2.995 0 0 1 20.94 19zM9.28 9l1.81 7.24c.11.45.51.76.97.76h8.88c.46 0 .86-.31.97-.76L23.72 9z" fill="currentColor"></path><path d="M8 9c-.46 0-.86-.31-.97-.76L6.22 5H3c-.55 0-1-.45-1-1s.45-1 1-1h4c.46 0 .86.31.97.76l1 4A1 1 0 0 1 8 9zM11 25c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zM22 25c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z" fill="currentColor"></path></svg>
+  </button>
+</div>

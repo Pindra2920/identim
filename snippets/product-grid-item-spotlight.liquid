@@ -1,0 +1,74 @@
+{% comment %}
+Arguments
+- product: product object
+- [per_row]: number of items per row
+- [quick_shop_enable]: boolean
+- [collection]: collection object
+{% endcomment %}
+
+{%- liquid
+  unless per_row
+  assign per_row = 4
+  endunless
+
+  case per_row
+  when 1
+  assign grid_item_width = ''
+  when 2
+  assign grid_item_width = 'medium-up--one-half'
+  when 3
+  assign grid_item_width = 'small--one-half medium-up--one-third'
+  when 4
+  assign grid_item_width = 'small--one-half medium-up--one-quarter'
+  when 5
+  assign grid_item_width = 'small--one-half medium-up--one-fifth'
+  when 6
+  assign grid_item_width = 'small--one-half medium-up--one-sixth'
+  endcase
+
+  assign on_sale = false
+  if product.compare_at_price > product.price
+  assign on_sale = true
+  endif
+
+  assign product_tags = product.tags | join: ','
+  assign has_custom_label = false
+  if product.metafields.theme.label and product.metafields.theme.label != blank
+  assign has_custom_label = true
+  assign custom_label = product.metafields.theme.label.value
+  elsif product_tags contains '_label_'
+  for tag in product.tags
+  if tag contains '_label_'
+  assign tag_starts_with = tag | slice: 0
+  if tag_starts_with == '_'
+  assign has_custom_label = true
+  assign custom_label = tag | replace: '_label_', ''
+  endif
+  endif
+  endfor
+  endif
+-%}
+<div class="{{cssClass}} ads-product-grid-spotlight grid__item grid-product {{ grid_item_width }}{% if quick_shop_enable %} grid-product__has-quick-shop{% endif %}"
+  data-aos="row-of-{{ per_row }}" data-product-handle="{{ product.handle }}" data-product-id="{{ product.id }}">
+  
+  {%- liquid
+    assign fixed_aspect_ratio = false
+    unless settings.product_grid_image_size == 'natural'
+    assign fixed_aspect_ratio = true
+    endunless
+
+    assign preview_image = product.featured_media.preview_image
+    assign img_url = preview_image | img_url: '1x1' | replace: '_1x1.', '_{width}x.'
+    -%}
+    
+  <div class="grid-product__content material_badges">
+    <div class="grid-product__image-mask">
+      <div class="image-wrap" style="height: 0; padding-bottom: {{ 100 | divided_by: preview_image.aspect_ratio }}%;">
+        <img class="grid-product__image lazyload" data-src="{{ img_url }}" data-widths="[360, 540, 720, 900, 1080]" data-aspectratio="{{ preview_image.aspect_ratio }}" data-sizes="auto" alt="{{ preview_image.alt | escape }}">
+        <noscript> <img class="grid-product__image lazyloaded" src="{{ preview_image | img_url: '400x' }}"
+            alt="{{ preview_image.alt | escape }}">
+        </noscript>
+      </div>
+    </div>
+  </div>
+</div>

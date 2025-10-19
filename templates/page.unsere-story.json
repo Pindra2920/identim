@@ -1,0 +1,251 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "custom_css": [
+        "h1 {text-align: center;}"
+      ],
+      "settings": {}
+    },
+    "hero_video_nJcWcr": {
+      "type": "hero-video",
+      "settings": {
+        "title": "",
+        "title_size": 40,
+        "subheading": "",
+        "link_text": "",
+        "link": "",
+        "color_accent": "rgba(0,0,0,0)",
+        "text_align": "vertical-center horizontal-center",
+        "video_url": "https://youtu.be/LNxPnBIo-CQ",
+        "overlay_opacity": 0,
+        "section_height": "550px",
+        "mobile_height": "400px"
+      }
+    },
+    "rich_text_TFtWEe": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_Ukatek": {
+          "type": "heading",
+          "settings": {
+            "title": "Unsere Geschichte"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Ukatek"
+      ],
+      "settings": {
+        "align_text": "left",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "text_and_image_iLFQDm": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify://shop_images/Design_ohne_Titel_12_1_ed2a3b85-4661-4417-b936-17729d376985.png",
+        "image_width": 600,
+        "subtitle": "",
+        "title": "IDENTIM\" [ai·den·tim]",
+        "text": "<p>Basierend auf dem Wort „Identifikation“ symbolisiert IDENTIM die Einzigartigkeit der Identität eines jeden Menschen. Jeder identifiziert sich mit anderen Dingen aus dem Alltag. Sei es Schmuck, Klamotten oder auch schöne Fahrzeuge. Als Team von IDENTIM streben wir danach, dass unser Schmuck weit über ein bloßes Accessoire hinausgeht. Er soll nicht nur perfekt zum Träger passen, sondern auch dessen Persönlichkeit widerspiegeln und unterstreichen.</p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "layout": "left",
+        "divider": false
+      }
+    },
+    "text_and_image_GBWrhN": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify://shop_images/Identim_Ueber_Uns.png",
+        "image_width": 600,
+        "subtitle": "",
+        "title": "Familiengeführt",
+        "text": "<p>Wir sind ein familiengeführtes Team aus Schwäbisch Gmünd und mittlerweile zu acht. Jeder von uns bringt seinen eigenen Stil & Charm mit, aber eines haben wir alle gemeinsam: Wir lieben, was wir tun und das merkt man in jedem Detail unserer Arbeit. <strong>Gemeinsam geben wir immer Vollgas!</strong></p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "layout": "right",
+        "divider": false
+      }
+    },
+    "text_and_image_WFa3rL": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify://shop_images/DSC7818-3_1c638eb3-51ea-4fc4-b99a-56ad943e3343.jpg",
+        "image_width": 600,
+        "subtitle": "Unser Leitsatz",
+        "title": "\"Qualität ohne Kompromisse\"",
+        "text": "<p>Für uns steht die Qualität an erster Stelle und wir machen dabei keine Kompromisse. Wir setzen alles daran, Produkte von höchster Güte anzubieten. Doch über all das hinaus ist für uns die Zufriedenheit unserer Kunden das A und O. Es ist der Maßstab, an dem wir unseren Erfolg messen und der Antrieb, der uns beständig vorantreibt. Ihre Zufriedenheit ist unser täglicher Ansporn.</p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "layout": "left",
+        "divider": false
+      }
+    },
+    "logo_list_4pYhaU": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_image_gdA7bg": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/1_841d494d-2b0a-41b9-b3b6-ea24a9305b23.png",
+            "link": ""
+          }
+        },
+        "logo_image_R7xjHX": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/2_00e2f898-971b-456a-ba66-2d632dda00d7.png",
+            "link": ""
+          }
+        },
+        "logo_image_JLJaLP": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/3_6c49c81f-3eaf-45f0-9040-66ba8da76158.png",
+            "link": ""
+          }
+        },
+        "logo_image_xCYGkE": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/4_6fa55172-7cf0-4fd6-aebb-876a52e898d5.png",
+            "link": ""
+          }
+        },
+        "logo_image_EkReUe": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/5_f606b449-441b-4c0c-9a81-3cd66cf9aaf7.png",
+            "link": ""
+          }
+        },
+        "logo_image_3rRXpM": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/6_348643af-6007-4093-9f56-0c53224c4697.png",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_gdA7bg",
+        "logo_image_R7xjHX",
+        "logo_image_JLJaLP",
+        "logo_image_xCYGkE",
+        "logo_image_EkReUe",
+        "logo_image_3rRXpM"
+      ],
+      "settings": {
+        "title": "Impressionen",
+        "logo_opacity": 100,
+        "divider": false
+      }
+    },
+    "logo_list_DCyrym": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_image_MMbRrA": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/7_4ee06d5b-595d-4a77-8a94-4001acd2b4d0.png",
+            "link": ""
+          }
+        },
+        "logo_image_xBF3Q6": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/8_d94aa5f3-4a77-4535-8921-4807c110aebb.png",
+            "link": ""
+          }
+        },
+        "logo_image_fNm4Ea": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/9_aabe247a-c1ef-4cf5-8d00-6a9470835ef2.png",
+            "link": ""
+          }
+        },
+        "logo_image_fbLhKK": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/10_f77e2c93-e136-4a40-9240-1a171c183896.png",
+            "link": ""
+          }
+        },
+        "logo_image_YUfAwi": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/11_7d377985-9cd9-4fb9-9c73-1f2d45b69e79.png",
+            "link": ""
+          }
+        },
+        "logo_image_Jerh8r": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/12_75094b27-7f6c-4071-b93c-e2124ec7cec8.png",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_MMbRrA",
+        "logo_image_xBF3Q6",
+        "logo_image_fNm4Ea",
+        "logo_image_fbLhKK",
+        "logo_image_YUfAwi",
+        "logo_image_Jerh8r"
+      ],
+      "settings": {
+        "title": "",
+        "logo_opacity": 100,
+        "divider": false
+      }
+    },
+    "hero_video_G8Ra7J": {
+      "type": "hero-video",
+      "settings": {
+        "title": "Erfahre mehr über unsere Materialien",
+        "title_size": 40,
+        "subheading": "",
+        "link_text": "UNSERE MATERIALIEN",
+        "link": "shopify://pages/unsere-materialien",
+        "color_accent": "#ffffff",
+        "text_align": "vertical-center horizontal-left",
+        "video_url": "https://youtu.be/sp_prUlAHZY",
+        "overlay_opacity": 0,
+        "section_height": "650px",
+        "mobile_height": "auto"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "hero_video_nJcWcr",
+    "rich_text_TFtWEe",
+    "text_and_image_iLFQDm",
+    "text_and_image_GBWrhN",
+    "text_and_image_WFa3rL",
+    "logo_list_4pYhaU",
+    "logo_list_DCyrym",
+    "hero_video_G8Ra7J"
+  ]
+}

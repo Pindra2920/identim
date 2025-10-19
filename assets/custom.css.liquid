@@ -1,0 +1,102 @@
+.upsell-variant-options > * {
+/*     display: block; */
+    flex: 0 0 100%;
+  	margin: 5px auto;
+}
+
+.upsell-container {
+	flex: 0 0 100%;
+}
+
+.upsell-img-top-addonbox .upsell-addonbox-col2 {
+	padding: 0 10px;
+}
+
+.upsell-header, .upsell-variant-options label, .upsell-addon-details {
+    font-size: 11.4px !important;
+}
+
+.upsell-addon-title, .upsell-variant-options select, .upsell-variant-options label {
+	font-size: 65% !important;
+}
+
+.flickity-prev-next-button {
+	display: none !important;
+}
+
+.upsell-price-value+input[type="checkbox"] {
+	display: block;
+  	margin: 10px auto;
+}
+
+/* upsell checkbox styling */
+
+.upsell-price .Checkbox {
+	width: 20px;
+	height: 20px;
+	position: relative;
+	margin: auto;
+}
+
+.upsell-price .Checkbox > * {
+	position: absolute;
+	top: 0;
+}
+
+.upsell-price .Checkbox > input {
+	z-index: 1;
+	opacity: 0;
+	left: 50%;
+	top: 50%;
+	transform: translatex(-50%) translatey(-50%);
+	display: block;
+	cursor: pointer;
+	width: 20px;
+	height: 20px;
+}
+
+.upsell-price .Checkbox > input:checked + .Checkbox-visible {
+	background: #222222;
+	border-color: #222222;
+	background-image: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0nMTQnIGhlaWdodD0nMTQnIHZpZXdCb3g9JzAgMCAxNCAxNCcgeG1sbnM9J2h0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnJz48dGl0bGU+d2hpdGU8L3RpdGxlPjxwYXRoIGQ9J001LjM3OCAxMS4zN0wyIDcuNTlsMS40MzgtMS4yODZMNS4zNzQgOC40N2w1LjE4NS01Ljg0TDEyIDMuOTFsLTYuNjIyIDcuNDYnIGZpbGw9JyNmZmYnLz48L3N2Zz4=);
+}
+
+.upsell-price .Checkbox > input:hover + .Checkbox-visible {
+	border-color: #000000;
+}
+
+.upsell-price .Checkbox > input:hover:checked + .Checkbox-visible {
+	border-color: #000000;
+}
+
+.upsell-price .Checkbox > input:focus + .Checkbox-visible {
+	border-color: #222222;
+}
+
+.upsell-price .Checkbox-visible {
+	border: 1px solid #222222;
+	width: 16px;
+	height: 16px;
+	margin: 2px;
+	background: #fff;
+	border: 1px solid gray;
+	border-radius: 50%;
+}
+
+.swym-wishlist-button-bar {
+  	margin-top: 10px;
+}
+
+.swym-add-to-wishlist {
+	color: var(--colorBtnPrimary) !important;
+}
+
+.wg-drop.country-selector .wgcurrent {
+  border: none !important;
+}
+
+/* cart */
+
+.product-specific-upsell-wrapper {
+  display:none;
+}

@@ -1,0 +1,15 @@
+<div class="ruk_rating_snippet" data-sku="{{ product.product.handle }};{{ product.product.variants | map: 'sku' | join: ';' }};{{ product.product.variants | map: 'id' | join: ';' }}"></div>
+
+<script src="https://widget.reviews.io/rating-snippet/dist.js"></script>
+<link rel="stylesheet" href="https://widget.reviews.io/rating-snippet/dist.css" />
+<script>
+ratingSnippet("ruk_rating_snippet",{
+  store: "www.identim.de",
+  mode: "minimal",
+  color: "#FFE922",
+  linebreak: true,
+  usePolaris: true,
+  singularText: "",
+  lang: "de",
+});
+</script>

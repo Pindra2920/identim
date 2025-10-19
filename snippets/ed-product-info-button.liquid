@@ -1,0 +1,18 @@
+{% assign index = index  %}
+{% if product.metafields.custom.benefits_on_product_images.value[index].title != blank %}
+    <div class="product-info-button-container" style="background: {{ settings.benefits_on_images_color }}">
+        <div class="inner">
+            <div class="info-title">{{ product.metafields.custom.benefits_on_product_images.value[index].title }}</div>
+        </div>
+        {% if product.metafields.custom.benefits_on_product_images.value[index].text != blank %}
+            <div class="info-icon">
+                <i class="fa fa-circle-info"></i>
+            </div>
+            <div class="info-content-container">
+                <div class="inner">
+                    <span>{{ product.metafields.custom.benefits_on_product_images.value[index].text }}</span>
+                </div>
+            </div>
+        {% endif %}
+    </div>
+{% endif %}

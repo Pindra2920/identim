@@ -1,0 +1,214 @@
+{% if section.settings.progress_bar != false %}
+{% assign background = '#000000' %}
+{% assign green = '#000000' %}
+{% assign orange = '#2E7E20' %}
+        
+{% style %}
+ 
+  .bc {
+    margin: 15px 0 0;
+    padding: 0px;
+    list-style-type: none;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    counter-reset: breadcrumb;
+    position: relative;
+    padding-bottom: 110px;
+  }
+  .bc:before {
+    position: absolute;
+    top: 17px;
+    left: 0;
+    content: '';
+    width: 100%;
+    height: 1.5px;
+    background: #2e7e20;
+  }
+  .bc .bc_item {
+    float: left;
+    padding-top: 50px;
+    width: 20%;
+    text-align: center;
+    position: relative;
+  }
+  .bc .bc_item:after {
+counter-increment: breadcrumb;
+    content: counter(breadcrumb);
+    position: absolute;
+    top: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    border: 3px solid {{ green }};
+    border-radius: 50%;
+    line-height: 30px;
+    color: #fff;
+    background: {{ background }};
+  }
+  .bc .bc_current:after {
+    background: {{ orange }};
+    border-color: {{ orange }};
+    color: white;
+  }
+ 
+  .bc .bc_complete:after {
+    background: {{ green }};
+    color: white;
+  }
+  .bc .bc_item.bc_complete:after {
+    font-size: 0;
+    border: 3px solid #2e7e20;
+    background: #2e7e20;
+    background-image: url(https://cdn.shopify.com/s/files/1/0193/0251/4754/files/Vector.svg?v=1677655607);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.bc .bc_item p {
+    padding: 0 10px;
+      font-size: 12px;
+    line-height: 1.3;
+}
+  .bc .bc_item.bc_complete.cart:after {
+    background-image: url(https://cdn.shopify.com/s/files/1/0193/0251/4754/files/Diamonds.svg?v=1678273962);
+}
+li.bc_item.bc_complete p {
+    color: #2e7e20;
+}
+li.bc_item.bc_current p {
+    text-decoration: underline;
+}
+  
+  @media screen and (max-width:550px){
+    .bc .bc_item p{
+    font-size: 10px;
+    }
+    .bc .bc_item:after {
+    height: 25px;
+    width: 25px;
+    line-height: 25px;
+}
+
+.bc:before {
+    top: 15px;
+}
+    .bc .bc_item {
+    padding-top: 40px;
+    }
+    .bc .bc_item p {
+    padding: 0 5px;
+}
+    .bc .bc_item:after {
+    font-size: 12px;
+}
+  }
+ 
+{% endstyle %}
+
+{% assign step_1 = '<p>Deine Ware  auswählen</p>' %}
+{% assign step_2 = '<p>Kontaktdaten angeben</p>' %}
+{% assign step_3 = '<p>Versandart wählen</p>' %}
+{% assign step_4 = '<p>Bestellung aufgeben</p>' %}
+{% assign step_5 = '<p>Paket auf dem Weg zu</p>' %}
+
+{% if content_for_layout contains 'data-step="contact_information"' %}
+<ul class="bc">
+    <a href="/cart">
+  <li class="bc_item bc_complete cart">{{ step_1 }}</li>
+       </a>
+  <li class="bc_item bc_current">{{ step_2 }}</li>
+  <li class="bc_item">{{ step_3 }}</li>
+  <li class="bc_item">{{ step_4 }}</li>
+   <li class="bc_item">{{ step_5 }}</li>
+</ul>
+<style>
+  .bc:before{
+        background: linear-gradient(90deg, rgba(46,126,32,1) 30%, rgba(173,173,173,1) 30%);
+  }
+</style>
+ 
+{% elsif content_for_layout contains 'data-step="shipping_method"' %}
+<ul class="bc">
+  <a href="/cart">
+    <li class="bc_item bc_complete cart">{{ step_1 }}</li>
+  </a> 
+  <a href="/cart/checkout?step=contact_information">
+    <li class="bc_item bc_complete">{{ step_2 }}</li>
+  </a>
+  <li class="bc_item bc_current">{{ step_3 }}</li>
+  <li class="bc_item">{{ step_4 }}</li>
+   <li class="bc_item">{{ step_5 }}</li>
+</ul>
+<style>
+  .bc:before{
+        background: linear-gradient(90deg, rgba(46,126,32,1) 50%, rgba(173,173,173,1) 50%);
+  }
+</style>
+ 
+{% elsif content_for_layout contains 'data-step="payment_method"' %}
+<ul class="bc">
+  <a href="/cart">
+    <li class="bc_item bc_complete cart">{{ step_1 }}</li>
+  </a>
+  <a href="/cart/checkout?step=contact_information">
+    <li class="bc_item bc_complete">{{ step_2 }}</li>
+  </a>
+  <a href="/cart/checkout?step=shipping_method">
+    <li class="bc_item bc_complete">{{ step_3 }}</li>
+  </a>
+  <li class="bc_item bc_current">{{ step_4 }}</li>
+   <li class="bc_item">{{ step_5 }}</li>
+</ul>
+ <style>
+  .bc:before{
+        background: linear-gradient(90deg, rgba(46,126,32,1) 70%, rgba(173,173,173,1) 70%);
+  }
+</style>
+{% elsif content_for_layout contains 'data-step="review"' %}
+<ul class="bc">
+  <a href="/cart">
+    <li class="bc_item bc_complete cart">{{ step_1 }}</li>
+  </a>
+  <a href="/cart/checkout?step=contact_information">
+    <li class="bc_item bc_complete">{{ step_2 }}</li>
+  </a>
+  <a href="/cart/checkout?step=shipping_method">
+    <li class="bc_item bc_complete">{{ step_3 }}</li>
+  </a>
+  <a href="/cart/checkout?step=payment_method">
+    <li class="bc_item bc_complete">{{ step_4 }}</li>
+  </a>
+  <li class="bc_item bc_current">{{ step_5 }}</li>
+</ul>
+ <style>
+  .bc:before{
+        background: linear-gradient(90deg, rgba(46,126,32,1) 90%, rgba(173,173,173,1) 90%);
+  }
+</style>
+{% endif %}
+
+{% endif %}
+{% if section.settings.default_bar != false %}
+{{ breadcrumb }} 
+{% endif %}
+ {% schema %}
+  {
+    "name": "Checkout Nav bar",
+    "settings": [
+      {
+        "id": "progress_bar",
+        "type": "checkbox",
+        "label": "Show progress bar",
+        "default": true
+      },
+      {
+        "id": "default_bar",
+        "type": "checkbox",
+        "label": "Show default bar",
+        "default": true
+      }
+    ]
+  }
+{% endschema %}

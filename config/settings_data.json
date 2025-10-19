@@ -1,0 +1,1035 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "current": {
+    "color_body_bg": "#ffffff",
+    "color_body_text": "#000000",
+    "color_price": "#3c3c3c",
+    "color_savings_text": "#014034",
+    "color_borders": "#f2f2f2",
+    "color_button": "#000000",
+    "color_button_text": "#ffffff",
+    "color_sale_tag": "#014034",
+    "color_cart_dot": "#014034",
+    "color_small_image_bg": "#ffffff",
+    "color_large_image_bg": "#3c3c3c",
+    "color_header": "#ffffff",
+    "color_header_text": "#000000",
+    "color_announcement": "#ededed",
+    "color_announcement_text": "#000000",
+    "color_footer": "#ffffff",
+    "color_footer_text": "#000000",
+    "color_drawer_background": "#ffffff",
+    "color_drawer_text": "#595959",
+    "color_drawer_border": "#e6e6e6",
+    "color_drawer_button": "#000000",
+    "color_drawer_button_text": "#ffffff",
+    "color_modal_overlays": "#e6e6e6",
+    "benefits_on_images_color": "rgba(245, 245, 245, 0.75)",
+    "info_container_color_pop": "#f5f5f5",
+    "info_container_color_bg": "#f5f5f5",
+    "color_image_overlay": "#000000",
+    "color_image_overlay_opacity": 0,
+    "color_image_overlay_text_shadow": 15,
+    "type_header_font_family": "futura_n6",
+    "type_header_spacing": "0",
+    "type_header_base_size": 22,
+    "type_header_line_height": 1.2,
+    "type_header_capitalize": true,
+    "type_headers_align_text": false,
+    "type_base_font_family": "futura_n4",
+    "type_base_spacing": "0",
+    "type_base_size": 13,
+    "type_base_line_height": 1.5,
+    "type_body_align_text": false,
+    "type_navigation_style": "heading",
+    "type_navigation_size": 14,
+    "type_navigation_capitalize": false,
+    "type_product_style": "body",
+    "type_product_capitalize": true,
+    "type_collection_font": "heading",
+    "type_collection_size": 15,
+    "button_style": "round-slight",
+    "icon_weight": "2px",
+    "icon_linecaps": "miter",
+    "product_save_type": "dollar",
+    "enable_social_banner": true,
+    "text_social_banner": "<p><strong>Wasserfest</strong></p>",
+    "background_social_banner": "#d1deec",
+    "image_social_banner": "shopify://shop_images/Design_ohne_Titel.png",
+    "background_material_banner": "#e2e2e2",
+    "upsell_products_background": "#efede7",
+    "quick_shop_enable": false,
+    "quick_shop_text": "Quick view",
+    "product_grid_image_size": "square",
+    "product_grid_image_fill": true,
+    "product_hover_image": true,
+    "enable_swatches": false,
+    "enable_product_reviews": false,
+    "product_material_background": "#ebdfa9",
+    "product_material_text_color": "#000",
+    "collection_grid_style": "overlaid",
+    "collection_grid_shape": "square",
+    "collection_grid_image": "collection",
+    "collection_grid_text_align": "bottom-center",
+    "collection_grid_tint": "#000000",
+    "collection_grid_opacity": 6,
+    "collection_grid_gutter": true,
+    "show_productcertificate": true,
+    "text_productcertificate": "Mit Echtheitszertifikat",
+    "certificate_icon": "Jeder Artikel wird mit einem Echtheitszertifikat geliefert, welches den genauen Gold- oder Silberanteil deines Schmuckstückes beschreibt und Zertifiziert.",
+    "cart_type": "drawer",
+    "cart_icon": "bag-minimal",
+    "cart_notes_enable": true,
+    "cart_terms_conditions_enable": false,
+    "enable_cart_upsell": true,
+    "cart_upsell_products": [
+      "geschenkverpackung",
+      "geschenktasche"
+    ],
+    "enable_cart_product_specific_upsell": true,
+    "social_facebook_link": "https://www.facebook.com/Identim.jewelry/",
+    "social_instagram_link": "https://www.instagram.com/identim.jewelry/",
+    "social_tiktok_link": "https://www.tiktok.com/@identim",
+    "share_facebook": false,
+    "share_twitter": false,
+    "share_pinterest": false,
+    "favicon": "shopify://shop_images/id_bg.png",
+    "search_type": "product",
+    "show_breadcrumbs": false,
+    "show_breadcrumbs_collection_link": false,
+    "disable_animations": false,
+    "shipping_default_text": "Auf Lager - in 1-3 Tagen in Deinen Händen",
+    "shipping_text": "<strong>Für dich hergestellt:</strong> Zwischen 'date' bei dir",
+    "day_gaps": 3,
+    "drawer_default_text": "<b>Gute Wahl!</b> Deine Bestellung ist in 1-3 Tagen bei Dir.",
+    "drawer_shipping_text": "<b>Gute Wahl!</b> Deine Bestellung ist zwischen 'date' bei Dir.",
+    "checkout_logo_image": "shopify://shop_images/Identim_Checkout_Banner_1.png",
+    "checkout_logo_position": "center",
+    "checkout_logo_size": "large",
+    "checkout_body_background_color": "#ffffff",
+    "checkout_input_background_color_mode": "white",
+    "checkout_sidebar_background_color": "#f5f5f5",
+    "checkout_heading_font": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'",
+    "checkout_body_font": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'",
+    "checkout_accent_color": "#c8c8c8",
+    "checkout_button_color": "#111111",
+    "checkout_error_color": "#ff6d6d",
+    "cart_upsell_product": "geschenkverpackung",
+    "enable_item_specific_upsell": true,
+    "breadcrumb": false,
+    "sections": {
+      "header": {
+        "type": "header",
+        "blocks": {
+          "1524770014057": {
+            "type": "logo",
+            "settings": {
+              "logo": "shopify://shop_images/idt_bg.png",
+              "desktop_logo_width": 110,
+              "mobile_logo_width": 90
+            }
+          },
+          "1524770292306": {
+            "type": "announcement",
+            "settings": {
+              "text": "KOSTENLOSER VERSAND & RÜCKVERSAND",
+              "link_text": "in DE",
+              "link": ""
+            }
+          },
+          "6c62995f-7ee4-45e0-a18b-e8d259cea6dd": {
+            "type": "dynamic_reviews",
+            "settings": {}
+          },
+          "44664cfb-6e97-404d-b6a8-7ca60e6b4edd": {
+            "type": "announcement",
+            "settings": {
+              "text": "Anlaufgeschütztes Silber",
+              "link_text": "Hochwertige Rhodium Beschichtung!",
+              "link": ""
+            }
+          }
+        },
+        "block_order": [
+          "1524770014057",
+          "1524770292306",
+          "6c62995f-7ee4-45e0-a18b-e8d259cea6dd",
+          "44664cfb-6e97-404d-b6a8-7ca60e6b4edd"
+        ],
+        "settings": {
+          "main_menu_link_list": "main-menu",
+          "mega_menu_images": true,
+          "main_menu_alignment": "center-left",
+          "header_style": "sticky",
+          "sticky_index": false,
+          "sticky_collection": false,
+          "announcement_compact": false,
+          "announcement_above_header": true,
+          "content": "Kostenloser Versand & Retoure in DE",
+          "image": "https://cdn.shopify.com/s/files/1/0193/0251/4754/files/Group_10.svg?v=1650308103",
+          "content1": "30 Tage Rückgaberecht",
+          "image1": "https://cdn.shopify.com/s/files/1/0193/0251/4754/files/Group_11.svg?v=1650308103",
+          "toolbar_menu": "",
+          "toolbar_social": false,
+          "show_locale_selector": false,
+          "show_currency_selector": false,
+          "show_currency_flags": false
+        }
+      },
+      "footer": {
+        "type": "footer",
+        "blocks": {
+          "7218842f-de9f-47fe-8996-12e4bbbb258e": {
+            "type": "custom",
+            "settings": {
+              "show_footer_title": true,
+              "title": "KUNDENSERVICE",
+              "text": "<p><a href=\"/pages/rucksendung-starten\" title=\"RÜCKSENDUNG STARTEN\">Rücksendung Starten</a><br/><br/><a href=\"/pages/kontakt\" title=\"KONTAKT\">Kontakt</a><br/><br/><a href=\"https://identim.de/pages/faq\" title=\"FAQ\">FAQ´s</a></p>",
+              "container_width": 25
+            }
+          },
+          "48fa659f-173e-4110-bcf9-f2fb3da7039b": {
+            "type": "custom",
+            "settings": {
+              "show_footer_title": true,
+              "title": "IDENTIM®",
+              "text": "<p><a href=\"/pages/unsere-story\" title=\"ÜBER UNS\">Über Uns</a><br/><br/><a href=\"https://www.reviews.io/company-reviews/store/www.identim.de?utm_source=www.identim.de&utm_medium=widget&utm_campaign=vertical\" target=\"_blank\" title=\"https://www.reviews.io/company-reviews/store/www.identim.de?utm_source=www.identim.de&utm_medium=widget&utm_campaign=vertical\">Bewertungen ★★★★★</a><a href=\"https://identim.myshopify.com/pages/mitglied-im-handlerbund\"><br/></a><br/><a href=\"/pages/365-tage-garantie\" title=\"365 Tage Garantie\">Garantie</a><br/><br/><a href=\"/pages/unser-zufriedenheitsversprechen\" title=\"UNSER ZUFRIEDENHEITSVERSPRECHEN\">Unser Zufriedenheitsversprechen</a></p>",
+              "container_width": 25
+            }
+          },
+          "custom_HddBnb": {
+            "type": "custom",
+            "settings": {
+              "show_footer_title": true,
+              "title": "ALLGEMEINES",
+              "text": "<p><a href=\"/pages/versandbedingungen\" title=\"Versand und Retoure\">Versand & Retoure</a><br/><br/><a href=\"/pages/unsere-materialien\" title=\"Unsere Materialien\">Unsere Materialien</a><br/><br/><a href=\"/pages/zahlungsarten\" title=\"ZAHLUNGSARTEN\">Zahlungsarten</a><a href=\"/pages/unsere-materialien\" title=\"Unsere Materialien\"><br/></a><br/><a href=\"/pages/mitglied-im-handlerbund\" title=\"MITGLIED IM HÄNDLERBUND\">Mitglied im Händlerbund</a></p>",
+              "container_width": 25
+            }
+          },
+          "98214388-dcd4-4c1b-93a8-70395d724289": {
+            "type": "custom",
+            "settings": {
+              "show_footer_title": true,
+              "title": "RECHTLICHES",
+              "text": "<p><a href=\"/policies/refund-policy\" title=\"Refund Policy\">Widerrufsrecht</a><br/><br/><a href=\"/policies/legal-notice\" title=\"Legal Notice\">Impressum</a><br/><br/><a href=\"/pages/einhaltung-dsgvo\" title=\"Einhaltung DSGVO\">Einhaltung DSGVO</a><br/><br/><a href=\"/policies/privacy-policy\" title=\"Privacy Policy\">Datenschutz</a><br/><br/><a href=\"/policies/terms-of-service\" title=\"Terms of Service\">Allgemeine Geschäftsbedingungen</a></p><p><a href=\"/pages/erklarung-zur-barrierefreiheit\" title=\"Erklärung zur Barrierefreiheit\">Erklärung zur Barrierefreiheit</a></p>",
+              "container_width": 25
+            }
+          },
+          "custom_jpTWBU": {
+            "type": "custom",
+            "settings": {
+              "show_footer_title": true,
+              "title": "WISSEN",
+              "text": "<p><a href=\"https://identim.de/pages/jewelry-care\" title=\"JEWELRY CARE\">Schmuckpflege</a><br/><br/><a href=\"/pages/ringweiten\" title=\"INTERNATIONALE RINGWEITEN\">Internationale Ringweiten</a><br/><br/><a href=\"/pages/schablone-ringe\" title=\"Ringschablone / Ring Sizer\">Ringschablone / Ring Sizer</a><br/><br/><a href=\"/blogs/news\" title=\"BLOG\">Blog</a></p>",
+              "container_width": 25
+            }
+          },
+          "custom_7Ae8gB": {
+            "type": "custom",
+            "settings": {
+              "show_footer_title": true,
+              "title": "KATEGORIEN",
+              "text": "<p><a href=\"/collections/herren-halsketten\" title=\"HERREN HALSKETTEN\">Halsketten Herren<br/></a><a href=\"https://identim.de/collections/herren-halsketten-silber-vergoldet-ohne-anhanger?_atid=IYRMhnBDhZcKTbwmQMCRgBbv7Bvq6N\" title=\"https://identim.de/collections/herren-halsketten-silber-vergoldet-ohne-anhanger?_atid=IYRMhnBDhZcKTbwmQMCRgBbv7Bvq6N\">Silberkette Herren</a><br/><a href=\"https://identim.de/collections/herren-halsketten-gold-ohne-anhanger?_atid=IYRMhnBDhZcKTbwmQMCRgBbv7Bvq6Q\" title=\"https://identim.de/collections/herren-halsketten-gold-ohne-anhanger?_atid=IYRMhnBDhZcKTbwmQMCRgBbv7Bvq6Q\">Goldkette Herren</a><br/><a href=\"https://identim.de/collections/herren-armbander-silber-vergoldet?_atid=IYRMhnBDhZcKTbwmQMCRgBbv7Bvq6Q\" title=\"https://identim.de/collections/herren-armbander-silber-vergoldet?_atid=IYRMhnBDhZcKTbwmQMCRgBbv7Bvq6Q\">Silber Armband Herren</a><br/><a href=\"https://identim.de/collections/herren-armbander-echtgold?_atid=IYRMhnBDhZcKTbwmQMCRgBbv7Bvq6Q\" title=\"https://identim.de/collections/herren-armbander-echtgold?_atid=IYRMhnBDhZcKTbwmQMCRgBbv7Bvq6Q\">Gold Armband Herren</a><br/><a href=\"/collections/herren-halsschmuck-silber-vergoldet\" title=\"HERREN HALSKETTEN MIT ANHÄNGER\">Anhänger mit Kette</a><br/><a href=\"/collections/herren-ringe\" title=\"HERREN RINGE\">Ringe<br/></a><a href=\"https://identim.de/collections/herren-ringe-silber?_atid=IYRMhnBDhZcKTbwmQMCRgBbv7Bvq6Q\" title=\"https://identim.de/collections/herren-ringe-silber?_atid=IYRMhnBDhZcKTbwmQMCRgBbv7Bvq6Q\">Silber Ringe Herren</a><br/><a href=\"https://identim.de/collections/herren-ringe-echtgold?_atid=IYRMhnBDhZcKTbwmQMCRgBbv7Bvq6R\" title=\"https://identim.de/collections/herren-ringe-echtgold?_atid=IYRMhnBDhZcKTbwmQMCRgBbv7Bvq6R\">Gold Ringe Herren</a><br/><a href=\"/collections/herren-armbander\" title=\"HERREN ARMBÄNDER\">Armbänder</a><br/><a href=\"/collections/bundels\" title=\"BUNDLES\">Sets & Bundles</a></p>",
+              "container_width": 25
+            }
+          },
+          "custom_CCNJ6D": {
+            "type": "custom",
+            "settings": {
+              "show_footer_title": true,
+              "title": "Versanddienstleister",
+              "image": "shopify://shop_images/Design_ohne_Titel_12_1.png",
+              "text": "",
+              "container_width": 25
+            }
+          },
+          "5df433d2-a8b2-4c87-b317-230952d0ed51": {
+            "type": "custom",
+            "settings": {
+              "show_footer_title": false,
+              "title": "Über uns",
+              "text": "<p>ÜBER UNS</p><p>Mit unseren modernen Schmuckstücken möchten wir jedem Zugang zu qualitativem Echtschmuck aus Gold & Silber verschaffen. Hier möchten wir jedoch niemals den Qualitätsfaktor aus dem Blick verlieren und fertigen auf Goldschmiede Niveau. Mehr über uns <a href=\"/pages/unsere-story\" title=\"Unsere Story\">hier.</a></p>",
+              "container_width": 25
+            }
+          },
+          "custom_WDND6k": {
+            "type": "custom",
+            "settings": {
+              "show_footer_title": false,
+              "title": "",
+              "image": "shopify://shop_images/idt_no_bg.png",
+              "text": "",
+              "container_width": 95
+            }
+          },
+          "icon_link_text_blocks_CwBB7r": {
+            "type": "icon-link-text-blocks",
+            "settings": {
+              "icon_text_link": "Visuelle Hilfe",
+              "icon_text_link_route": "#"
+            }
+          },
+          "icon_link_text_blocks_kfyFjF": {
+            "type": "icon-link-text-blocks",
+            "settings": {
+              "icon_text_link": "Barrierefreiheitserkkärung",
+              "icon_text_link_route": "#"
+            }
+          }
+        },
+        "block_order": [
+          "7218842f-de9f-47fe-8996-12e4bbbb258e",
+          "48fa659f-173e-4110-bcf9-f2fb3da7039b",
+          "custom_HddBnb",
+          "98214388-dcd4-4c1b-93a8-70395d724289",
+          "custom_jpTWBU",
+          "custom_7Ae8gB",
+          "custom_CCNJ6D",
+          "5df433d2-a8b2-4c87-b317-230952d0ed51",
+          "custom_WDND6k",
+          "icon_link_text_blocks_CwBB7r",
+          "icon_link_text_blocks_kfyFjF"
+        ],
+        "custom_css": [],
+        "settings": {
+          "footer_icon_link_title": "BARRIEREFREIHEIT",
+          "footer_link_icon": "shopify://shop_images/image_7.png",
+          "footer_icon_link": "#",
+          "show_locale_selector": false,
+          "show_currency_selector": false,
+          "show_currency_flags": false,
+          "show_payment_icons": true,
+          "show_copyright": true,
+          "copyright_text": "| Alle Rechte vorbehalten"
+        }
+      },
+      "newsletter-popup": {
+        "type": "newsletter-popup",
+        "settings": {
+          "mode": "disabled",
+          "popup_seconds": 18,
+          "popup_days": 2,
+          "popup_title": "Sign up and save",
+          "popup_text": "<p><strong>Psst!</strong> Hier anmelden und <strong>-10% Rabatt</strong> auf deine erste Bestellung erhalten! Und sonst so? Restock-Infos, Releases und weitere Rabatte.</p>",
+          "close_text": "Nein, Danke",
+          "enable_newsletter": true,
+          "button_label": "",
+          "button_link": "",
+          "enable_button": false
+        }
+      },
+      "collection-header": {
+        "type": "collection-header",
+        "settings": {
+          "enable": true,
+          "collection_image_enable": true,
+          "parallax": true
+        }
+      },
+      "footer-promotions": {
+        "type": "footer-promotions",
+        "settings": {
+          "hide_homepage": false,
+          "image_size": "square"
+        }
+      },
+      "page-sections-about-us-template": {
+        "type": "page-sections-about-us-template",
+        "settings": {
+          "page_title_enable": false,
+          "page_content_enable": false,
+          "overlaid_header": true
+        }
+      },
+      "page-geschenke-herren-template": {
+        "type": "page-geschenke-herren-template",
+        "settings": {
+          "page_title_enable": false,
+          "page_content_enable": false,
+          "overlaid_header": true
+        }
+      },
+      "checkout-progress": {
+        "type": "checkout-progress",
+        "settings": {
+          "progress_bar": false,
+          "default_bar": true
+        }
+      },
+      "benefits-section": {
+        "type": "benefits-section",
+        "blocks": {
+          "b5a67387-6908-4a10-be0d-41fe3a04d64e": {
+            "type": "text",
+            "settings": {
+              "trst_img": "shopify://shop_images/Group_User.svg",
+              "trst_heading": "Über 25.000 zufriedene Kunden",
+              "trst_desc": "Wir konnten schon über 25.000 Kunden von unseren Produkten überzeugen und hoffen, dass du der nächste bist!"
+            }
+          },
+          "e82c9782-9cb2-4c93-9fb7-df86e0d8d167": {
+            "type": "text",
+            "settings": {
+              "trst_img": "shopify://shop_images/Group.svg",
+              "trst_heading": "Schneller Versand & Kostenlose Retouren (DE)",
+              "trst_desc": "Wir alle hassen das ewige Warten auf unsere Pakete - wir setzen daher alles daran, dass deine Bestellung schnell bei dir ankommt. Retouren von Produkten sind natürlich kostenfrei."
+            }
+          }
+        },
+        "block_order": [
+          "b5a67387-6908-4a10-be0d-41fe3a04d64e",
+          "e82c9782-9cb2-4c93-9fb7-df86e0d8d167"
+        ],
+        "settings": {
+          "main_heading": "Vorteile wenn du bei uns bestellst:"
+        }
+      },
+      "product-material": {
+        "type": "product-material",
+        "settings": {}
+      }
+    },
+    "content_for_index": [],
+    "blocks": {
+      "10830403595879607806": {
+        "type": "shopify://apps/reviews-io/blocks/reviewsio-core/92a082e5-b297-4e88-b428-ac96cbc505f9",
+        "disabled": false,
+        "settings": {
+          "url_key": "www.identim.de",
+          "lang": "de-informal"
+        }
+      },
+      "12318114026695823084": {
+        "type": "shopify://apps/yeps-announcement-bar-top-bar/blocks/yeps/e514c124-b6d8-42cf-8001-0defa550f08e",
+        "disabled": false,
+        "settings": {}
+      },
+      "855628211100114053": {
+        "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/klaviyo-onsite-embed/2632fe16-c075-4321-a88b-50b567f42507",
+        "disabled": false,
+        "settings": {}
+      },
+      "6987625696575125306": {
+        "type": "shopify://apps/weglot-translate-your-store/blocks/weglot/3097482a-fafe-42ff-bc33-ea19e35c4a20",
+        "disabled": true,
+        "settings": {}
+      },
+      "12657775114333427046": {
+        "type": "shopify://apps/essential-countdown/blocks/app_embed/722378e8-5a70-4eae-aa89-9e44e8e9f6de",
+        "disabled": false,
+        "settings": {}
+      },
+      "4608251692753025422": {
+        "type": "shopify://apps/sales-discounts/blocks/sale-labels/29205fb1-2e68-4d81-a905-d828a51c8413",
+        "disabled": false,
+        "settings": {}
+      },
+      "16274361319697914395": {
+        "type": "shopify://apps/reviews-io/blocks/reviewsio-floating/92a082e5-b297-4e88-b428-ac96cbc505f9",
+        "disabled": false,
+        "settings": {
+          "widget_id": "MxZNnlpSbBrTmuPa",
+          "show_all": false,
+          "show_index": false,
+          "show_product": false,
+          "show_collection": true,
+          "show_cart": true
+        }
+      },
+      "15316669992541710076": {
+        "type": "shopify://apps/reviews-io/blocks/reviewsio-rating-snippet/92a082e5-b297-4e88-b428-ac96cbc505f9",
+        "disabled": true,
+        "settings": {
+          "star": "#ffdc0f",
+          "text_color": "#000000",
+          "snippet_mode": "minimal",
+          "text": "",
+          "line_break": false,
+          "listen_for_changes": false,
+          "rating_without_brackets": false,
+          "format_review_count": false,
+          "show_popup": true,
+          "anchor_to_reviews_widget": false,
+          "show_empty_stars": false
+        }
+      },
+      "10025992882218306672": {
+        "type": "shopify://apps/ctx-whatsapp-chat-marketing/blocks/app-embed/7bea84d9-a54b-47f1-9ebf-40f235a03c1c",
+        "disabled": false,
+        "settings": {}
+      },
+      "51543568049698580000": {
+        "type": "shopify://apps/gdpr-cookie-consent/blocks/banner/58c0baa2-6cc1-480c-9ea6-38d6d559556a",
+        "disabled": false,
+        "settings": {}
+      },
+      "4976129024724438625": {
+        "type": "shopify://apps/smart-seo/blocks/brokenLinkDetection/7b0a6064-ca2e-4392-9a1d-8c43c942357b",
+        "disabled": false,
+        "settings": {}
+      },
+      "6406956604159796213": {
+        "type": "shopify://apps/smart-seo/blocks/smartseo/7b0a6064-ca2e-4392-9a1d-8c43c942357b",
+        "disabled": false,
+        "settings": {}
+      }
+    }
+  },
+  "presets": {
+    "Modern": {
+      "breadcrumb": false,
+      "button_style": "square",
+      "cart_notes_enable": false,
+      "cart_terms_conditions_enable": false,
+      "cart_type": "drawer",
+      "checkout_accent_color": "#111111",
+      "checkout_body_background_color": "#ffffff",
+      "checkout_button_color": "#111111",
+      "checkout_error_color": "#ff6d6d",
+      "checkout_input_background_color_mode": "white",
+      "checkout_logo_position": "left",
+      "checkout_logo_size": "small",
+      "checkout_sidebar_background_color": "#fafafa",
+      "collection_grid_gutter": true,
+      "collection_grid_image": "product",
+      "collection_grid_opacity": 10,
+      "collection_grid_shape": "square",
+      "collection_grid_style": "overlaid-box",
+      "collection_grid_text_align": "center",
+      "collection_grid_tint": "#000000",
+      "color_announcement": "#0f0f0f",
+      "color_announcement_text": "#ffffff",
+      "color_body_bg": "#ffffff",
+      "color_body_text": "#000000",
+      "color_borders": "#e8e8e1",
+      "color_button": "#111111",
+      "color_button_text": "#ffffff",
+      "color_cart_dot": "#ff4f33",
+      "color_drawer_background": "#ffffff",
+      "color_drawer_border": "#e8e8e1",
+      "color_drawer_button": "#111111",
+      "color_drawer_button_text": "#ffffff",
+      "color_drawer_text": "#000000",
+      "color_footer": "#ffffff",
+      "color_footer_text": "#000000",
+      "color_header": "#ffffff",
+      "color_header_text": "#000000",
+      "color_image_overlay": "#000000",
+      "color_image_overlay_text_shadow": 20,
+      "color_large_image_bg": "#0f0f0f",
+      "color_modal_overlays": "#e6e6e6",
+      "color_price": "#1c1d1d",
+      "color_savings_text": "#C20000",
+      "color_small_image_bg": "#ffffff",
+      "icon_linecaps": "miter",
+      "icon_weight": "2px",
+      "product_grid_image_size": "natural",
+      "product_hover_image": false,
+      "quick_shop_text": "Quick view",
+      "type_base_font_family": "twentieth_century_n4",
+      "type_base_line_height": 1.4,
+      "type_base_size": 18,
+      "type_base_spacing": "25",
+      "type_body_align_text": true,
+      "type_collection_font": "body",
+      "type_collection_size": 20,
+      "type_header_base_size": 36,
+      "type_header_capitalize": true,
+      "type_header_font_family": "tenor_sans_n4",
+      "type_header_line_height": 1,
+      "type_header_spacing": "0",
+      "type_headers_align_text": true,
+      "type_navigation_capitalize": true,
+      "type_navigation_size": 16,
+      "type_navigation_style": "body",
+      "type_product_style": "body",
+      "sections": {
+        "header": {
+          "type": "header",
+          "blocks": {
+            "1524770014057": {
+              "type": "logo",
+              "settings": {
+                "desktop_logo_width": 140,
+                "mobile_logo_width": 110
+              }
+            },
+            "1524770292306": {
+              "type": "announcement",
+              "settings": {
+                "text": "Free shipping",
+                "link_text": "On all orders over $100"
+              }
+            },
+            "1524770296206": {
+              "type": "announcement",
+              "settings": {
+                "text": "Hassle-free returns",
+                "link_text": "30-day postage paid returns"
+              }
+            }
+          },
+          "block_order": [
+            "1524770014057",
+            "1524770292306",
+            "1524770296206"
+          ],
+          "settings": {
+            "main_menu_link_list": "main-menu",
+            "main_menu_alignment": "center-split",
+            "header_style": "sticky",
+            "sticky_index": false,
+            "sticky_collection": false,
+            "announcement_compact": true,
+            "toolbar_menu": "top",
+            "toolbar_social": true
+          }
+        },
+        "footer": {
+          "type": "footer",
+          "blocks": {
+            "1494301487048": {
+              "type": "logo_social",
+              "settings": {
+                "container_width": 95
+              }
+            },
+            "1494301487049": {
+              "type": "menu",
+              "settings": {
+                "menu": "footer",
+                "container_width": 25
+              }
+            },
+            "1494292487693": {
+              "type": "newsletter",
+              "settings": {
+                "container_width": 33
+              }
+            }
+          },
+          "block_order": [
+            "1494301487049",
+            "1494292487693",
+            "1494301487048"
+          ],
+          "settings": {
+            "show_payment_icons": false
+          }
+        },
+        "newsletter-popup": {
+          "type": "newsletter-popup",
+          "settings": {}
+        },
+        "collection-header": {
+          "type": "collection-header",
+          "settings": {
+            "enable": true,
+            "collection_image_enable": true,
+            "parallax": true
+          }
+        }
+      }
+    },
+    "Clean": {
+      "show_breadcrumbs": true,
+      "color_body_bg": "#ffffff",
+      "color_body_text": "#000000",
+      "color_price": "#1c1d1d",
+      "color_savings_text": "#ff4e4e",
+      "color_borders": "#e8e8e1",
+      "color_button": "#111111",
+      "color_button_text": "#ffffff",
+      "color_cart_dot": "#ff4f33",
+      "color_small_image_bg": "#e5e5e5",
+      "color_large_image_bg": "#0f0f0f",
+      "color_header": "#ffffff",
+      "color_header_text": "#000000",
+      "color_announcement": "#0f0f0f",
+      "color_announcement_text": "#ffffff",
+      "color_footer": "#ffffff",
+      "color_footer_text": "#000000",
+      "color_drawer_background": "#ffffff",
+      "color_drawer_text": "#000000",
+      "color_drawer_border": "#e8e8e1",
+      "color_drawer_button": "#111111",
+      "color_drawer_button_text": "#ffffff",
+      "color_modal_overlays": "#e6e6e6",
+      "color_image_overlay_opacity": 0,
+      "color_image_overlay_text_shadow": 24,
+      "type_header_font_family": "basic_commercial_n7",
+      "type_header_spacing": "25",
+      "type_header_base_size": 38,
+      "type_header_line_height": 1,
+      "type_header_capitalize": false,
+      "type_headers_align_text": false,
+      "type_base_font_family": "basic_commercial_n4",
+      "type_base_spacing": "25",
+      "type_base_size": 16,
+      "type_base_line_height": 1.6,
+      "type_body_align_text": false,
+      "type_navigation_style": "body",
+      "type_navigation_size": 18,
+      "type_navigation_capitalize": false,
+      "type_product_style": "heading",
+      "type_product_capitalize": false,
+      "type_collection_font": "body",
+      "type_collection_size": 24,
+      "button_style": "square",
+      "icon_weight": "4px",
+      "icon_linecaps": "miter",
+      "quick_shop_text": "Quick view",
+      "product_grid_image_size": "square",
+      "product_hover_image": true,
+      "collection_grid_style": "overlaid",
+      "collection_grid_shape": "square",
+      "collection_grid_image": "collection",
+      "collection_grid_text_align": "center",
+      "collection_grid_tint": "#000000",
+      "collection_grid_opacity": 20,
+      "collection_grid_gutter": true,
+      "cart_type": "drawer",
+      "cart_notes_enable": false,
+      "cart_terms_conditions_enable": false,
+      "checkout_logo_position": "left",
+      "checkout_logo_size": "medium",
+      "checkout_body_background_color": "#ffffff",
+      "checkout_input_background_color_mode": "white",
+      "checkout_sidebar_background_color": "#f5f5f5",
+      "checkout_accent_color": "#682d2d",
+      "checkout_button_color": "#682d2d",
+      "checkout_error_color": "#ff6d6d",
+      "product_fixed_image_height": false,
+      "sections": {
+        "header": {
+          "type": "header",
+          "blocks": {
+            "1520882467782": {
+              "type": "logo",
+              "settings": {
+                "logo": "",
+                "logo-inverted": "",
+                "desktop_logo_width": 200,
+                "mobile_logo_width": 140
+              }
+            },
+            "1521051841065": {
+              "type": "announcement",
+              "settings": {
+                "text": "Free shipping",
+                "link_text": "On all orders over $100",
+                "link": "shopify://collections/all"
+              }
+            },
+            "1520888647304": {
+              "type": "announcement",
+              "settings": {
+                "text": "Hassle-free returns",
+                "link_text": "30-day postage paid returns",
+                "link": "shopify://collections/all"
+              }
+            }
+          },
+          "block_order": [
+            "1520882467782",
+            "1521051841065",
+            "1520888647304"
+          ],
+          "settings": {
+            "main_menu_link_list": "main-menu",
+            "mega_menu_images": true,
+            "main_menu_alignment": "left-center",
+            "header_style": "sticky",
+            "sticky_index": true,
+            "sticky_collection": true,
+            "announcement_compact": true,
+            "announcement_above_header": true,
+            "toolbar_menu": "",
+            "toolbar_social": true,
+            "show_locale_selector": true,
+            "show_currency_selector": true,
+            "show_currency_flags": true
+          }
+        },
+        "footer": {
+          "type": "footer",
+          "blocks": {
+            "1494301487049": {
+              "type": "menu",
+              "settings": {
+                "show_footer_title": false,
+                "menu": "footer",
+                "container_width": 25
+              }
+            },
+            "1494292487693": {
+              "type": "newsletter",
+              "settings": {
+                "show_footer_title": true,
+                "title": "Sign up and save",
+                "text": "<p>Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>",
+                "container_width": 30
+              }
+            },
+            "1494301487048": {
+              "type": "logo_social",
+              "settings": {
+                "logo": "",
+                "desktop_logo_height": 50,
+                "container_width": 95
+              }
+            }
+          },
+          "block_order": [
+            "1494301487049",
+            "1494292487693",
+            "1494301487048"
+          ],
+          "settings": {
+            "show_locale_selector": true,
+            "show_currency_selector": true,
+            "show_currency_flags": true,
+            "show_payment_icons": false,
+            "show_copyright": false,
+            "copyright_text": ""
+          }
+        },
+        "newsletter-popup": {
+          "type": "newsletter-popup",
+          "settings": {
+            "mode": "disabled",
+            "popup_seconds": 5,
+            "popup_days": 30,
+            "popup_title": "Sign up and save",
+            "popup_image": "",
+            "popup_text": "<p>Entice customers to sign up for your mailing list with discounts or exclusive offers. Include an image for extra impact.</p>",
+            "close_text": "No thanks",
+            "enable_newsletter": true,
+            "button_label": "Optional button",
+            "button_link": "",
+            "enable_button": false
+          }
+        },
+        "collection-header": {
+          "type": "collection-header",
+          "settings": {
+            "enable": true,
+            "collection_image_enable": true,
+            "parallax": true
+          }
+        },
+        "footer-promotions": {
+          "type": "footer-promotions",
+          "blocks": {
+            "footer-promotions-0": {
+              "type": "promotion",
+              "settings": {
+                "enable_image": true,
+                "image": "",
+                "title": "Site-wide promotion",
+                "text": "<p>Use this section to promote content throughout every page of your site. Add images for further impact.</p>",
+                "button_label": "Optional button",
+                "button_link": ""
+              }
+            },
+            "footer-promotions-1": {
+              "type": "promotion",
+              "settings": {
+                "enable_image": true,
+                "image": "",
+                "title": "Site-wide promotion",
+                "text": "<p>Use this section to promote content throughout every page of your site. Add images for further impact.</p>",
+                "button_label": "Optional button",
+                "button_link": ""
+              }
+            },
+            "footer-promotions-2": {
+              "type": "promotion",
+              "settings": {
+                "enable_image": true,
+                "image": "",
+                "title": "Site-wide promotion",
+                "text": "<p>Use this section to promote content throughout every page of your site. Add images for further impact.</p>",
+                "button_label": "Optional button",
+                "button_link": ""
+              }
+            }
+          },
+          "block_order": [
+            "footer-promotions-0",
+            "footer-promotions-1",
+            "footer-promotions-2"
+          ],
+          "settings": {
+            "hide_homepage": false,
+            "image_size": "wide"
+          }
+        }
+      }
+    },
+    "Bold": {
+      "color_body_bg": "#000000",
+      "color_body_text": "#ffffff",
+      "color_price": "#d1ba98",
+      "color_savings_text": "#b30000",
+      "color_borders": "#2b2a27",
+      "color_button": "#9f8561",
+      "color_button_text": "#ffffff",
+      "color_cart_dot": "#b30000",
+      "color_small_image_bg": "#000000",
+      "color_large_image_bg": "#111111",
+      "color_header": "#000000",
+      "color_header_text": "#ffffff",
+      "color_announcement": "#cf2424",
+      "color_announcement_text": "#ffffff",
+      "color_footer": "#000000",
+      "color_footer_text": "#ffffff",
+      "color_drawer_background": "#000000",
+      "color_drawer_text": "#ffffff",
+      "color_drawer_border": "#2b2a27",
+      "color_drawer_button": "#9f8561",
+      "color_drawer_button_text": "#ffffff",
+      "color_modal_overlays": "#67635d",
+      "color_image_overlay": "#000000",
+      "color_image_overlay_opacity": 15,
+      "color_image_overlay_text_shadow": 30,
+      "type_header_font_family": "fjalla_one_n4",
+      "type_header_spacing": "150",
+      "type_header_base_size": 45,
+      "type_header_line_height": 1.2,
+      "type_header_capitalize": true,
+      "type_headers_align_text": true,
+      "type_base_font_family": "itc_conduit_n4",
+      "type_base_spacing": "50",
+      "type_base_size": 18,
+      "type_base_line_height": 1.4,
+      "type_body_align_text": true,
+      "type_navigation_style": "heading",
+      "type_navigation_size": 18,
+      "type_product_style": "heading",
+      "type_collection_font": "heading",
+      "type_collection_size": 23,
+      "button_style": "angled",
+      "icon_weight": "5px",
+      "icon_linecaps": "miter",
+      "search_enable": false,
+      "product_save_amount": true,
+      "quick_shop_enable": true,
+      "quick_shop_text": "Quick view",
+      "product_grid_image_size": "square",
+      "product_hover_image": false,
+      "product_content_collapse_1": false,
+      "product_content_collapse_2": true,
+      "product_content_collapse_3": true,
+      "collection_grid_style": "overlaid-box",
+      "collection_grid_shape": "landscape",
+      "collection_grid_image": "collection",
+      "collection_grid_text_align": "bottom-center",
+      "collection_grid_tint": "#000000",
+      "collection_grid_opacity": 10,
+      "collection_grid_gutter": true,
+      "cart_type": "drawer",
+      "checkout_logo_position": "left",
+      "checkout_logo_size": "small",
+      "checkout_body_background_color": "#000000",
+      "checkout_input_background_color_mode": "transparent",
+      "checkout_sidebar_background_color": "#000000",
+      "checkout_heading_font": "Helvetica Neue",
+      "checkout_body_font": "Helvetica Neue",
+      "checkout_accent_color": "#ae9878",
+      "checkout_button_color": "#ae9878",
+      "checkout_error_color": "#ff6d6d",
+      "color_image_2": "#cf2424",
+      "color_image_2_opacity": 0,
+      "color_image_1": "#6d1414",
+      "color_image_1_opacity": 0,
+      "type_accent_style": "body",
+      "type_accent_bold": true,
+      "type_accent_capitalize": true,
+      "type_button_font": "heading",
+      "type_button_capitalize": false,
+      "type_header_accent_transform": true,
+      "type_base_accent_transform": true,
+      "collection_grid_font": "heading",
+      "color_image_bg": "#000000",
+      "breadcrumb": true,
+      "color_sale_tag": "#990000",
+      "color_input": "#ffffff",
+      "checkout_banner_background_color": "#ffffff",
+      "checkout_call_to_action_color": "#a26b25",
+      "sections": {
+        "header": {
+          "type": "header",
+          "blocks": {
+            "1524768779513": {
+              "type": "logo",
+              "settings": {}
+            }
+          },
+          "block_order": [
+            "1524768779513"
+          ],
+          "settings": {
+            "main_menu_link_list": "main-menu",
+            "main_menu_alignment": "left-center",
+            "header_style": "normal",
+            "sticky_index": true,
+            "sticky_collection": false,
+            "announcement_compact": false,
+            "toolbar_social": false
+          }
+        },
+        "footer": {
+          "type": "footer",
+          "blocks": {
+            "1494292487693": {
+              "type": "newsletter",
+              "settings": {}
+            },
+            "1526406521795": {
+              "type": "menu",
+              "settings": {
+                "menu": "footer",
+                "container_width": 25
+              }
+            },
+            "1525444454442": {
+              "type": "logo_social",
+              "settings": {
+                "container_width": 95
+              }
+            }
+          },
+          "block_order": [
+            "1494292487693",
+            "1526406521795",
+            "1525444454442"
+          ],
+          "settings": {
+            "show_payment_icons": true
+          }
+        },
+        "newsletter-popup": {
+          "type": "newsletter-popup",
+          "settings": {}
+        },
+        "collection-header": {
+          "type": "collection-header",
+          "settings": {
+            "enable": true,
+            "collection_image_enable": false,
+            "parallax": false
+          }
+        }
+      }
+    }
+  }
+}

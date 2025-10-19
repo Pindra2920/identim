@@ -1,0 +1,275 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "article-template",
+      "disabled": true,
+      "settings": {
+        "image_hero": true,
+        "blog_show_tags": true,
+        "blog_show_date": true,
+        "blog_show_comments": false,
+        "blog_show_author": false,
+        "social_sharing_blog": false
+      }
+    },
+    "rich_text_6kYgdF": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_DYgnhw": {
+          "type": "heading",
+          "settings": {
+            "title": "ART NOUVEAU COLLECTION"
+          }
+        },
+        "text_mKgz8k": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p><strong>Jugendstil trifft Moderne – Schmuckstücke voller Eleganz und Geschichte.</strong></p><p>Unsere Art Nouveau Kollektion bringt die Eleganz des Jugendstils in die Moderne. Mit verschnörkelten Designs, floralen Mustern und rustikalen Elementen ist jedes Schmuckstück ein kleines Kunstwerk. Von imposanten Siegelringen bis hin zu filigranen Anhängern vereint die Kollektion nostalgische Anklänge mit zeitgemäßer Raffinesse – perfekt für alle, die Geschichte und Stil in einem tragen möchten.</p><p>Entdecke jetzt die <a href=\"https://identim.de/collections/art-nouveau-collection?_atid=IYRMhnBDhZcKTbwmQMCRgBbv7Bvq6u\" title=\"https://identim.de/collections/art-nouveau-collection?_atid=IYRMhnBDhZcKTbwmQMCRgBbv7Bvq6u\"><strong>Art Nouveau Collection.</strong></a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_DYgnhw",
+        "text_mKgz8k"
+      ],
+      "settings": {
+        "align_text": "left",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "promo_grid_9UdMtY": {
+      "type": "promo-grid",
+      "blocks": {
+        "advanced_yA3xT8": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/DSC00084-Verbessert-RD.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 800,
+            "text_size": 100,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_NJGPCk": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/DSC00210-Verbessert-RD_c9547024-f448-49c7-a0b5-b50ec2ff683b.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 800,
+            "text_size": 100,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_i96U6J": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/DSC00241-Verbessert-RD.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 800,
+            "text_size": 120,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_dCH8iK": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/DSC00252-Verbessert-RD_f8290aca-5db2-4d9e-89a3-ade76334305d.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 800,
+            "text_size": 120,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_TnwtjK": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/DSC00318-Verbessert-RD.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 800,
+            "text_size": 120,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_YHdtJM": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/DSC00470-Verbessert-RD_ab85931f-6ad3-494b-b0c7-7063559768a8.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 800,
+            "text_size": 120,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_tzy3P8": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/DSC00702-Verbessert-RD.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 800,
+            "text_size": 120,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_XaMNrq": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/DSC01691-Verbessert-RD.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 800,
+            "text_size": 120,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        }
+      },
+      "block_order": [
+        "advanced_yA3xT8",
+        "advanced_NJGPCk",
+        "advanced_i96U6J",
+        "advanced_dCH8iK",
+        "advanced_TnwtjK",
+        "advanced_YHdtJM",
+        "advanced_tzy3P8",
+        "advanced_XaMNrq"
+      ],
+      "settings": {
+        "full_width": false,
+        "gutter_size": 5,
+        "space_above": false,
+        "space_below": false
+      }
+    },
+    "rich_text_UfcAEV": {
+      "type": "rich-text",
+      "blocks": {
+        "button_Mmww9H": {
+          "type": "button",
+          "settings": {
+            "link": "shopify://collections/art-nouveau-collection",
+            "link_text": "ZUR KOLLEKTION →"
+          }
+        }
+      },
+      "block_order": [
+        "button_Mmww9H"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_6kYgdF",
+    "promo_grid_9UdMtY",
+    "rich_text_UfcAEV"
+  ]
+}

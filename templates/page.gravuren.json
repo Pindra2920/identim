@@ -1,0 +1,145 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "static-main-page",
+      "settings": {}
+    },
+    "1640681491ad82f7ea": {
+      "type": "promo-grid",
+      "blocks": {
+        "16406814911571b231-0": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "Halsketten",
+            "textarea": "",
+            "cta_text1": "Shop This",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/11130_45_OZ-P0028-YUV02_0.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_size": 100,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "16406814911571b231-1": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "Armbänder",
+            "textarea": "",
+            "cta_text1": "Shop This",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/56696_19_0.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_size": 100,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "08cab34a-9a6f-4fb4-b669-9f62be80aa68": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "Ringe",
+            "textarea": "",
+            "cta_text1": "Shop This",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/R2_0.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_size": 120,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "d7221f08-d0fc-47ec-ab44-3b6fa71061d3": {
+          "type": "product",
+          "settings": {
+            "product": "identim®-plattchen-buchstaben-kette-333-gold",
+            "subheading": "GRAVURPLÄTTCHEN",
+            "heading": "PERSONALIZE IT!",
+            "textarea": "Personalisiere Dein Schmuckstück mit Deiner ganz persönlichen Gravur! Schmuck ist Individuell wie die Trägerin selbst und sollte immer auf Dich angepasst sein! Mit Unseren hochwertigen Gravuren schneidern wird Dir Dein Schmuckstück auf Deine Bedürfnisse zu.",
+            "link_label": "SHOP NOW",
+            "label": "",
+            "enable_price": false,
+            "width": "100",
+            "text_size": 100,
+            "color_tint": "#000000",
+            "color_tint_opacity": 4,
+            "framed": false
+          }
+        }
+      },
+      "block_order": [
+        "16406814911571b231-0",
+        "16406814911571b231-1",
+        "08cab34a-9a6f-4fb4-b669-9f62be80aa68",
+        "d7221f08-d0fc-47ec-ab44-3b6fa71061d3"
+      ],
+      "settings": {
+        "full_width": false,
+        "gutter_size": 20,
+        "space_above": false,
+        "space_below": true
+      }
+    },
+    "sections": {
+      "type": "page-sections-template",
+      "blocks": {
+        "ab2df80a-904c-49ad-ada0-732a43459492": {
+          "type": "rich-text",
+          "settings": {
+            "title": "Gravuren für Damen SEO Text",
+            "text": "<p>SEO TEXT</p>",
+            "align_text": "center",
+            "narrow_column": true,
+            "enlarge_text": false
+          }
+        }
+      },
+      "block_order": [
+        "ab2df80a-904c-49ad-ada0-732a43459492"
+      ],
+      "settings": {
+        "page_title_enable": false,
+        "page_content_enable": false,
+        "overlaid_header": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "1640681491ad82f7ea",
+    "sections"
+  ]
+}

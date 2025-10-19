@@ -1,0 +1,367 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "article-template",
+      "disabled": true,
+      "settings": {
+        "image_hero": true,
+        "blog_show_tags": true,
+        "blog_show_date": true,
+        "blog_show_comments": false,
+        "blog_show_author": false,
+        "social_sharing_blog": false
+      }
+    },
+    "rich_text_6kYgdF": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_DYgnhw": {
+          "type": "heading",
+          "settings": {
+            "title": "SIGNATURE COLLECTION"
+          }
+        },
+        "text_mKgz8k": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p><strong>Glanzvolle Schmuckstücke für unvergessliche Sommerabende.</strong></p><p>Unsere Signature Collection bringt den perfekten Glanz in deine Sommerabende. Mit drei Anhängern und zwei Ringen, in Silber und Vergoldet, bist du bestens ausgestattet. Egal ob für einen lässigen Abend mit den Jungs oder ein elegantes Dinner – diese Schmuckstücke setzen jedes Outfit perfekt in Szene.</p><p>Entdecke jetzt die <a href=\"https://identim.de/collections/signature-collection?_atid=IYRMhnBDhZcKTbwmQMCRgBbv7Bvq6e\" title=\"https://identim.de/collections/signature-collection?_atid=IYRMhnBDhZcKTbwmQMCRgBbv7Bvq6e\"><strong>Signature Collection.</strong></a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_DYgnhw",
+        "text_mKgz8k"
+      ],
+      "settings": {
+        "align_text": "left",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "promo_grid_9UdMtY": {
+      "type": "promo-grid",
+      "blocks": {
+        "advanced_yA3xT8": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/20240731-DSC07311-Verbessert-SR.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 800,
+            "text_size": 100,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_NJGPCk": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/20240731-DSC07318_0b10fa3e-d9af-456b-bcc3-22c163a22d8d.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 800,
+            "text_size": 100,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_i96U6J": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/20240731-DSC07365.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 800,
+            "text_size": 120,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_dCH8iK": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/20240731-DSC07367_d6661fff-880f-4281-bac4-bfec33e5676b.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 800,
+            "text_size": 120,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_TnwtjK": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/20240731-DSC06916.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 800,
+            "text_size": 120,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_YHdtJM": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/20240731-DSC07004_df892306-93a1-4084-b4fa-56482eb59252.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 800,
+            "text_size": 120,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_tzy3P8": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/20240731-DSC07033-Verbessert-SR.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 800,
+            "text_size": 120,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_XaMNrq": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/20240731-DSC07088-Verbessert-SR.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 800,
+            "text_size": 120,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_C6WkAX": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/20240731-DSC07159-Verbessert-SR_9fa8944f-3036-4c7d-b610-96008d09bb7d.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 800,
+            "text_size": 120,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_HGbpf9": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/20240731-DSC07194.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 800,
+            "text_size": 120,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_pxGwxK": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/20240731-DSC07202-Verbessert-SR.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 800,
+            "text_size": 120,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_cRXNCh": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/20240731-DSC07284.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 800,
+            "text_size": 120,
+            "text_align": "vertical-center horizontal-center",
+            "focal_point": "center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        }
+      },
+      "block_order": [
+        "advanced_yA3xT8",
+        "advanced_NJGPCk",
+        "advanced_i96U6J",
+        "advanced_dCH8iK",
+        "advanced_TnwtjK",
+        "advanced_YHdtJM",
+        "advanced_tzy3P8",
+        "advanced_XaMNrq",
+        "advanced_C6WkAX",
+        "advanced_HGbpf9",
+        "advanced_pxGwxK",
+        "advanced_cRXNCh"
+      ],
+      "settings": {
+        "full_width": false,
+        "gutter_size": 5,
+        "space_above": false,
+        "space_below": false
+      }
+    },
+    "rich_text_Ng8Tjq": {
+      "type": "rich-text",
+      "blocks": {
+        "button_jpQeqn": {
+          "type": "button",
+          "settings": {
+            "link": "shopify://collections/signature-collection",
+            "link_text": "ZUR KOLLEKTION →"
+          }
+        }
+      },
+      "block_order": [
+        "button_jpQeqn"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_6kYgdF",
+    "promo_grid_9UdMtY",
+    "rich_text_Ng8Tjq"
+  ]
+}

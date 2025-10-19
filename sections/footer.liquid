@@ -1,0 +1,446 @@
+{%- liquid
+  assign show_selectors = false
+  assign currency_selector = false
+  assign locale_selector = false
+
+  if section.settings.show_currency_selector and shop.enabled_currencies.size > 1
+    assign currency_selector = true
+  endif
+
+  if section.settings.show_locale_selector and shop.enabled_locales.size > 1
+    assign locale_selector = true
+  endif
+
+  if currency_selector or locale_selector
+    assign show_selectors = true
+  endif
+-%}
+
+{%- if settings.color_footer == settings.color_body_bg -%}
+  {%- style -%}
+    .site-footer {
+      border-top: 1px solid {{ settings.color_borders }};
+    }
+  {%- endstyle -%}
+{%- endif -%}
+
+<footer class="site-footer" data-section-id="{{ section.id }}" data-section-type="footer-section">
+  <div class="page-width">
+    <div class="grid">
+      {%- assign row_width = 0 -%}
+      {%- for block in section.blocks -%}
+        {%- assign row_width = row_width | plus: block.settings.container_width -%}
+        {%- if row_width > 100 -%}
+          <div class="footer__clear small--hide"></div>
+          {%- assign row_width = row_width | minus: 100 -%}
+        {%- endif -%}
+
+        <div
+          {{ block.shopify_attributes }}
+          class="grid__item footer__item--{{ block.id }}"
+          data-type="{{ block.type }}"
+        >
+          {%- style -%}
+            @media only screen and (min-width: 769px) and (max-width: 959px) {
+              .footer__item--{{ block.id }} {
+                width: 50%;
+                padding-top: 40px;
+              }
+              .footer__item--{{ block.id }}:nth-child(2n + 1) {
+                clear: left;
+              }
+            }
+            @media only screen and (min-width: 960px) {
+              .footer__item--{{ block.id }} {
+                width: {{ block.settings.container_width }}%;
+              }
+
+            }
+          {%- endstyle -%}
+
+          {%- liquid
+            case block.type
+              when 'logo_social'
+                render 'footer-logo', block: block
+              when 'custom'
+                render 'footer-custom-text', block: block
+              when 'newsletter'
+                render 'footer-newsletter', block: block
+              when 'menu'
+                render 'footer-menu', block: block
+            endcase
+          -%}
+        </div>
+      {%- endfor -%}
+      {%- for block in section.blocks -%}
+        {%- if block.type == 'logo' -%}
+          <div class="grid__item medium-up--hide">
+            {%- render 'footer-logo', block: block -%}
+          </div>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+
+    {%- if show_selectors -%}
+      <div class="footer__section">
+        {%- render 'multi-selectors',
+          locale_selector: locale_selector,
+          currency_selector: currency_selector,
+          show_currency_flags: section.settings.show_currency_flags,
+          location: 'footer'
+        -%}
+      </div>
+    {%- endif -%}
+
+    <div class="payment-icon">
+      {%- if section.settings.show_payment_icons -%}
+        {%- unless shop.enabled_payment_types == empty -%}
+          <ul class="inline-list payment-icons footer__section">
+            {%- for type in shop.enabled_payment_types -%}
+              <li class="icon--payment">
+                {{ type | payment_type_svg_tag }}
+              </li>
+            {%- endfor -%}
+          </ul>
+        {%- endunless -%}
+      {%- endif -%}
+      <div class="icon-link-blocks">
+        {%- if section.settings.footer_icon_link_title -%}
+          <p class="footer-icon-link-title">
+            {{ section.settings.footer_icon_link_title }}
+          </p>
+          <div class="icon-link-text-blocks">
+            {%- if section.settings.footer_link_icon != blank -%}
+              <div class="footer-icon-img">
+                <img
+                  src="{{ section.settings.footer_link_icon | img_url: 'master' }}"
+                  width="auto"
+                  height="auto"
+                  alt="{{ section.settings.footer_link_icon.alt }}"
+                >
+              </div>
+            {%- endif -%}
+            {%- assign icon_link_index = 0 -%}
+            {%- for block in section.blocks -%}
+              {%- case block.type -%}
+                {%- when 'icon-link-text-blocks' -%}
+                  {%- if block.settings.icon_text_link and block.settings.icon_text_link_route -%}
+                    {%- assign icon_link_index = icon_link_index | plus: 1 -%}
+                    <a
+                      href="{{ block.settings.icon_text_link_route }}"
+                      class="{% if icon_link_index == 1 %}visual-aid__link{% endif %}"
+                    >
+                      {{- block.settings.icon_text_link -}}
+                    </a>
+                  {%- endif -%}
+              {%- endcase -%}
+            {%- endfor -%}
+          </div>
+        {%- endif -%}
+      </div>
+    </div>
+
+    {%- if section.settings.show_copyright -%}
+      <p class="footer__small-text">
+        &copy; {{ 'now' | date: '%Y' }}
+        {{ shop.name }}
+        {%- if section.settings.copyright_text != blank -%}
+          {{ section.settings.copyright_text }}
+        {%- endif -%}
+      </p>
+    {%- endif -%}
+  </div>
+</footer>
+
+<style>
+  .payment-icon {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .icon-link-blocks {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin-top: 30px;
+  }
+
+  .icon-link-text-blocks {
+    display: flex;
+    gap: 16px;
+  }
+
+  .icon-link-text-blocks a {
+    display: flex;
+    align-items: center;
+    text-decoration: underline;
+  }
+
+  .footer-icon-link-title {
+    margin-bottom: 0px;
+    margin-right: 32px;
+  }
+
+  @media screen and (max-width: 1024px) {
+    .payment-icon {
+      flex-direction: column;
+    }
+
+    .icon-link-blocks {
+      margin-top: 0px;
+    }
+  }
+
+  @media screen and (max-width: 575px) {
+    .payment-icon {
+      align-items: start;
+    }
+
+    .footer-icon-link-title {
+      margin-bottom: 10px;
+    }
+
+    .icon-link-blocks {
+      display: block;
+      text-align: start;
+    }
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Footer",
+  "max_blocks": 12,
+  "settings": [
+    {
+      "type": "header",
+      "content": "Language selector",
+      "info": "To add a language, go to your [language settings.](/admin/settings/languages)"
+    },
+    {
+      "type": "text",
+      "id": "footer_icon_link_title",
+      "label": "Footer Icon Link Title"
+    },
+    {
+      "type": "image_picker",
+      "id": "footer_link_icon",
+      "label": "Footer Link Icon"
+    },
+    {
+      "type": "url",
+      "id": "footer_icon_link",
+      "label": "Footer Icon Link"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_locale_selector",
+      "label": "Show language selector",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Currency selector",
+      "info": "To add a currency, go to your [currency settings.](/admin/settings/payments)"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_currency_selector",
+      "label": "Show currency selector",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_currency_flags",
+      "label": "Show currency flags",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Additional footer content"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_payment_icons",
+      "label": "Show payment icons",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "show_copyright",
+      "label": "Show copyright"
+    },
+    {
+      "type": "text",
+      "id": "copyright_text",
+      "label": "Additional copyright text"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "icon-link-text-blocks",
+      "name": "Icon Link Text Blocks",
+      "settings": [
+        {
+          "type": "text",
+          "id": "icon_text_link",
+          "label": "Icon Text Link"
+        },
+        {
+          "type": "url",
+          "id": "icon_text_link_route",
+          "label": "Icon Text Link Route"
+        }
+      ]
+    },
+    {
+      "type": "logo_social",
+      "name": "Logo",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "logo",
+          "label": "Logo image"
+        },
+        {
+          "type": "range",
+          "id": "desktop_logo_height",
+          "label": "Logo height",
+          "default": 50,
+          "min": 20,
+          "max": 120,
+          "unit": "px"
+        },
+        {
+          "type": "range",
+          "id": "container_width",
+          "label": "Column width",
+          "default": 25,
+          "min": 15,
+          "max": 95,
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "type": "menu",
+      "name": "Navigation",
+      "settings": [
+        {
+          "type": "checkbox",
+          "id": "show_footer_title",
+          "label": "Show heading"
+        },
+        {
+          "type": "link_list",
+          "id": "menu",
+          "label": "Choose a menu",
+          "default": "footer",
+          "info": "This menu won't show dropdown items"
+        },
+        {
+          "type": "range",
+          "id": "container_width",
+          "label": "Column width",
+          "default": 25,
+          "min": 15,
+          "max": 95,
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "type": "newsletter",
+      "name": "Newsletter and social",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "checkbox",
+          "id": "show_footer_title",
+          "label": "Show heading",
+          "default": true
+        },
+        {
+          "type": "paragraph",
+          "content": "Any customers who sign up will have an account created for them in Shopify. [View customers](/admin/customers)."
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "Sign up and save"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text",
+          "info": "Optional",
+          "default": "<p>Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>"
+        },
+        {
+          "type": "range",
+          "id": "container_width",
+          "label": "Column width",
+          "default": 25,
+          "min": 15,
+          "max": 95,
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "type": "custom",
+      "name": "Custom text",
+      "settings": [
+        {
+          "type": "checkbox",
+          "id": "show_footer_title",
+          "label": "Show heading",
+          "default": true
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "Custom text"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "<p>Add your own custom text here.</p>"
+        },
+        {
+          "type": "range",
+          "id": "container_width",
+          "label": "Column width",
+          "default": 25,
+          "min": 15,
+          "max": 95,
+          "unit": "%"
+        }
+      ]
+    }
+  ],
+  "default": {
+    "settings": {},
+    "blocks": [
+      {
+        "type": "menu",
+        "settings": {}
+      },
+      {
+        "type": "logo_social",
+        "settings": {}
+      }
+    ]
+  }
+}
+{% endschema %}

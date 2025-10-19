@@ -1,0 +1,18 @@
+{% assign quicklinks= linklists[links].links %} 
+{% if quicklinks.size > 0%}
+  <link-bar class="ads-quicklink link-bar" style="background-color: {{background}};">
+        <div class="container">
+          <div class="link-bar__wrapper">
+            <div class="link-bar__scroller hide-scrollbar">
+                <ul class="link-bar__linklist list--unstyled" role="list">
+                  {% for link in quicklinks%}
+                  <li class="link-bar__link-item ">
+                    <a href="{{link.url}}" class="link-bar__link link--animated ">{{ link.title | remove :collection.title }}</a>
+                  </li>
+                  {%endfor%}
+                </ul>
+            </div>
+          </div>
+        </div>
+  </link-bar>
+{%endif%}

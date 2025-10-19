@@ -1,0 +1,25 @@
+<!-- Begin eTrusted widget tag -->
+{%- comment -%}
+<!-- <style>.etrusted-trusted-stars-service-widget {justify-content: left !important;}</style> -->
+<script>
+Element.prototype._attachShadow = Element.prototype.attachShadow;
+Element.prototype.attachShadow = function () {
+    var sh = this._attachShadow( { mode: "open" } );
+  try{ setTimeout(attachShadowcallBack, 2000); } catch(e){ console.log(e); }
+  	return sh;
+};
+  
+  function attachShadowcallBack() {
+  	console.log('attachShadowcallBack called');
+    const $myWebComponent = document.querySelector('etrusted-widget[data-etrusted-widget-id="wdg-867f4e33-ecb4-4729-a473-870e70f4e812"]');
+    $myWebComponent.shadowRoot.querySelector(".etrusted-trusted-stars-service-widget").style.justifyContent = "left"
+    $myWebComponent.shadowRoot.querySelector(".etrusted-trusted-stars-service-widget-wrapper").style.marginLeft = "0";
+//     style=document.createElement("STYLE");
+//     style.innerHTML = ".etrusted-trusted-stars-service-widget{ justify-content: left !important; } ";
+//     $myWebComponent.shadowRoot.append(style);
+    
+  }
+</script>    
+{%- endcomment -%}
+<etrusted-widget data-etrusted-widget-id="wdg-867f4e33-ecb4-4729-a473-870e70f4e812"></etrusted-widget>
+<!-- End eTrusted widget tag -->

@@ -1,0 +1,17 @@
+<div class="product-material__text" data-id="{{ product.id }}">
+  {{- product.metafields.my_fields.produktmaterial_ -}}
+</div>
+
+<style>
+  #shopify-section-product-material {
+    display: none;
+  }
+</style>
+
+{% schema %}
+  {
+    "name": "Product material",
+    "settings": [
+    ]
+  }
+{% endschema %}

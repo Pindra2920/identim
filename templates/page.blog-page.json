@@ -1,0 +1,163 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "rich_text_NqVkd4": {
+      "type": "rich-text",
+      "blocks": {
+        "text_PXAmUi": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p><strong>BRAND</strong></p>"
+          }
+        },
+        "text_RW89wt": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<h1><strong>the things we do</strong></h1>"
+          }
+        }
+      },
+      "block_order": [
+        "text_PXAmUi",
+        "text_RW89wt"
+      ],
+      "custom_css": [
+        "h1 {font-size: 200 px;}"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "divider": false
+      }
+    },
+    "text_columns_zKiweE": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_PXQfmG": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/20240731-DSC07033-Verbessert-SR_-_Kopie_1.jpg",
+            "image_width": 650,
+            "title": "SIGNATURE COLLECTION",
+            "text": "",
+            "button_label": "zum lookbook",
+            "button_link": "shopify://blogs/news/signature-collection"
+          }
+        },
+        "text_block_PNbUPh": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/20240608-IDE02794_1.jpg",
+            "image_width": 650,
+            "title": "MINIMAL COLLECTION",
+            "text": "",
+            "button_label": "zum lookbook",
+            "button_link": "shopify://blogs/news/minimal-collection"
+          }
+        },
+        "text_block_C8KAAG": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/DSC00241-Verbessert-RD_-_Kopie_1.jpg",
+            "image_width": 650,
+            "title": "ART NOUVEAU COLLECTION",
+            "text": "",
+            "button_label": "zum lookbook",
+            "button_link": "shopify://blogs/news/art-nouveau-collection"
+          }
+        },
+        "text_block_aJWiEi": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/DSC02820-Verbessert-RD_-_Kopie_fd11ae3a-74a5-4a94-a984-7ca66c7da178.jpg",
+            "image_width": 650,
+            "title": "99 COLLECTION",
+            "text": "",
+            "button_label": "zum lookbook",
+            "button_link": "shopify://blogs/news/99-collection"
+          }
+        },
+        "text_block_KVt9gX": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/HAUPTBILD.jpg",
+            "image_width": 650,
+            "title": "PRESLEY FREE SHOOTING",
+            "text": "",
+            "button_label": "zum lookbook",
+            "button_link": "shopify://blogs/news/presley-free-shooting"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_PXQfmG",
+        "text_block_PNbUPh",
+        "text_block_C8KAAG",
+        "text_block_aJWiEi",
+        "text_block_KVt9gX"
+      ],
+      "custom_css": [],
+      "settings": {
+        "title": "",
+        "align_text": "left",
+        "divider": false
+      }
+    },
+    "featured_content_qCTcyG": {
+      "type": "featured-content",
+      "settings": {
+        "title": "",
+        "text": "<h1><strong>ERFAHRE MEHR ÜBER UNS</strong></h1>",
+        "link": "",
+        "link_text": "",
+        "align_text": "left",
+        "narrow_column": false,
+        "enlarge_text": true,
+        "divider": true
+      }
+    },
+    "hero_video_4yBqta": {
+      "type": "hero-video",
+      "settings": {
+        "title": "erfahre mehr über uns & unsere Marke",
+        "title_size": 40,
+        "subheading": "",
+        "link_text": "ÜBER IDENTIM",
+        "link": "shopify://pages/unsere-story",
+        "color_accent": "#ffffff",
+        "text_align": "vertical-center horizontal-left",
+        "video_url": "https://youtu.be/LNxPnBIo-CQ",
+        "overlay_opacity": 0,
+        "section_height": "550px",
+        "mobile_height": "400px"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_NqVkd4",
+    "text_columns_zKiweE",
+    "featured_content_qCTcyG",
+    "hero_video_4yBqta"
+  ]
+}

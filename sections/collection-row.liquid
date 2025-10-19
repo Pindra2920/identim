@@ -1,0 +1,121 @@
+{%- if section.blocks.size > 0 -%}
+{%- assign background = section.settings.color_icons_bg -%}
+{%- assign color = section.settings.color_icons_text -%}
+{%- assign background_transparent = section.settings.background_transparent -%}
+<style>
+    #shopify-{{ section.id }} {
+      {% if background_transparent %}
+        background-color:transparent;
+        position:absolute;
+        width:100%;
+        z-index:3;
+      {%else%}
+        background: {{ background }} !important;
+      {%endif%}
+    }
+
+    #shopify-{{ section.id }} .o-StoryNavigation__Items{
+      {%if section.blocks.size < 4 %}
+        justify-content: center;
+      {%endif%}  
+    }
+     #shopify-{{ section.id }} .m-StoryItem__Title{
+        color: {{ color}} !important;
+    }
+  </style>
+<div data-section-id="{{ section.id }}" data-section-type="collection-row" id="shopify-{{ section.id }}" class="shopify-section v2 addionlotuscraft onlymobile">
+    <div class="o-Section ">
+    <div class="o-StoryNavigation">
+      <div class="o-StoryNavigation__Items">
+        {%- for block in section.blocks -%}
+          <div class="m-StoryItem">
+              <a class="m-StoryItem__Link" href="{{block.settings.collection }}">
+                <div class="m-StoryItem__Image">
+                    {% if block.settings.icon_svg_code != blank %}
+                        <img src="{{ block.settings.icon_svg_code}}">
+                    {%else%}
+                        <img src="{{ block.settings.icon_image | img_url}}">
+                    {%endif%}
+                </div>
+                <p class="m-StoryItem__Title">
+                  {{block.settings.catText }}  
+                </p>
+              </a>          
+            </div>
+        {% endfor %}
+        </div>
+    </div>
+  </div>
+    
+   </div>
+{%- endif -%}
+
+   {% schema %}
+   {
+     "name": "Collection row",
+     "settings": [
+       {
+               "type": "header",
+               "content": "Layout"
+           },
+       {
+               "type": "header",
+               "content": "Colors"
+           },
+       {
+         "type": "color",
+         "id": "color_icons_bg",
+         "label": "Background color",
+         "default": "#fafafa"
+       },
+       {
+         "type": "color",
+         "id": "color_icons_text",
+         "label": "Text color",
+         "default": "#333"
+       },
+       {
+         "type": "checkbox",
+         "id": "background_transparent",
+         "label": "Background transparent",
+         "default": false
+       }
+     ],
+     "blocks": [
+       {
+         "type": "text",
+         "name": "Item",
+         "settings": [
+            {
+            "type":"url",
+            "id":"collection",
+            "label":"Link"
+            },
+            {
+            "type": "text",
+            "id": "icon_svg_code",
+            "label": "SVG link"
+            },
+           {
+             "type": "image_picker",
+             "id": "icon_image",
+             "label": "Icon image",
+             "info": "If image set it will override the icon"
+           },
+           {
+             "type": "text",
+             "id": "catText",
+             "label": "Header",
+             "default": "Categorie"
+           }
+         ]
+       }
+     ],
+     "presets": [
+        {
+          "category": "Collection",
+          "name": "Collection row"
+        }
+      ]
+   }
+   {% endschema %}

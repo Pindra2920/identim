@@ -1,0 +1,1902 @@
+
+
+
+<script>
+  $(document).ready(function(){
+$(".sameclassforglobalfont ").keyup(function () {
+     $(this).val($(this).val().replace(/^\s+/,""));
+   });
+    
+    $("#customproductconfigurator").show()
+    $(document).on('click','.js-qty__num.field',function(){
+    $('body').addClass("disable_checkout");
+    $("button.btn.cart__checkout").prop('disabled', true);
+    })
+
+   $(document).on('blur','.js-qty__num.field',function(){
+  setTimeout(function() {
+  $('body').removeClass("disable_checkout");
+  $("button.btn.cart__checkout").prop('disabled', false);
+  }, 500);
+ })
+
+ //  $(".variant-input-wrap").change(function(){
+ // var selecteddata= $(".customstylevariant .variant-input-wrap .variant-input input[type=radio]:checked + label.variant__button-label").html();
+ // var maindata = selecteddata.replace(/(\r\n|\n|\r)/gm, "");
+ //    var index = $(".customstylevariant .variant-input-wrap .variant-input input[type=radio]:checked + label.variant__button-label").attr("forloopindex");
+ //   var cl1 = ".customvariantselected.dataloop"+index;
+ //    var cl2 = ".loop"+index;
+ //      $(cl1).html(maindata);
+ //    $(cl2).trigger("click");
+ //  });
+    
+  });
+</script>
+
+
+{% if  product.metafields.custom.enable_configuration == true  %}
+<div class="optioncustomupsell" style="display:none" id="customproductconfigurator">
+
+  <div style="display:none;">
+ <span value="{{ product.id }}" value2="{{ product.selected_or_first_available_variant.id }}"  class="main_product_id">{{ product.id }}</span>
+  {% assign selected_product = section.settings.selected_product %}
+
+    {%  for upsell_product in section.settings.selected_product %}
+      {%  assign upsell_array = upsell_product.id %}
+        {% if forloop.index == 1 %}
+           {% for product in collections['upsell'].products %}
+            {% if product.id == upsell_array %}
+             <div class="customvariantid gravurvorderseite"><span id="additonalprodictid1">{{ product.selected_or_first_available_variant.id }}</span></div>
+     {% endif %}
+   
+{% endfor %}
+              
+      {%  endif %}
+     {% if forloop.index == 2 %}   
+         {% for product in collections['upsell'].products %} 
+    {% if product.id == upsell_array %}
+    <div class="customvariantid gravurvorderseite"><span id="additonalprodictid2">{{ product.selected_or_first_available_variant.id }}</span></div>
+     {% endif %}
+{% endfor %}
+           
+       {% endif %}
+     
+     {% endfor %}
+     
+</div>
+
+{% if  product.metafields.custom.enable_engraving_alignment == false or product.metafields.custom.enable_engraving_alignment == blank  %}
+
+
+<div class="style1">
+  <div class="customoptionouterdiv">
+  <div class="outerenableconfiguration">
+<input type="checkbox" id="enableconfiguration" name="enableconfiguration" value="enableconfiguration">
+  <label for="enableconfiguration">Füge deine individuelle Gravur hinzu</label>
+  </div>
+<div style=display:none; class="innercontentdiv">
+
+
+<input id="linked_products" type="hidden" name="properties[_linked_products]">
+  <input disabled="disabled" id="linked_time" type="hidden" name="properties[_linked_time]">
+
+
+  
+   <div class="customoptionstep2">
+  <span class="step2before">1</span>
+   <label>Gravur Platzierung</label>
+     <span class="selectinputbox" style="display:none;">please select option</span>
+   
+<div class="buttonflex"> 
+
+    {% assign recommended_products = product.metafields.custom.additional_products.value %}
+    {% for product in recommended_products  %}     
+  
+          {% if forloop.index == 1 %}
+               <div class="outerenableVorderseite">
+                <input type="checkbox" class="all_linked_products vorderseitecustomdata" data-id="enableVorderseitedata" id="labelvorderseite" name="enableVorderseite" value="{{ product.selected_or_first_available_variant.id }}">
+                  <label for="labelvorderseite">{{ product.title }} <span class="money_price" >+{{ product.price |money }}</span></label>
+                 </div>
+                {% endif %}
+                
+     {% if forloop.index == 2 %}
+              <div class="outerenablelinksvom">
+                  <input type="checkbox" class="all_linked_products linksvomcustomdata" data-id="enablelinksvomdata" id="labellinksvom" name="enablelinksvom" value="{{ product.selected_or_first_available_variant.id }}">
+                 <label for="labellinksvom"> {{ product.title }}<span class="money_price">+{{ product.price |money }}</span></label>
+                  </div>
+                {% endif %}
+       {% if forloop.index == 3 %}
+             <div class="outerenablerichtsvom">
+                  <input type="checkbox" class="all_linked_products richtsvomcustomdata" data-id="enablerichtsvomdata" id="labelrichtsvom" name="enablerichtsvom" value="{{ product.selected_or_first_available_variant.id }}">
+                 <label for="labelrichtsvom"> {{ product.title }}<span class="money_price">+{{ product.price |money }}</span></label>
+                  </div>
+                {% endif %}
+       {% if forloop.index == 4 %}
+               <div class="outerenableRuckseite">
+                  <input type="checkbox" class="all_linked_products Ruckseitcustomdata" data-id="enableRuckseitedata" id="labelruckseit" name="enableRuckseite" value="{{ product.selected_or_first_available_variant.id }}">
+                 <label for="labelruckseit">{{ product.title }}<span class="money_price">+{{ product.price |money }}</span></label>
+                  </div>
+                {% endif %}
+      
+              {% endfor %}       
+      
+    
+  
+</div>
+  
+{% for productcustom in recommended_products  %}     
+
+{% if forloop.index == 1 %}
+   <div style="display:none;" class="additional_data enableVorderseitedata">
+<p class="line-item-property__field">
+  <label for="font-on-the-front">{{ productcustom.title }}</label><label class="maxcharacter"><span value="{% if product.metafields.custom.max_character_length_for_vorderseite!= blank  %}{{ product.metafields.custom.max_character_length_for_vorderseite}}{% else %}7{% endif %}" class="countervorderseite">{% if product.metafields.custom.max_character_length_for_vorderseite!= blank  %}{{ product.metafields.custom.max_character_length_for_vorderseite}}{% else %}7{% endif %}</span> Zeichen</label>
+  <input  {% if product.metafields.custom.max_character_length_for_vorderseite != blank  %}maxlength="{{ product.metafields.custom.max_character_length_for_vorderseite }}"{% else %}maxlength="7"{% endif %} placeholder="{{ productcustom.description }}" class="font_update required  attribluteVorderseite sameclassforglobalfont" id="Vorderseitetextfield" type="text"  name="[Vorderseite]"> 
+<span class="samecl_bagerequired vorderseitebadge">Erforderlich*</span>
+  </p>
+</div>
+  {% endif %}
+
+      {% if forloop.index == 2 %}
+   <div style="display:none;" class="additional_data enablelinksvomdata">
+<p class="line-item-property__field">
+  <label for="font-on-the-back">{{ productcustom.title }}</label><label  class="maxcharacter"><span value="{% if product.metafields.custom.max_charcter_length_for_links_vom_tr_ger != blank  %}{{ product.metafields.custom.max_charcter_length_for_links_vom_tr_ger }}{% else %}7{% endif %}" class="counterlinksvom">{% if product.metafields.custom.max_charcter_length_for_links_vom_tr_ger != blank  %}{{ product.metafields.custom.max_charcter_length_for_links_vom_tr_ger }}{% else %}7{% endif %}</span> Zeichen</label>
+  <input {% if product.metafields.custom.max_character_length_for_r_ckseite != blank  %}maxlength="{{ product.metafields.custom.max_charcter_length_for_links_vom_tr_ger }}"{% else %}maxlength="7"{% endif %} placeholder="{{ productcustom.description }}" class="font_update required  attriblutelinksvom sameclassforglobalfont" id="linksvomtextfield" type="text"  name="[linksvom]"> 
+ <span class="samecl_bagerequired linksvombadge">Erforderlich*</span>
+        </p>
+</div>
+  {% endif %}
+
+      {% if forloop.index == 3 %}
+       <div style="display:none;" class="additional_data enablerichtsvomdata">
+<p class="line-item-property__field">
+  <label for="font-on-the-back"> {{ productcustom.title }}</label><label  class="maxcharacter"><span value="{% if product.metafields.custom.mac_character_length_for_richts_vom_tr_ger != blank  %}{{ product.metafields.custom.mac_character_length_for_richts_vom_tr_ger }}{% else %}7{% endif %}" class="counterrichtsvom">{% if product.metafields.custom.mac_character_length_for_richts_vom_tr_ger != blank  %}{{ product.metafields.custom.mac_character_length_for_richts_vom_tr_ger }}{% else %}7{% endif %}</span> Zeichen</label>
+  <input {% if product.metafields.custom.mac_character_length_for_richts_vom_tr_ger != blank  %}maxlength="{{ product.metafields.custom.mac_character_length_for_richts_vom_tr_ger }}"{% else %}maxlength="7"{% endif %} placeholder="{{ productcustom.description }}" class="font_update required  attribluterichtsvom sameclassforglobalfont" id="richtsvomtextfield" type="text"  name="[richtsvom]"> 
+   <span class="samecl_bagerequired richtsvombadge">Erforderlich*</span>
+        </p>
+</div>
+  {% endif %}
+     {% if forloop.index == 4 %}
+    <div style="display:none;" class="additional_data enableRuckseitedata">
+<p class="line-item-property__field">
+  <label for="font-on-the-back">{{ productcustom.title }}</label><label  class="maxcharacter"><span value="{% if product.metafields.custom.max_character_length_for_r_ckseite != blank  %}{{ product.metafields.custom.max_character_length_for_r_ckseite }}{% else %}7{% endif %}" class="counterruckseite">{% if product.metafields.custom.max_character_length_for_r_ckseite != blank  %}{{ product.metafields.custom.max_character_length_for_r_ckseite }}{% else %}7{% endif %}</span> Zeichen</label>
+  <input {% if product.metafields.custom.max_character_length_for_r_ckseite != blank  %}maxlength="{{ product.metafields.custom.max_character_length_for_r_ckseite }}"{% else %}maxlength="7"{% endif %} placeholder="{{ productcustom.description }}" class="font_update required  attribluteRuckseite sameclassforglobalfont" id="Ruckseitetextfield" type="text"  name="[Rückseite]"> 
+<span class="samecl_bagerequired Ruckseitebadge">Erforderlich*</span>
+       </p>
+</div>
+  {% endif %}
+      
+    {% endfor %}
+
+   
+
+  </div>
+     
+  
+{% if  product.metafields.custom.different_font == false or product.metafields.custom.different_font == blank  %}
+  <div class="customoptionstep3outer global">
+     <span class="step3before">2</span>
+   <div class="customoptionstep3 globalf">
+    
+    
+<label>Schriftart:</label>
+<div value="Schriftart 1" class="globalfontselect globalfontselectcss cl2-de">Schriftart 1</div>
+  <div style="display:none;" class="globalfontselectdata fontdatacss">
+ {% assign split_values =  product.metafields.custom.font_data | split: ',' %}
+    {% for value in split_values %}   
+   {% if value == "Schriftart1" %}
+
+ <span style="font-family:font1" value="Schriftart 1" value2="font1" font_size="1" class="fontincrease fontinneerselect{% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+    {% endif %}
+       {% if value == "Schriftart2" %}
+    <span style="font-family:font2" value="Schriftart 2" value2="font2" font_size="1"  class="increasefont fontincrease fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart3" %}
+    <span style="font-family:font3" value="Schriftart 3" value2="font3" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+   {% endif %}
+        {% if value == "Schriftart4" %}
+    <span style="font-family:font4" value="Schriftart 4" value2="font4" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart5" %}
+    <span style="font-family:font5" value="Schriftart 5" value2="font5" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+     
+       {% if value == "Schriftart6" %}
+    <span style="font-family:font6" value="Schriftart 6" value2="font6" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart7" %}
+    <span style="font-family:font7" value="Schriftart 7" value2="font7" class="increasefont fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart8" %}
+    <span style="font-family:font8" value="Schriftart 8" value2="font8" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart9" %}
+    <span style="font-family:font9" value="Schriftart 9" value2="font9" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart10" %}
+   <span  style="font-family:font10" value="Schriftart 10" value2="font10" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart11" %}
+     <span  style="font-family:font11" value="Schriftart 11" value2="font11" font_size="1" class="fontincrease fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart12" %}
+     <span  style="font-family:font12" value=" Schriftart 12" value2="font12" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+     
+     {% endfor %}
+   </div>
+   </div>
+  <script>
+    $(document).ready(function(){
+    $(".globalfontselect").click(function(){
+    $(".globalfontselectdata").slideToggle("slow");
+});
+
+  
+  $(".globalfontselectdata .fontinneerselect").click(function(){
+     $(".globalfontselectdata .fontinneerselect").removeClass("active");
+    $(".globalfontselect").removeClass("cl2-de");
+     $(this).addClass("active");
+     var option_value = $(this).attr("value");
+    var option_value2 = $(this).attr("value2");
+     var font_size = $(this).attr("font_size");
+     if(font_size == "1"){
+       $(".sameclassforglobalfont").addClass("font_update");
+      }
+    else{
+       $(".sameclassforglobalfont").removeClass("font_update");
+    }
+     var option_data =  $(this).text();
+     $(".globalfontselect").attr("value",option_value );
+     $(".globalfontselect").text(option_data);
+    $(".globalfontselect").css("font-family",option_value2 );
+     $(".sameclassforglobalfont").css("font-family",option_value2 );
+     $(".globalfontselect").trigger("click");
+  });
+       });
+  </script>
+  </div>
+  {% else %}
+    <div class="customoptionstep3outer different">
+       <span class="step3before">2</span>
+
+{% assign recommended_products = product.metafields.custom.additional_products.value %}
+    {% for productfont in recommended_products  %}     
+    {% if forloop.index == 1 %}
+      <div style="display:none" class="customoptionstep3 globalouter fontenableVorderseitedata">
+ <label>Schriftart: {{ productfont.title }}</label>
+<div value="Schriftart 1" class="differentfont1 globalfontselectcss cl2-de">Schriftart 1</div>
+  <div style="display:none;" class="differentfont1data fontdatacss">
+  {% assign split_values =  product.metafields.custom.font_data | split: ',' %}
+    {% for value in split_values %}   
+   {% if value == "Schriftart1" %}
+
+ <span style="font-family:font1" value="Schriftart 1" value2="font1" font_size="1" class="fontincrease fontinneerselect{% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+    {% endif %}
+       {% if value == "Schriftart2" %}
+    <span style="font-family:font2" value="Schriftart 2" value2="font2" font_size="1" class="increasefont fontincrease fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart3" %}
+    <span style="font-family:font3" value="Schriftart 3" value2="font3" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+   {% endif %}
+        {% if value == "Schriftart4" %}
+    <span style="font-family:font4" value="Schriftart 4" value2="font4" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart5" %}
+    <span style="font-family:font5" value="Schriftart 5" value2="font5" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+     
+       {% if value == "Schriftart6" %}
+    <span style="font-family:font6" value="Schriftart 6" value2="font6" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart7" %}
+    <span style="font-family:font7" value="Schriftart 7" value2="font7" class="increasefont fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart8" %}
+    <span style="font-family:font8" value="Schriftart 8" value2="font8" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart9" %}
+    <span style="font-family:font9" value="Schriftart 9" value2="font9" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart10" %}
+   <span  style="font-family:font10" value="Schriftart 10" value2="font10" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart11" %}
+     <span  style="font-family:font11" value="Schriftart 11" value2="font11" font_size="1" class="fontincrease fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart12" %}
+     <span  style="font-family:font12" value=" Schriftart 12" value2="font12" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+     
+     {% endfor %}
+   </div>
+   </div>
+   {% endif %}
+
+      {% if forloop.index == 2 %}
+         <div style="display:none;" class="customoptionstep3 differentfont2outer fontenablelinksvomdata">
+<label>Schriftart: {{ productfont.title }}</label>
+<div value="Schriftart 1" class="differentfont2 globalfontselectcss cl2-de">Schriftart 1</div>
+  <div style="display:none;" class="differentfont2data fontdatacss">
+ {% assign split_values =  product.metafields.custom.font_data | split: ',' %}
+    {% for value in split_values %}   
+   {% if value == "Schriftart1" %}
+
+ <span style="font-family:font1" value="Schriftart 1" value2="font1" font_size="1" class="fontincrease fontinneerselect{% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+    {% endif %}
+       {% if value == "Schriftart2" %}
+    <span style="font-family:font2" value="Schriftart 2" value2="font2" font_size="1" class="increasefont fontincrease fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart3" %}
+    <span style="font-family:font3" value="Schriftart 3" value2="font3" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+   {% endif %}
+        {% if value == "Schriftart4" %}
+    <span style="font-family:font4" value="Schriftart 4" value2="font4" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart5" %}
+    <span style="font-family:font5" value="Schriftart 5" value2="font5" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+     
+       {% if value == "Schriftart6" %}
+    <span style="font-family:font6" value="Schriftart 6" value2="font6" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart7" %}
+    <span style="font-family:font7" value="Schriftart 7" value2="font7" class="increasefont fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart8" %}
+    <span style="font-family:font8" value="Schriftart 8" value2="font8" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart9" %}
+    <span style="font-family:font9" value="Schriftart 9" value2="font9" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart10" %}
+   <span  style="font-family:font10" value="Schriftart 10" value2="font10" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart11" %}
+     <span  style="font-family:font11" value="Schriftart 11" value2="font11" font_size="1" class="fontincrease fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart12" %}
+     <span  style="font-family:font12" value=" Schriftart 12" value2="font12" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+     
+     {% endfor %}
+  </div>
+   </div>
+        {% endif %}
+       {% if forloop.index == 3 %}
+        <div style="display:none;" class="customoptionstep3 differentfont3outer fontenablerichtsvomdata">
+<label>Schriftart: {{ productfont.title }}</label>
+<div value="Schriftart 1" class="differentfont3 globalfontselectcss cl2-de">Schriftart 1</div>
+  <div style="display:none;" class="differentfont3data fontdatacss">
+ {% assign split_values =  product.metafields.custom.font_data | split: ',' %}
+    {% for value in split_values %}   
+ {% if value == "Schriftart1" %}
+
+ <span style="font-family:font1" value="Schriftart 1" value2="font1" font_size="1" class="fontincrease fontinneerselect{% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+    {% endif %}
+       {% if value == "Schriftart2" %}
+    <span style="font-family:font2" value="Schriftart 2" value2="font2" font_size="1" class="increasefont fontincrease fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart3" %}
+    <span style="font-family:font3" value="Schriftart 3" value2="font3" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+   {% endif %}
+        {% if value == "Schriftart4" %}
+    <span style="font-family:font4" value="Schriftart 4" value2="font4" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart5" %}
+    <span style="font-family:font5" value="Schriftart 5" value2="font5" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+     
+       {% if value == "Schriftart6" %}
+    <span style="font-family:font6" value="Schriftart 6" value2="font6" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart7" %}
+    <span style="font-family:font7" value="Schriftart 7" value2="font7" class="increasefont fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart8" %}
+    <span style="font-family:font8" value="Schriftart 8" value2="font8" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart9" %}
+    <span style="font-family:font9" value="Schriftart 9" value2="font9" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart10" %}
+   <span  style="font-family:font10" value="Schriftart 10" value2="font10" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart11" %}
+     <span  style="font-family:font11" value="Schriftart 11" value2="font11" font_size="1" class="fontincrease fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart12" %}
+     <span  style="font-family:font12" value=" Schriftart 12" value2="font12" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+     
+     {% endfor %}
+  </div>
+   </div>
+        {% endif %}
+       {% if forloop.index == 4 %}
+          <div style="display:none;" class="customoptionstep3 differentfont4outer fontenableRuckseitedata">
+<label>Schriftart: {{ productfont.title }}</label>
+<div value="Schriftart 1" class="differentfont4 globalfontselectcss cl2-de">Schriftart 1</div>
+  <div style="display:none;" class="differentfont4data fontdatacss">
+ {% assign split_values =  product.metafields.custom.font_data | split: ',' %}
+    {% for value in split_values %}   
+   {% if value == "Schriftart1" %}
+
+ <span style="font-family:font1" value="Schriftart 1" value2="font1"  font_size="1" class="fontincrease fontinneerselect{% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+    {% endif %}
+       {% if value == "Schriftart2" %}
+    <span style="font-family:font2" value="Schriftart 2" value2="font2" font_size="1" class="increasefont fontincrease fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart3" %}
+    <span style="font-family:font3" value="Schriftart 3" value2="font3" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+   {% endif %}
+        {% if value == "Schriftart4" %}
+    <span style="font-family:font4" value="Schriftart 4" value2="font4" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart5" %}
+    <span style="font-family:font5" value="Schriftart 5" value2="font5" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+     
+       {% if value == "Schriftart6" %}
+    <span style="font-family:font6" value="Schriftart 6" value2="font6" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart7" %}
+    <span style="font-family:font7" value="Schriftart 7" value2="font7" class="increasefont fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart8" %}
+    <span style="font-family:font8" value="Schriftart 8" value2="font8" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart9" %}
+    <span style="font-family:font9" value="Schriftart 9" value2="font9" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart10" %}
+   <span  style="font-family:font10" value="Schriftart 10" value2="font10" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart11" %}
+     <span  style="font-family:font11" value="Schriftart 11" value2="font11" font_size="1" class="fontincrease fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart12" %}
+     <span  style="font-family:font12" value=" Schriftart 12" value2="font12" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+     
+     {% endfor %}
+  </div>
+   </div>
+        {% endif %}
+    {% endfor %}
+
+
+      
+  <script>
+    $(document).ready(function(){
+    $(".differentfont1").click(function(){
+    $(".differentfont1data").slideToggle("slow");
+});
+      $(".differentfont2").click(function(){
+    $(".differentfont2data").slideToggle("slow");
+});
+         $(".differentfont3").click(function(){
+    $(".differentfont3data").slideToggle("slow");
+});
+         $(".differentfont4").click(function(){
+    $(".differentfont4data").slideToggle("slow");
+});
+
+  
+  $(".differentfont1data .fontinneerselect").click(function(){
+     $(".differentfont1data .fontinneerselect").removeClass("active");
+     $(".differentfont1").removeClass("cl2-de");
+     $(this).addClass("active");
+     var option_value = $(this).attr("value");
+    var font_size = $(this).attr("font_size");
+     if(font_size == "1"){
+       $(".attribluteVorderseite").addClass("font_update");
+      }
+    else{
+       $(".attribluteVorderseite").removeClass("font_update");
+    }
+  var option_value2 = $(this).attr("value2");
+     var option_data =  $(this).text();
+     $(".differentfont1").attr("value",option_value );
+     $(".differentfont1").text(option_data);
+    $(".differentfont1").css("font-family",option_value2 );
+     $(".attribluteVorderseite").css("font-family",option_value2 );
+     $(".differentfont1").trigger("click");
+  });
+     $(".differentfont2data .fontinneerselect").click(function(){
+       
+     $(".differentfont2data .fontinneerselect").removeClass("active");
+        $(".differentfont2").removeClass("cl2-de");
+     $(this).addClass("active");
+     var option_value = $(this).attr("value");
+       var option_value2 = $(this).attr("value2");
+       var font_size = $(this).attr("font_size");
+     if(font_size == "1"){
+       $(".attriblutelinksvom").addClass("font_update");
+      }
+    else{
+       $(".attriblutelinksvom").removeClass("font_update");
+    }
+     var option_data =  $(this).text();
+     $(".differentfont2").attr("value",option_value );
+     $(".differentfont2").text(option_data);
+       $(".differentfont2").css("font-family",option_value2 );
+     $(".attriblutelinksvom").css("font-family",option_value2 );
+     $(".differentfont2").trigger("click");
+  });
+       $(".differentfont3data .fontinneerselect").click(function(){
+     $(".differentfont3data .fontinneerselect").removeClass("active");
+          $(".differentfont3").removeClass("cl2-de");
+     $(this).addClass("active");
+     var option_value = $(this).attr("value");
+         var option_value2 = $(this).attr("value2");
+         var font_size = $(this).attr("font_size");
+     if(font_size == "1"){
+       $(".attribluterichtsvom").addClass("font_update");
+      }
+    else{
+       $(".attribluterichtsvom").removeClass("font_update");
+    }
+     var option_data =  $(this).text();
+     $(".differentfont3").attr("value",option_value );
+     $(".differentfont3").text(option_data);
+       $(".differentfont3").css("font-family",option_value2 );
+     $(".attribluterichtsvom").css("font-family",option_value2 );
+     $(".differentfont3").trigger("click");
+  });
+       $(".differentfont4data .fontinneerselect").click(function(){
+     $(".differentfont4data .fontinneerselect").removeClass("active");
+          $(".differentfont4").removeClass("cl2-de");
+     $(this).addClass("active");
+     var option_value = $(this).attr("value");
+         var option_value2 = $(this).attr("value2");
+         var font_size = $(this).attr("font_size");
+     if(font_size == "1"){
+       $(".attribluteRuckseite").addClass("font_update");
+      }
+    else{
+       $(".attribluteRuckseite").removeClass("font_update");
+    }
+     var option_data =  $(this).text();
+     $(".differentfont4").attr("value",option_value );
+     $(".differentfont4").text(option_data);
+       $(".differentfont4").css("font-family",option_value2 );
+     $(".attribluteRuckseite").css("font-family",option_value2 );
+     $(".differentfont4").trigger("click");
+  });
+       });
+  </script>
+  </div>
+  {% endif %}
+ </div>
+ </div>
+<script>
+$(document).ready(function(){
+
+ setInterval(function () {
+   if($(".all_linked_products").is(':checked')) {
+$(".customoptionstep2").addClass("active");
+     $(".customoptionstep3outer").fadeIn();
+   }
+   else{
+   $(".customoptionstep2").removeClass("active");
+        $(".customoptionstep3outer").fadeOut();
+   }
+    if($(".vorderseitecustomdata").is(':checked')) {
+     var currentchar = $("input#Vorderseitetextfield").val();
+     var currentcharlength = currentchar.length;
+        if (currentcharlength > 0 ){
+     $(".attribluteVorderseite").removeClass("requiredfield");
+      }
+else{
+$(".attribluteVorderseite").addClass("requiredfield");  
+}
+     var defaultchar =$("span.countervorderseite").attr("value");
+     var newchar = defaultchar - currentcharlength;
+     $("span.countervorderseite").text(newchar);
+    }
+}, 1);
+   setInterval(function () {
+     if($(".Ruckseitcustomdata").is(':checked')) {
+     var currentchar = $("input#Ruckseitetextfield").val();
+     var currentcharlength = currentchar.length;
+            if (currentcharlength > 0 ){
+           
+           $(".attribluteRuckseite").removeClass("requiredfield");
+      }
+else{
+$(".attribluteRuckseite").addClass("requiredfield");  
+}
+     var defaultchar =$("span.counterruckseite").attr("value");
+     var newchar = defaultchar - currentcharlength;
+     $("span.counterruckseite").text(newchar);
+     }
+
+     if($(".linksvomcustomdata").is(':checked')) {
+     var currentchar = $("input#linksvomtextfield").val();
+     var currentcharlength = currentchar.length;
+                   if (currentcharlength > 0 ){
+           
+           $(".attriblutelinksvom").removeClass("requiredfield");
+      }
+else{
+$(".attriblutelinksvom").addClass("requiredfield");  
+}
+     var defaultchar =$("span.counterlinksvom").attr("value");
+     var newchar = defaultchar - currentcharlength;
+     $("span.counterlinksvom").text(newchar);
+     }
+
+     if($(".richtsvomcustomdata").is(':checked')) {
+     var currentchar = $("input#richtsvomtextfield").val();
+     var currentcharlength = currentchar.length;
+                if (currentcharlength > 0 ){
+           $(".attribluterichtsvom").removeClass("requiredfield");
+      }
+else{
+$(".attribluterichtsvom").addClass("requiredfield");  
+}
+     var defaultchar =$("span.counterrichtsvom").attr("value");
+     var newchar = defaultchar - currentcharlength;
+     $("span.counterrichtsvom").text(newchar);
+     }
+}, 1); 
+  
+ $("#configurationbutton").click(function(){
+ 
+
+   });
+  
+    $('#enableconfiguration').change(function() {
+        if(this.checked) {          
+         $(".innercontentdiv").fadeIn(); 
+           $("#linked_time").removeAttr("disabled");
+        }
+       else{
+         $(".innercontentdiv").fadeOut();
+          $("#linked_time").attr("disabled","disabled");
+         $(".all_linked_products").prop('checked', false);
+         $("#linked_products").val('');
+         $(".additional_data").css('display','none');
+       } 
+    });
+
+  $(document).on('click','.all_linked_products',function(){
+    var all_id_products = [];
+    $(".all_linked_products").each(function(){
+      var checkbox_id = $(this).attr('data-id');
+      if($(this).is(":checked")) {
+    var timenew  = Math.floor(Math.random() * 1000000000);
+        $("#linked_time").val(timenew);
+        all_id_products.push($(this).val())
+        $("."+checkbox_id).css('display','block');
+         $(".customoptionstep2").addClass('active');
+    $(".font"+checkbox_id).fadeIn();
+      } else {
+        $("."+checkbox_id).css('display','none');
+         $(".font"+checkbox_id).fadeOut();
+         $(".customoptionstep2").removeClass('active');
+      }
+    })
+    $("#linked_products").val(all_id_products.join(','))
+  })
+ 
+ 
+
+   
+
+ $("#configurationbutton").click(function(){
+
+   if($("#enableconfiguration").is(':checked')) {
+      var items = [];
+     var is_cart_item = 0;
+
+   if($(".Ruckseitcustomdata").is(':checked')) {
+       $(".selectinputbox").hide();
+       var position2 = $("#Ruckseitetextfield").val();
+      if ($(".differentfont2")[0]){
+   var globalfont = $(".differentfont4").attr("value");
+} else {
+    var globalfont = $(".globalfontselect").attr("value");
+}
+        var mainproductid = $(".main_product_id").attr("value");
+         var maintime =  $("#linked_time").val();
+        var varientid2 = $(".Ruckseitcustomdata").val();
+       
+         var empty = " ";
+       
+  
+       if($("#Ruckseitetextfield").val()){
+         is_cart_item = 1;
+         $("#Ruckseitetextfield").removeClass("error");
+           $(".Ruckseitebadge").hide();
+         var temp_properties = {};
+           if (globalfont != ''){
+            temp_properties[' '] = globalfont;
+           }
+           if (position2 != ''){
+            temp_properties['Dein Text:'] = position2; 
+           }
+         
+         if ( maintime != ''){
+             temp_properties['_linked_time'] = maintime; 
+            }
+          // if (mainproductid != ''){
+          //    temp_properties['hiddenpropmain'] = '<span class="mainproductid" style=display:none;>'+mainproductid+'</span>'; 
+          //   }
+           items.push({id : varientid2 , quantity : 1, properties : temp_properties });
+         
+           
+          
+       }
+        else {
+           $("#Ruckseitetextfield").addClass("error");
+            $(".Ruckseitebadge").show();
+        }
+
+     }
+
+
+             if($(".richtsvomcustomdata").is(':checked')) {
+       
+       var position2 = $("#richtsvomtextfield").val();
+if ($(".differentfont3")[0]){
+   var globalfont = $(".differentfont3").attr("value");
+} else {
+    var globalfont = $(".globalfontselect").attr("value");
+}
+       
+       
+       var mainproductid = $(".main_product_id").attr("value");
+       var varientid1 = $(".richtsvomcustomdata").val();
+       var d = new Date(); //without params it defaults to "now"
+      //var time = d.getHours() + "" + d.getMinutes() + "" + d.getSeconds();
+       var time  = Math.floor(Math.random() * 1000000000);
+       // $("#linked_time").val(time);
+        var maintime =  $("#linked_time").val();
+       var empty = " ";
+        
+  
+       if($("#richtsvomtextfield").val()){
+           is_cart_item = 1;
+           $("#richtsvomtextfield").removeClass("error");
+          $(".richtsvombadge").hide();
+           var temp_properties = {};
+         
+          if (globalfont != ''){
+            temp_properties[' '] = globalfont ; 
+           }
+           if (position2 != ''){
+            temp_properties['Dein Text:'] = position2; 
+           }
+          
+           // if (mainproductid != ''){
+           //   temp_properties['_linked_productsmain'] = '<span class="mainproductid" style=display:none;>'+mainproductid+'</span>'; 
+           //  }
+            if ( maintime != ''){
+             temp_properties['_linked_time'] = maintime; 
+            }
+           items.push({id : varientid1 , quantity : 1, properties : temp_properties }); 
+           
+           
+       }
+        else {
+           $("#richtsvomtextfield").addClass("error");
+           $(".richtsvombadge").show();
+        }
+     }
+     
+
+if($(".linksvomcustomdata").is(':checked')) {
+       
+       var position2 = $("#linksvomtextfield").val();
+if ($(".differentfont2")[0]){
+   var globalfont = $(".differentfont2").attr("value");
+} else {
+    var globalfont = $(".globalfontselect").attr("value");
+}
+       
+      
+       var mainproductid = $(".main_product_id").attr("value");
+       var varientid1 = $(".linksvomcustomdata").val();
+       var d = new Date(); //without params it defaults to "now"
+      //var time = d.getHours() + "" + d.getMinutes() + "" + d.getSeconds();
+       var time  = Math.floor(Math.random() * 1000000000);
+       // $("#linked_time").val(time);
+        var maintime =  $("#linked_time").val();
+       var empty = " ";
+        
+  
+       if($("#linksvomtextfield").val()){
+           is_cart_item = 1;
+           $("#linksvomtextfield").removeClass("error");
+           $(".linksvombadge").hide();
+           var temp_properties = {};
+        
+          if (globalfont != ''){
+            temp_properties[' '] = globalfont ; 
+           }
+           if (position2 != ''){
+            temp_properties['Dein Text:'] = position2; 
+           }
+          
+           // if (mainproductid != ''){
+           //   temp_properties['_linked_productsmain'] = '<span class="mainproductid" style=display:none;>'+mainproductid+'</span>'; 
+           //  }
+            if ( maintime != ''){
+             temp_properties['_linked_time'] = maintime; 
+            }
+           items.push({id : varientid1 , quantity : 1, properties : temp_properties }); 
+           
+           
+       }
+        else {
+           $("#linksvomtextfield").addClass("error");
+            $(".linksvombadge").show();
+        }
+     }
+
+     
+     if($(".vorderseitecustomdata").is(':checked')) {
+       var position2 = $("#Vorderseitetextfield").val();
+if ($(".differentfont1")[0]){
+   var globalfont = $(".differentfont1").attr("value");
+} else {
+    var globalfont = $(".globalfontselect").attr("value");
+}
+       
+      
+      var mainproductid = $(".main_product_id").attr("value");
+       var varientid1 = $(".vorderseitecustomdata").val();
+        var maintime =  $("#linked_time").val();
+       var empty = " ";
+       
+  
+       if($("#Vorderseitetextfield").val()){
+           is_cart_item = 1;
+           $("#Vorderseitetextfield").removeClass("error");
+          $(".vorderseitebadge").hide();
+           var temp_properties = {};
+         if (globalfont != ''){
+            temp_properties[' '] = globalfont; 
+           }
+           if (position2 != ''){
+            temp_properties['Dein Text:'] = position2; 
+           }
+           
+         if ( maintime != ''){
+             temp_properties['_linked_time'] = maintime; 
+            }
+          // if (mainproductid != ''){
+          //    temp_properties['hiddenpropmain'] = '<span class="mainproductid" style=display:none;>'+mainproductid+'</span>'; 
+          //   }
+           items.push({id : varientid1 , quantity : 1, properties : temp_properties }); 
+           
+           
+       }
+        else {
+           $("#Vorderseitetextfield").addClass("error");
+           $(".vorderseitebadge").show();
+        }
+     }
+
+
+     
+
+     
+  
+    if ($(".requiredfield")[0]){
+   var  requiredenable = "false";
+} else {
+  var  requiredenable = "true";
+}
+     
+       if (is_cart_item > 0) {
+   if (requiredenable == "true") { 
+         
+          $.post('/cart/add.js', {
+            items
+          }).done(function (data) {
+            $(".triigerclass").trigger("click");
+   $("#enableconfiguration").trigger("click");
+            $("#Vorderseitetextfield").val("");
+$("#Ruckseitetextfield").val("");
+             $("#linksvomtextfield").val("");
+              $("#richtsvomtextfield").val("");
+            $(".samecl_bagerequired").hide();
+            $(".sameclassforglobalfont").removeClass("error");
+     $(".fontfirstdefault").trigger("click");
+ $(".differentfont1").trigger("click");
+   $(".differentfont2").trigger("click");
+             $(".differentfont3").trigger("click");
+             $(".differentfont4").trigger("click");
+     $(".globalfontselect").trigger("click");
+              $(".fontenableVorderseitedata").fadeOut();
+              $(".fontenableRuckseitedata").fadeOut();
+            $(".fontenablelinksvomdata").fadeOut();
+              $(".fontenablerichtsvomdata").fadeOut();
+
+          }).fail(function (data) {
+            var error = JSON.parse(data.responseText);   
+          });
+         console.log(items)
+       }  
+       }
+       
+     }
+ 
+   else{
+      $(".triigerclass").trigger("click");
+     
+
+   }
+ 
+  });
+ 
+  
+ });
+
+</script> 
+ 
+</div>
+
+ {% endif %}
+
+  {% if  product.metafields.custom.enable_engraving_alignment == true  %}
+
+<div class="style2">
+    
+  <div class="customoptionouterdiv">
+  <div class="outerenableconfiguration">
+<input type="checkbox" id="enableconfiguration" name="enableconfiguration" value="enableconfiguration">
+  <label for="enableconfiguration">Füge deine individuelle Gravur hinzu</label>
+  </div>
+<div style=display:none; class="innercontentdiv">
+	<div class="customoptionstep1">
+    <span class="step1before">1</span>
+  <p class="line-item-property__field">
+  <label>Gravur ausrichtung</label>
+  <select id="gravur-ausrichtung" name="[Gravur ausrichtung]">
+    <option value="Horizontal">Horizontal →</option>
+    <option value="Vertikal">Vertikal ↑</option>
+  </select>
+    
+</p>
+</div>
+
+<input id="linked_products" type="hidden" name="properties[_linked_products]">
+<input disabled="disabled" id="linked_time" type="hidden" name="properties[_linked_time]">
+
+<!--<p class="line-item-property__field">
+  <input  hidden required class="required" id="aditionalid11" value="mainproduct" type="text"  name="properties[hiddenmainproduct]">
+</p>
+  <p class="line-item-property__field">
+  <input disabled="disabled"  hidden required class="required" id="aditionalid2"  type="text" name="properties[hiddenprop2]">
+</p>-->
+  
+   <div class="customoptionstep2">
+       <span class="step2before">2</span>
+   <label>Gravur Platzierung</label>
+     <span class="selectinputbox" style="display:none;">please select option</span>
+   
+
+<div class="buttonflex"> 
+
+    {% assign recommended_products = product.metafields.custom.additional_products.value %}
+    {% for product in recommended_products  %}     
+  
+          {% if forloop.index == 1 %}
+               <div class="outerenableVorderseite">
+                <input type="checkbox" class="all_linked_products vorderseitecustomdata" data-id="enableVorderseitedata" id="labelvorderseite" name="enableVorderseite" value="{{ product.selected_or_first_available_variant.id }}">
+                  <label for="labelvorderseite">{{ product.title }} <span class="money_price" >+{{ product.price |money }}</span></label>
+                 </div>
+                {% endif %}
+                
+     {% if forloop.index == 2 %}
+              <div class="outerenablelinksvom">
+                  <input type="checkbox" class="all_linked_products linksvomcustomdata" data-id="enablelinksvomdata" id="labellinksvom" name="enablelinksvom" value="{{ product.selected_or_first_available_variant.id }}">
+                 <label for="labellinksvom"> {{ product.title }}<span class="money_price">+{{ product.price |money }}</span></label>
+                  </div>
+                {% endif %}
+       {% if forloop.index == 3 %}
+             <div class="outerenablerichtsvom">
+                  <input type="checkbox" class="all_linked_products richtsvomcustomdata" data-id="enablerichtsvomdata" id="labelrichtsvom" name="enablerichtsvom" value="{{ product.selected_or_first_available_variant.id }}">
+                 <label for="labelrichtsvom"> {{ product.title }}<span class="money_price">+{{ product.price |money }}</span></label>
+                  </div>
+                {% endif %}
+       {% if forloop.index == 4 %}
+               <div class="outerenableRuckseite">
+                  <input type="checkbox" class="all_linked_products Ruckseitcustomdata" data-id="enableRuckseitedata" id="labelruckseit" name="enableRuckseite" value="{{ product.selected_or_first_available_variant.id }}">
+                 <label for="labelruckseit">{{ product.title }}<span class="money_price">+{{ product.price |money }}</span></label>
+                  </div>
+                {% endif %}
+      
+              {% endfor %}       
+      
+   
+  
+</div>
+
+  {% for productcustom in recommended_products  %}     
+
+{% if forloop.index == 1 %}
+   <div style="display:none;" class="additional_data enableVorderseitedata">
+<p class="line-item-property__field">
+  <label for="font-on-the-front">{{ productcustom.title }}</label><label class="maxcharacter"><span value="{% if product.metafields.custom.max_character_length_for_vorderseite!= blank  %}{{ product.metafields.custom.max_character_length_for_vorderseite}}{% else %}7{% endif %}" class="countervorderseite">{% if product.metafields.custom.max_character_length_for_vorderseite!= blank  %}{{ product.metafields.custom.max_character_length_for_vorderseite}}{% else %}7{% endif %}</span> Zeichen</label>
+  <input  {% if product.metafields.custom.max_character_length_for_vorderseite != blank  %}maxlength="{{ product.metafields.custom.max_character_length_for_vorderseite }}"{% else %}maxlength="7"{% endif %} placeholder="{{ productcustom.description }}" class="font_update required  attribluteVorderseite sameclassforglobalfont" id="Vorderseitetextfield" type="text"  name="[Vorderseite]"> 
+<span class="samecl_bagerequired vorderseitebadge">Erforderlich*</span>
+  </p>
+</div>
+  {% endif %}
+
+      {% if forloop.index == 2 %}
+   <div style="display:none;" class="additional_data enablelinksvomdata">
+<p class="line-item-property__field">
+  <label for="font-on-the-back">{{ productcustom.title }}</label><label  class="maxcharacter"><span value="{% if product.metafields.custom.max_charcter_length_for_links_vom_tr_ger != blank  %}{{ product.metafields.custom.max_charcter_length_for_links_vom_tr_ger }}{% else %}7{% endif %}" class="counterlinksvom">{% if product.metafields.custom.max_charcter_length_for_links_vom_tr_ger != blank  %}{{ product.metafields.custom.max_charcter_length_for_links_vom_tr_ger }}{% else %}7{% endif %}</span> Zeichen</label>
+  <input {% if product.metafields.custom.max_character_length_for_r_ckseite != blank  %}maxlength="{{ product.metafields.custom.max_charcter_length_for_links_vom_tr_ger }}"{% else %}maxlength="7"{% endif %} placeholder="{{ productcustom.description }}" class="font_update required  attriblutelinksvom sameclassforglobalfont" id="linksvomtextfield" type="text"  name="[linksvom]"> 
+  <span class="samecl_bagerequired linksvombadge">Erforderlich*</span>
+        </p>
+      
+</div>
+  {% endif %}
+
+      {% if forloop.index == 3 %}
+       <div style="display:none;" class="additional_data enablerichtsvomdata">
+<p class="line-item-property__field">
+  <label for="font-on-the-back"> {{ productcustom.title }}</label><label  class="maxcharacter"><span value="{% if product.metafields.custom.mac_character_length_for_richts_vom_tr_ger != blank  %}{{ product.metafields.custom.mac_character_length_for_richts_vom_tr_ger }}{% else %}7{% endif %}" class="counterrichtsvom">{% if product.metafields.custom.mac_character_length_for_richts_vom_tr_ger != blank  %}{{ product.metafields.custom.mac_character_length_for_richts_vom_tr_ger }}{% else %}7{% endif %}</span> Zeichen</label>
+  <input {% if product.metafields.custom.mac_character_length_for_richts_vom_tr_ger != blank  %}maxlength="{{ product.metafields.custom.mac_character_length_for_richts_vom_tr_ger }}"{% else %}maxlength="7"{% endif %} placeholder="{{ productcustom.description }}" class="font_update required  attribluterichtsvom sameclassforglobalfont" id="richtsvomtextfield" type="text"  name="[richtsvom]"> 
+<span class="samecl_bagerequired richtsvombadge">Erforderlich*</span>
+        </p>
+</div>
+  {% endif %}
+     {% if forloop.index == 4 %}
+    <div style="display:none;" class="additional_data enableRuckseitedata">
+<p class="line-item-property__field">
+  <label for="font-on-the-back">{{ productcustom.title }}</label><label  class="maxcharacter"><span value="{% if product.metafields.custom.max_character_length_for_r_ckseite != blank  %}{{ product.metafields.custom.max_character_length_for_r_ckseite }}{% else %}7{% endif %}" class="counterruckseite">{% if product.metafields.custom.max_character_length_for_r_ckseite != blank  %}{{ product.metafields.custom.max_character_length_for_r_ckseite }}{% else %}7{% endif %}</span> Zeichen</label>
+  <input {% if product.metafields.custom.max_character_length_for_r_ckseite != blank  %}maxlength="{{ product.metafields.custom.max_character_length_for_r_ckseite }}"{% else %}maxlength="7"{% endif %} placeholder="{{ productcustom.description }}" class="font_update required  attribluteRuckseite sameclassforglobalfont" id="Ruckseitetextfield" type="text"  name="[Rückseite]"> 
+<span class="samecl_bagerequired Ruckseitebadge">Erforderlich*</span>
+       </p>
+</div>
+  {% endif %}
+      
+    {% endfor %}
+
+  
+     
+  </div>
+    
+{% if  product.metafields.custom.different_font == false or product.metafields.custom.different_font == blank  %}
+  <div class="customoptionstep3outer global">
+     <span class="step3before">2</span>
+   <div class="customoptionstep3 globalf">
+    
+<label>Schriftart:</label>
+<div value="Schriftart 1" class="globalfontselect globalfontselectcss cl2-de">Schriftart 1</div>
+  <div style="display:none;" class="globalfontselectdata fontdatacss">
+ {% assign split_values =  product.metafields.custom.font_data | split: ',' %}
+    {% for value in split_values %}   
+   {% if value == "Schriftart1" %}
+
+ <span style="font-family:font1" value="Schriftart 1" value2="font1" font_size="1" class="fontincrease fontinneerselect{% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+    {% endif %}
+       {% if value == "Schriftart2" %}
+    <span style="font-family:font2" value="Schriftart 2" value2="font2" font_size="1" class="increasefont fontincrease fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart3" %}
+    <span style="font-family:font3" value="Schriftart 3" value2="font3" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+   {% endif %}
+        {% if value == "Schriftart4" %}
+    <span style="font-family:font4" value="Schriftart 4" value2="font4" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart5" %}
+    <span style="font-family:font5" value="Schriftart 5" value2="font5" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+     
+       {% if value == "Schriftart6" %}
+    <span style="font-family:font6" value="Schriftart 6" value2="font6" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart7" %}
+    <span style="font-family:font7" value="Schriftart 7" value2="font7" class="increasefont fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart8" %}
+    <span style="font-family:font8" value="Schriftart 8" value2="font8" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart9" %}
+    <span style="font-family:font9" value="Schriftart 9" value2="font9" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart10" %}
+   <span  style="font-family:font10" value="Schriftart 10" value2="font10" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart11" %}
+     <span  style="font-family:font11" value="Schriftart 11" value2="font11" font_size="1" class="fontincrease fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart12" %}
+     <span  style="font-family:font12" value=" Schriftart 12" value2="font12" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+     
+     {% endfor %}
+   </div>
+   </div>
+  <script>
+    $(document).ready(function(){
+    $(".globalfontselect").click(function(){
+    $(".globalfontselectdata").slideToggle("slow");
+});
+
+  
+  $(".globalfontselectdata .fontinneerselect").click(function(){
+     $(".globalfontselectdata .fontinneerselect").removeClass("active");
+    $(".globalfontselect").removeClass("cl2-de");
+     $(this).addClass("active");
+     var option_value = $(this).attr("value");
+    var option_value2 = $(this).attr("value2");
+      var font_size = $(this).attr("font_size");
+     if(font_size == "1"){
+       $(".sameclassforglobalfont").addClass("font_update");
+      }
+    else{
+       $(".sameclassforglobalfont").removeClass("font_update");
+    }
+     var option_data =  $(this).text();
+     $(".globalfontselect").attr("value",option_value );
+     $(".globalfontselect").text(option_data);
+    $(".globalfontselect").css("font-family",option_value2 );
+     $(".sameclassforglobalfont").css("font-family",option_value2 );
+     $(".globalfontselect").trigger("click");
+  });
+       });
+  </script>
+  </div>
+  {% else %}
+    <div class="customoptionstep3outer different">
+       <span class="step3before">3</span>
+
+{% assign recommended_products = product.metafields.custom.additional_products.value %}
+    {% for productfont in recommended_products  %}     
+    {% if forloop.index == 1 %}
+      <div style="display:none" class="customoptionstep3 globalouter fontenableVorderseitedata">
+ <label>Schriftart: {{ productfont.title }}</label>
+<div value="Schriftart 1" class="differentfont1 globalfontselectcss cl2-de">Schriftart 1</div>
+  <div style="display:none;" class="differentfont1data fontdatacss">
+  {% assign split_values =  product.metafields.custom.font_data | split: ',' %}
+    {% for value in split_values %}   
+   {% if value == "Schriftart1" %}
+
+ <span style="font-family:font1" value="Schriftart 1" value2="font1" font_size="1" class="fontincrease fontinneerselect{% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+    {% endif %}
+       {% if value == "Schriftart2" %}
+    <span style="font-family:font2" value="Schriftart 2" value2="font2" font_size="1" class="increasefont fontincrease fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart3" %}
+    <span style="font-family:font3" value="Schriftart 3" value2="font3" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+   {% endif %}
+        {% if value == "Schriftart4" %}
+    <span style="font-family:font4" value="Schriftart 4" value2="font4" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart5" %}
+    <span style="font-family:font5" value="Schriftart 5" value2="font5" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+     
+       {% if value == "Schriftart6" %}
+    <span style="font-family:font6" value="Schriftart 6" value2="font6" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart7" %}
+    <span style="font-family:font7" value="Schriftart 7" value2="font7" class="increasefont fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart8" %}
+    <span style="font-family:font8" value="Schriftart 8" value2="font8" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart9" %}
+    <span style="font-family:font9" value="Schriftart 9" value2="font9" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart10" %}
+   <span  style="font-family:font10" value="Schriftart 10" value2="font10" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart11" %}
+     <span  style="font-family:font11" value="Schriftart 11" value2="font11" font_size="1" class="fontincrease fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart12" %}
+     <span  style="font-family:font12" value=" Schriftart 12" value2="font12" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+     
+     {% endfor %}
+   </div>
+   </div>
+   {% endif %}
+
+      {% if forloop.index == 2 %}
+         <div style="display:none;" class="customoptionstep3 differentfont2outer fontenablelinksvomdata">
+<label>Schriftart: {{ productfont.title }}</label>
+<div value="Schriftart 1" class="differentfont2 globalfontselectcss cl2-de">Schriftart 1</div>
+  <div style="display:none;" class="differentfont2data fontdatacss">
+ {% assign split_values =  product.metafields.custom.font_data | split: ',' %}
+    {% for value in split_values %}   
+   {% if value == "Schriftart1" %}
+
+ <span style="font-family:font1" value="Schriftart 1" value2="font1" font_size="1" class="fontincrease fontinneerselect{% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+    {% endif %}
+       {% if value == "Schriftart2" %}
+    <span style="font-family:font2" value="Schriftart 2" value2="font2" font_size="1" class="increasefont fontincrease fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart3" %}
+    <span style="font-family:font3" value="Schriftart 3" value2="font3" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+   {% endif %}
+        {% if value == "Schriftart4" %}
+    <span style="font-family:font4" value="Schriftart 4" value2="font4" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart5" %}
+    <span style="font-family:font5" value="Schriftart 5" value2="font5" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+     
+       {% if value == "Schriftart6" %}
+    <span style="font-family:font6" value="Schriftart 6" value2="font6" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart7" %}
+    <span style="font-family:font7" value="Schriftart 7" value2="font7" class="increasefont fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart8" %}
+    <span style="font-family:font8" value="Schriftart 8" value2="font8" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart9" %}
+    <span style="font-family:font9" value="Schriftart 9" value2="font9" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart10" %}
+   <span  style="font-family:font10" value="Schriftart 10" value2="font10" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart11" %}
+     <span  style="font-family:font11" value="Schriftart 11" value2="font11" font_size="1" class="fontincrease fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart12" %}
+     <span  style="font-family:font12" value=" Schriftart 12" value2="font12" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+     
+     {% endfor %}
+  </div>
+   </div>
+        {% endif %}
+       {% if forloop.index == 3 %}
+        <div style="display:none;" class="customoptionstep3 differentfont3outer fontenablerichtsvomdata">
+<label>Schriftart: {{ productfont.title }}</label>
+<div value="Schriftart 1" class="differentfont3 globalfontselectcss cl2-de">Schriftart 1</div>
+  <div style="display:none;" class="differentfont3data fontdatacss">
+ {% assign split_values =  product.metafields.custom.font_data | split: ',' %}
+    {% for value in split_values %}   
+ {% if value == "Schriftart1" %}
+
+ <span style="font-family:font1" value="Schriftart 1" value2="font1" font_size="1" class="fontincrease fontinneerselect{% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+    {% endif %}
+       {% if value == "Schriftart2" %}
+    <span style="font-family:font2" value="Schriftart 2" value2="font2" font_size="1" class="increasefont fontincrease fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart3" %}
+    <span style="font-family:font3" value="Schriftart 3" value2="font3" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+   {% endif %}
+        {% if value == "Schriftart4" %}
+    <span style="font-family:font4" value="Schriftart 4" value2="font4" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart5" %}
+    <span style="font-family:font5" value="Schriftart 5" value2="font5" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+     
+       {% if value == "Schriftart6" %}
+    <span style="font-family:font6" value="Schriftart 6" value2="font6" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart7" %}
+    <span style="font-family:font7" value="Schriftart 7" value2="font7" class="increasefont fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart8" %}
+    <span style="font-family:font8" value="Schriftart 8" value2="font8" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart9" %}
+    <span style="font-family:font9" value="Schriftart 9" value2="font9" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart10" %}
+   <span  style="font-family:font10" value="Schriftart 10" value2="font10" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart11" %}
+     <span  style="font-family:font11" value="Schriftart 11" value2="font11" font_size="1" class="fontincrease fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart12" %}
+     <span  style="font-family:font12" value=" Schriftart 12" value2="font12" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+     
+     {% endfor %}
+  </div>
+   </div>
+        {% endif %}
+       {% if forloop.index == 4 %}
+          <div style="display:none;" class="customoptionstep3 differentfont4outer fontenableRuckseitedata">
+<label>Schriftart: {{ productfont.title }}</label>
+<div value="Schriftart 1" class="differentfont4 globalfontselectcss cl2-de">Schriftart 1</div>
+  <div style="display:none;" class="differentfont4data fontdatacss">
+ {% assign split_values =  product.metafields.custom.font_data | split: ',' %}
+    {% for value in split_values %}   
+   {% if value == "Schriftart1" %}
+
+ <span style="font-family:font1" value="Schriftart 1" value2="font1" font_size="1" class="fontincrease fontinneerselect{% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+    {% endif %}
+       {% if value == "Schriftart2" %}
+    <span style="font-family:font2" value="Schriftart 2" value2="font2" font_size="1" class="increasefont fontincrease fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart3" %}
+    <span style="font-family:font3" value="Schriftart 3" value2="font3" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+   {% endif %}
+        {% if value == "Schriftart4" %}
+    <span style="font-family:font4" value="Schriftart 4" value2="font4" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart5" %}
+    <span style="font-family:font5" value="Schriftart 5" value2="font5" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+     
+       {% if value == "Schriftart6" %}
+    <span style="font-family:font6" value="Schriftart 6" value2="font6" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart7" %}
+    <span style="font-family:font7" value="Schriftart 7" value2="font7" class="increasefont fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart8" %}
+    <span style="font-family:font8" value="Schriftart 8" value2="font8" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart9" %}
+    <span style="font-family:font9" value="Schriftart 9" value2="font9" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart10" %}
+   <span  style="font-family:font10" value="Schriftart 10" value2="font10" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart11" %}
+     <span  style="font-family:font11" value="Schriftart 11" value2="font11" font_size="1" class="fontincrease fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+       {% if value == "Schriftart12" %}
+     <span  style="font-family:font12" value=" Schriftart 12" value2="font12" class="fontinneerselect {% if forloop.index == 1 %} active fontfirstdefault{% endif %}">Schriftart {{ forloop.index }}</span>
+ {% endif %}
+     
+     {% endfor %}
+  </div>
+   </div>
+        {% endif %}
+    {% endfor %}
+
+
+    
+      
+  <script>
+    $(document).ready(function(){
+    $(".differentfont1").click(function(){
+    $(".differentfont1data").slideToggle("slow");
+});
+      $(".differentfont2").click(function(){
+    $(".differentfont2data").slideToggle("slow");
+});
+         $(".differentfont3").click(function(){
+    $(".differentfont3data").slideToggle("slow");
+});
+         $(".differentfont4").click(function(){
+    $(".differentfont4data").slideToggle("slow");
+});
+
+  
+  $(".differentfont1data .fontinneerselect").click(function(){
+     $(".differentfont1data .fontinneerselect").removeClass("active");
+     $(".differentfont1").removeClass("cl2-de");
+  
+     $(this).addClass("active");
+     var option_value = $(this).attr("value");
+   var option_value2 = $(this).attr("value2");
+      var font_size = $(this).attr("font_size");
+     if(font_size == "1"){
+       $(".attribluteVorderseite").addClass("font_update");
+      }
+    else{
+       $(".attribluteVorderseite").removeClass("font_update");
+    }
+
+     var option_data =  $(this).text();
+     $(".differentfont1").attr("value",option_value );
+     $(".differentfont1").text(option_data);
+    $(".differentfont1").css("font-family",option_value2 );
+     $(".attribluteVorderseite").css("font-family",option_value2 );
+     var font_size = $(this).attr("font_size");
+     $(".differentfont1").trigger("click");
+  });
+     $(".differentfont2data .fontinneerselect").click(function(){
+     $(".differentfont2data .fontinneerselect").removeClass("active");
+       $(".differentfont2").removeClass("cl2-de");
+     $(this).addClass("active");
+     var option_value = $(this).attr("value");
+       var option_value2 = $(this).attr("value2");
+         var font_size = $(this).attr("font_size");
+     if(font_size == "1"){
+       $(".attriblutelinksvom").addClass("font_update");
+      }
+    else{
+       $(".attriblutelinksvom").removeClass("font_update");
+    }
+     var option_data =  $(this).text();
+     $(".differentfont2").attr("value",option_value );
+     $(".differentfont2").text(option_data);
+       $(".differentfont2").css("font-family",option_value2 );
+     $(".attriblutelinksvom").css("font-family",option_value2 );
+     $(".differentfont2").trigger("click");
+  });
+       $(".differentfont3data .fontinneerselect").click(function(){
+     $(".differentfont3data .fontinneerselect").removeClass("active");
+         $(".differentfont3").removeClass("cl2-de");
+     $(this).addClass("active");
+     var option_value = $(this).attr("value");
+         var option_value2 = $(this).attr("value2");
+          var font_size = $(this).attr("font_size");
+     if(font_size == "1"){
+       $(".attribluterichtsvom").addClass("font_update");
+      }
+    else{
+       $(".attribluterichtsvom").removeClass("font_update");
+    }
+     var option_data =  $(this).text();
+     $(".differentfont3").attr("value",option_value );
+     $(".differentfont3").text(option_data);
+       $(".differentfont3").css("font-family",option_value2 );
+     $(".attribluterichtsvom").css("font-family",option_value2 );
+     $(".differentfont3").trigger("click");
+  });
+       $(".differentfont4data .fontinneerselect").click(function(){
+     $(".differentfont4data .fontinneerselect").removeClass("active");
+         $(".differentfont4").removeClass("cl2-de");
+     $(this).addClass("active");
+         var option_value2 = $(this).attr("value2");
+     var option_value = $(this).attr("value");
+          var font_size = $(this).attr("font_size");
+     if(font_size == "1"){
+       $(".attribluteRuckseite").addClass("font_update");
+      }
+    else{
+       $(".attribluteRuckseite").removeClass("font_update");
+    }
+     var option_data =  $(this).text();
+     $(".differentfont4").attr("value",option_value );
+     $(".differentfont4").text(option_data);
+       $(".differentfont4").css("font-family",option_value2 );
+     $(".attribluteRuckseite").css("font-family",option_value2 );
+     $(".differentfont4").trigger("click");
+  });
+       });
+  </script> 
+  </div>
+  {% endif %}
+ </div>
+ </div>
+<script>
+$(document).ready(function(){
+
+
+
+  
+ setInterval(function () {
+
+ 
+   if($(".all_linked_products").is(':checked')) {
+$(".customoptionstep2").addClass("active");
+     $(".customoptionstep3outer").fadeIn();
+   }
+   else{
+   $(".customoptionstep2").removeClass("active");
+        $(".customoptionstep3outer").fadeOut();
+   }
+    if($(".vorderseitecustomdata").is(':checked')) {
+     var currentchar = $("input#Vorderseitetextfield").val();
+     var currentcharlength = currentchar.length;
+   if (currentcharlength > 0 ){
+     $(".attribluteVorderseite").removeClass("requiredfield");
+      }
+else{
+$(".attribluteVorderseite").addClass("requiredfield");  
+}
+      
+     var defaultchar =$("span.countervorderseite").attr("value");
+     var newchar = defaultchar - currentcharlength;
+     $("span.countervorderseite").text(newchar);
+    }
+   else{
+$(".attribluteVorderseite").removeClass("requiredfield");  
+}
+}, 1);
+   setInterval(function () {
+     if($(".Ruckseitcustomdata").is(':checked')) {
+  
+     var currentchar = $("input#Ruckseitetextfield").val();
+     var currentcharlength = currentchar.length;
+       console.log(currentcharlength);
+         if (currentcharlength > 0 ){
+           
+           $(".attribluteRuckseite").removeClass("requiredfield");
+      }
+else{
+$(".attribluteRuckseite").addClass("requiredfield");  
+}
+     var defaultchar =$("span.counterruckseite").attr("value");
+     var newchar = defaultchar - currentcharlength;
+     $("span.counterruckseite").text(newchar);
+     }
+     else{
+$(".attribluteRuckseite").removeClass("requiredfield");  
+}
+    
+
+     if($(".linksvomcustomdata").is(':checked')) {
+     var currentchar = $("input#linksvomtextfield").val();
+     var currentcharlength = currentchar.length;
+                 if (currentcharlength > 0 ){
+           
+           $(".attriblutelinksvom").removeClass("requiredfield");
+      }
+else{
+$(".attriblutelinksvom").addClass("requiredfield");  
+}
+     var defaultchar =$("span.counterlinksvom").attr("value");
+     var newchar = defaultchar - currentcharlength;
+     $("span.counterlinksvom").text(newchar);
+     }
+     else{
+$(".attriblutelinksvom").removeClass("requiredfield");  
+}
+
+     if($(".richtsvomcustomdata").is(':checked')) {
+     var currentchar = $("input#richtsvomtextfield").val();
+     var currentcharlength = currentchar.length;
+            if (currentcharlength > 0 ){
+           
+           $(".attribluterichtsvom").removeClass("requiredfield");
+      }
+else{
+$(".attribluterichtsvom").addClass("requiredfield");  
+}
+     var defaultchar =$("span.counterrichtsvom").attr("value");
+     var newchar = defaultchar - currentcharlength;
+     $("span.counterrichtsvom").text(newchar);
+     }
+     else{
+$(".attribluterichtsvom").removeClass("requiredfield");  
+}
+     
+}, 1);
+  
+
+ $(".all_linked_products").click(function(){
+  if($(".all_linked_products").is(":checked")) {
+$("#customproductconfigurator").addClass("active");
+  }
+   else{
+   $("#customproductconfigurator").removeClass("active");
+   }
+
+   });
+  
+    $('#enableconfiguration').change(function() {
+        if(this.checked) { 
+    $("#linked_time").removeAttr("disabled");
+         $(".innercontentdiv").fadeIn(); 
+        }
+       else{
+         $("#linked_time").attr("disabled","disabled");
+         $(".innercontentdiv").fadeOut();
+         $(".all_linked_products").prop('checked', false);
+         $("#linked_products").val('');
+         $(".additional_data").css('display','none');
+       } 
+    });
+
+
+  
+  $(document).on('click','.all_linked_products',function(){
+    var all_id_products = [];
+    $(".all_linked_products").each(function(){
+      var checkbox_id = $(this).attr('data-id');
+      if($(this).is(":checked")) {
+      var timenew  = Math.floor(Math.random() * 1000000000);
+        $("#linked_time").val(timenew);
+        all_id_products.push($(this).val())
+        $("."+checkbox_id).css('display','block');
+        $(".customoptionstep2").addClass('active');
+    $(".font"+checkbox_id).fadeIn();
+      } else {
+         $(".font"+checkbox_id).fadeOut();
+         $(".customoptionstep2").removeClass('active');
+        $("."+checkbox_id).css('display','none');
+      }
+    })
+    $("#linked_products").val(all_id_products.join(','))
+  })
+  
+
+
+
+  
+
+ $("#configurationbutton").click(function(){
+
+   if($("#enableconfiguration").is(':checked')) {
+      var items = [];
+     var is_cart_item = 0;
+
+
+  if($(".Ruckseitcustomdata").is(':checked')) {
+        
+       $(".selectinputbox").hide();
+               var position1 = $("#gravur-ausrichtung").val();
+       var position2 = $("#Ruckseitetextfield").val();
+      if ($(".differentfont4")[0]){
+   var globalfont = $(".differentfont4").attr("value");
+} else {
+    var globalfont = $(".globalfontselect").attr("value");
+}
+         var mainproductid = $(".main_product_id").attr("value");
+        var varientid2 = $(".Ruckseitcustomdata").val();
+        var d = new Date(); //without params it defaults to "now"
+        var time = d.getHours() + ":" + d.getMinutes() + ":" + d.getSeconds();
+       var time  = Math.floor(Math.random() * 1000000000);
+       // $("#linked_time").val(time);
+        var maintime =  $("#linked_time").val();
+         var empty = " ";
+       
+  
+       if($("#Ruckseitetextfield").val()){
+         is_cart_item = 1;
+         $("#Ruckseitetextfield").removeClass("error");
+          $(".Ruckseitebadge").hide();
+         var temp_properties = {};
+          if (position1 != ''){
+            temp_properties["Position"] = ''+position1+''; 
+           }
+          if (globalfont != ''){
+            temp_properties[' '] = globalfont;
+           }
+           if (position2 != ''){
+            temp_properties['Dein Text:'] = position2; 
+           }
+          
+          //  if (mainproductid != ''){
+          // temp_properties['_linked_productsmain'] = '<span class="mainproductid" style=display:none;>'+mainproductid+'</span>'; 
+          //    }
+          if ( maintime != ''){
+             temp_properties['_linked_time'] = maintime; 
+            }
+         
+           items.push({id : varientid2 , quantity : 1, properties : temp_properties });
+         
+           
+          
+       }
+        else {
+           $("#Ruckseitetextfield").addClass("error");
+            $(".Ruckseitebadge").show();
+        }
+
+     }
+
+           if($(".richtsvomcustomdata").is(':checked')) {
+        var position1 = $("#gravur-ausrichtung").val();
+       var position2 = $("#richtsvomtextfield").val();
+if ($(".differentfont3")[0]){
+   var globalfont = $(".differentfont3").attr("value");
+} else {
+    var globalfont = $(".globalfontselect").attr("value");
+}
+       
+      
+       var mainproductid = $(".main_product_id").attr("value");
+       var varientid1 = $(".richtsvomcustomdata").val();
+       var d = new Date(); //without params it defaults to "now"
+      //var time = d.getHours() + "" + d.getMinutes() + "" + d.getSeconds();
+       var time  = Math.floor(Math.random() * 1000000000);
+       // $("#linked_time").val(time);
+        var maintime =  $("#linked_time").val();
+       var empty = " ";
+        
+  
+       if($("#richtsvomtextfield").val()){
+           is_cart_item = 1;
+           $("#richtsvomtextfield").removeClass("error");
+          $(".richtsvombadge").hide();
+           var temp_properties = {};
+         if (position1 != ''){
+            temp_properties['Position'] = ''+position1+''; 
+           }
+          if (globalfont != ''){
+            temp_properties[' '] = globalfont ; 
+           }
+           if (position2 != ''){
+            temp_properties['Dein Text:'] = position2; 
+           }
+          
+           // if (mainproductid != ''){
+           //   temp_properties['_linked_productsmain'] = '<span class="mainproductid" style=display:none;>'+mainproductid+'</span>'; 
+           //  }
+            if ( maintime != ''){
+             temp_properties['_linked_time'] = maintime; 
+            }
+           items.push({id : varientid1 , quantity : 1, properties : temp_properties }); 
+           
+           
+       }
+        else {
+           $("#richtsvomtextfield").addClass("error");
+           $(".richtsvombadge").show();
+        }
+     }
+
+
+   if($(".linksvomcustomdata").is(':checked')) {
+        var position1 = $("#gravur-ausrichtung").val();
+       var position2 = $("#linksvomtextfield").val();
+if ($(".differentfont2")[0]){
+   var globalfont = $(".differentfont2").attr("value");
+} else {
+    var globalfont = $(".globalfontselect").attr("value");
+}
+       
+      
+       var mainproductid = $(".main_product_id").attr("value");
+       var varientid1 = $(".linksvomcustomdata").val();
+       var d = new Date(); //without params it defaults to "now"
+      //var time = d.getHours() + "" + d.getMinutes() + "" + d.getSeconds();
+       var time  = Math.floor(Math.random() * 1000000000);
+       // $("#linked_time").val(time);
+        var maintime =  $("#linked_time").val();
+       var empty = " ";
+        
+  
+       if($("#linksvomtextfield").val()){
+           is_cart_item = 1;
+           $("#linksvomtextfield").removeClass("error");
+         $(".linksvombadge").hide();
+           var temp_properties = {};
+         if (position1 != ''){
+            temp_properties['Position'] = ''+position1+''; 
+           }
+          if (globalfont != ''){
+            temp_properties[' '] = globalfont ; 
+           }
+           if (position2 != ''){
+            temp_properties['Dein Text:'] = position2; 
+           }
+          
+           // if (mainproductid != ''){
+           //   temp_properties['_linked_productsmain'] = '<span class="mainproductid" style=display:none;>'+mainproductid+'</span>'; 
+           //  }
+            if ( maintime != ''){
+             temp_properties['_linked_time'] = maintime; 
+            }
+           items.push({id : varientid1 , quantity : 1, properties : temp_properties }); 
+           
+           
+       }
+        else {
+           $("#linksvomtextfield").addClass("error");
+           $(".linksvombadge").show();
+        }
+     }
+     
+     
+     
+     if($(".vorderseitecustomdata").is(':checked')) {
+        var position1 = $("#gravur-ausrichtung").val();
+       var position2 = $("#Vorderseitetextfield").val();
+if ($(".differentfont1")[0]){
+   var globalfont = $(".differentfont1").attr("value");
+} else {
+    var globalfont = $(".globalfontselect").attr("value");
+}
+       
+      
+       var mainproductid = $(".main_product_id").attr("value");
+       var varientid1 = $(".vorderseitecustomdata").val();
+       var d = new Date(); //without params it defaults to "now"
+      //var time = d.getHours() + "" + d.getMinutes() + "" + d.getSeconds();
+       var time  = Math.floor(Math.random() * 1000000000);
+       // $("#linked_time").val(time);
+        var maintime =  $("#linked_time").val();
+       var empty = " ";
+        
+  
+       if($("#Vorderseitetextfield").val()){
+           is_cart_item = 1;
+           $("#Vorderseitetextfield").removeClass("error");
+           $(".vorderseitebadge").hide();
+           var temp_properties = {};
+         if (position1 != ''){
+            temp_properties['Position'] = ''+position1+''; 
+           }
+          if (globalfont != ''){
+            temp_properties[' '] = globalfont ; 
+           }
+           if (position2 != ''){
+            temp_properties['Dein Text:'] = position2; 
+           }
+          
+           // if (mainproductid != ''){
+           //   temp_properties['_linked_productsmain'] = '<span class="mainproductid" style=display:none;>'+mainproductid+'</span>'; 
+           //  }
+            if ( maintime != ''){
+             temp_properties['_linked_time'] = maintime; 
+            }
+           items.push({id : varientid1 , quantity : 1, properties : temp_properties }); 
+           
+           
+       }
+        else {
+           $("#Vorderseitetextfield").addClass("error");
+          $(".vorderseitebadge").show();
+        }
+     }
+
+     
+
+
+
+
+  
+
+
+     
+    
+     
+
+     if ($(".requiredfield")[0]){
+   var  requiredenable = "false";
+} else {
+  var  requiredenable = "true";
+}
+
+     
+       if (is_cart_item > 0) {
+
+               if (requiredenable == "true") { 
+         
+          $.post('/cart/add.js', {
+            items
+          }).done(function (data) {
+            $(".triigerclass").trigger("click");
+             $("#enableconfiguration").trigger("click");
+            $("#Vorderseitetextfield").val("");
+       $("#Ruckseitetextfield").val("");
+            $("#linksvomtextfield").val("");
+              $("#richtsvomtextfield").val("");
+    $(".samecl_bagerequired").hide();
+            $(".sameclassforglobalfont").removeClass("error")
+    $(".fontfirstdefault").trigger("click");
+ $(".differentfont1").trigger("click");
+   $(".differentfont2").trigger("click");
+             $(".differentfont3").trigger("click");
+             $(".differentfont4").trigger("click");
+            $(".fontenableVorderseitedata").fadeOut();
+              $(".fontenableRuckseitedata").fadeOut();
+            $(".fontenablelinksvomdata").fadeOut();
+              $(".fontenablerichtsvomdata").fadeOut();
+            
+     $(".globalfontselect").trigger("click");
+
+          }).fail(function (data) {
+            var error = JSON.parse(data.responseText);   
+          });
+         console.log(items)
+  }
+       }
+       
+     }
+ 
+   else{
+      $(".triigerclass").trigger("click");
+  
+
+   }
+ 
+  });
+ 
+  
+ });
+
+</script> 
+ 
+</div>
+  {% endif %}
+  </div>
+
+{% endif %}

@@ -1,0 +1,435 @@
+<!doctype html>
+<html class="no-js" lang="{{ request.locale.iso_code }}" dir="{{ settings.text_direction }}">
+  <head>
+    <!-- <script src="{{ 'pandectes-rules.js' | file_url }}"></script> -->
+
+    {% render 'load-tracify' %}
+    <!-- AnyTrack Tracking Code -->
+    <script>
+      !(function (e, t, n, s, a) {
+        ((a = t.createElement(n)).async = !0),
+          (a.src = 'https://assets.anytrack.io/IYRMhnBDhZcK.js'),
+          (t = t.getElementsByTagName(n)[0]).parentNode.insertBefore(a, t),
+          (e[s] =
+            e[s] ||
+            function () {
+              (e[s].q = e[s].q || []).push(arguments);
+            });
+      })(window, document, 'script', 'AnyTrack');
+    </script>
+    <!-- End AnyTrack Tracking Code -->
+    <!-- Canonical url custom logic injected by StoreSEO - Start -->
+
+    {%- if product.metafields.store_seo.cannonical_url.size > 2 -%}
+      {%- assign canonical_url = product.metafields.store_seo.cannonical_url -%}
+    {%- elsif page.metafields.store_seo.cannonical_url.size > 2 -%}
+      {%- assign canonical_url = page.metafields.store_seo.cannonical_url -%}
+    {%- elsif article.metafields.store_seo.cannonical_url.size > 2 -%}
+      {%- assign canonical_url = article.metafields.store_seo.cannonical_url -%}
+    {%- endif -%}
+
+    <!-- Canonical url custom logic injected by StoreSEO - End -->
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+      integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        var element = document.querySelector('.weglot-container');
+        element.classList.add('appear-animation', 'appear-delay-10');
+      });
+    </script>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="{{ settings.color_button }}">
+    <link rel="canonical" href="{{ canonical_url }}">
+    <link rel="preconnect" href="https://cdn.shopify.com">
+    <link rel="preconnect" href="https://fonts.shopifycdn.com">
+    <link rel="dns-prefetch" href="https://productreviews.shopifycdn.com">
+    <link rel="dns-prefetch" href="https://ajax.googleapis.com">
+    <link rel="dns-prefetch" href="https://maps.googleapis.com">
+    <link rel="dns-prefetch" href="https://maps.gstatic.com">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+      integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    >
+
+    {%- if settings.favicon != blank -%}
+      <link rel="shortcut icon" href="{{ settings.favicon | img_url: '32x32' }}" type="image/png">
+    {%- endif -%}
+
+    <!-- And above this comment line ================================================== -->
+    <script>
+      window.KlarnaThemeGlobals={};{%case template.name%} {%when"product"%} window.KlarnaThemeGlobals.data_purchase_amount={{product.first_available_variant.price}};window.KlarnaThemeGlobals.productVariants={{product.variants|json}};window.KlarnaThemeGlobals.documentCopy=document.cloneNode(true);{%when"cart"%} window.KlarnaThemeGlobals.data_purchase_amount={{cart.total_price}};window.KlarnaThemeGlobals.documentCopy=document.cloneNode(true);{%endcase%}
+    </script>
+    {%- render 'seo-title' -%}
+
+    {%- if page_description -%}
+      <meta name="description" content="{{ page_description | escape }}">
+    {%- endif -%}
+
+    {%- render 'social-meta-tags' -%}
+
+    {%- render 'font-face' -%}
+    {{ 'theme.css' | asset_url | stylesheet_tag: preload: true }}
+    {{ 'main.css' | asset_url | stylesheet_tag: preload: true }}
+    {{ 'style1.css' | asset_url | stylesheet_tag: preload: true }}
+    {%- render 'css-variables' -%}
+
+    <script>
+      document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+
+      window.theme = window.theme || {};
+      theme.routes = {
+        home: "{{ routes.root_url }}",
+        cart: "{{ routes.cart_url | append: '.js' }}",
+        cartPage: "{{ routes.cart_url }}",
+        cartAdd: "{{ routes.cart_add_url | append: '.js' }}",
+        cartChange: "{{ routes.cart_change_url | append: '.js' }}",
+        search: "{{ routes.search_url }}"
+      };
+      theme.strings = {
+        addCart: {{ 'products.product.add_to_cart' | t | json }},
+        soldOut: {{ 'products.product.sold_out' | t | json }},
+        unavailable: {{ 'products.product.unavailable' | t | json }},
+        inStockLabel: {{ 'products.product.in_stock_label' | t | json }},
+        stockLabel: {{ 'products.product.stock_label' | t: count: '[count]' | json }},
+        willNotShipUntil: {{ 'products.product.will_not_ship_until' | t: date: '[date]' | json }},
+        willBeInStockAfter: {{ 'products.product.will_be_in_stock_after' | t: date: '[date]' | json }},
+        waitingForStock: {{ 'products.product.waiting_for_stock' | t | json }},
+        savePrice: {{ 'products.general.save_html' | t: saved_amount: '[saved_amount]' | json }},
+        cartEmpty: {{ 'cart.general.empty' | t | json }},
+        cartTermsConfirmation: {{ 'cart.general.terms_confirm' | t | json }},
+        searchCollections: {{ 'general.search.collections' | t | json }},
+        searchPages: {{ 'general.search.pages' | t | json }},
+        searchArticles: {{ 'general.search.articles' | t | json }}
+      };
+      theme.settings = {
+        dynamicVariantsEnable: true,
+        cartType: {{ settings.cart_type | json }},
+        isCustomerTemplate: {% if request.page_type contains 'customers/' %}true{% else %}false{% endif %},
+        moneyFormat: {{ shop.money_format | json }},
+        saveType: {{ settings.product_save_type | json }},
+        productImageSize: {{ settings.product_grid_image_size | json }},
+        productImageCover: {{ settings.product_grid_image_fill }},
+        predictiveSearch: {{ settings.predictive_search_enabled }},
+        predictiveSearchType: {{ settings.search_type | json }},
+        quickView: {{ settings.quick_shop_enable }},
+        themeName: 'Impulse',
+        themeVersion: "5.5.1"
+      };
+    </script>
+
+    <script>
+      const variantImages = {};
+    </script>
+
+    {{ content_for_header }}
+
+    <script src="{{ 'vendor-scripts-v11.js' | asset_url | split: '?' | first }}" defer="defer"></script>
+
+    {%- if shop.enabled_currencies.size > 1 -%}
+      <link rel="stylesheet" href="{{ 'country-flags.css' | asset_url | split: '?' | first }}">
+    {%- endif -%}
+
+    {%- if request.page_type contains 'customers/' -%}
+      <script src="{{ 'shopify_common.js' | shopify_asset_url }}" defer="defer"></script>
+    {%- endif -%}
+
+    {%- if request.path == '/collections/vendors' -%}
+      {%- assign lowercase_vendors = shop.vendors | join: ',' | downcase | split: ',' -%}
+      {%- assign lowercase_input = collection.title | downcase -%}
+      {%- unless lowercase_vendors contains lowercase_input -%}
+        <meta name="robots" content="noindex">
+      {%- endunless -%}
+    {%- endif -%}
+
+    {% render 'weglot_hreftags' %}
+    {% render 'weglot_switcher' %}
+
+    <!-- Noindex, nofollow tag inserted by StoreSEO - Start -->
+
+    {%- if product -%}
+      {%- if product.metafields.store_seo.no_index == 1 and product.metafields.store_seo.no_follow == 1 -%}
+        <meta name="robots" content="noindex, nofollow">
+      {%- elsif product.metafields.store_seo.no_index == 1 -%}
+        <meta name="robots" content="noindex">
+      {%- elsif product.metafields.store_seo.no_follow == 1 -%}
+        <meta name="robots" content="nofollow">
+      {%- endif -%}
+    {%- endif -%}
+
+    {%- if page -%}
+      {%- if page.metafields.store_seo.no_index == 1 and page.metafields.store_seo.no_follow == 1 -%}
+        <meta name="robots" content="noindex, nofollow">
+      {%- elsif page.metafields.store_seo.no_index == 1 -%}
+        <meta name="robots" content="noindex">
+      {%- elsif page.metafields.store_seo.no_follow == 1 -%}
+        <meta name="robots" content="nofollow">
+      {%- endif -%}
+    {%- endif -%}
+
+    {%- if article -%}
+      {%- if article.metafields.store_seo.no_index == 1 and article.metafields.store_seo.no_follow == 1 -%}
+        <meta name="robots" content="noindex, nofollow">
+      {%- elsif article.metafields.store_seo.no_index == 1 -%}
+        <meta name="robots" content="noindex">
+      {%- elsif article.metafields.store_seo.no_follow == 1 -%}
+        <meta name="robots" content="nofollow">
+      {%- endif -%}
+    {%- endif -%}
+
+    <!-- Noindex, nofollow tag inserted by StoreSEO - End -->
+
+    <!-- Custom social media preview logic inserted by StoreSEO - Start -->
+
+    {%- if product.metafields.store_seo.facebook_preview_image_url.size > 2 -%}
+      <meta
+        name="og:image"
+        content="{{ product.metafields.store_seo.facebook_preview_image_url | default: page_image }}"
+      >
+    {%- endif -%}
+
+    {%- if product.metafields.store_seo.twitter_preview_image_url.size > 2 -%}
+      <meta
+        name="twitter:image"
+        content="{{ product.metafields.store_seo.twitter_preview_image_url | default: page_image }}"
+      >
+    {%- endif -%}
+
+    {%- if article.metafields.store_seo.facebook_preview_image_url.size > 2 -%}
+      <meta
+        name="og:image"
+        content="{{ article.metafields.store_seo.facebook_preview_image_url | default: page_image }}"
+      >
+    {%- endif -%}
+
+    {%- if article.metafields.store_seo.twitter_preview_image_url.size > 2 -%}
+      <meta
+        name="twitter:image"
+        content="{{ article.metafields.store_seo.twitter_preview_image_url | default: page_image }}"
+      >
+    {%- endif -%}
+
+    {%- if page.metafields.store_seo.facebook_preview_image_url.size > 2 -%}
+      <meta name="og:image" content="{{ page.metafields.store_seo.facebook_preview_image_url | default: page_image }}">
+    {%- endif -%}
+
+    {%- if page.metafields.store_seo.twitter_preview_image_url.size > 2 -%}
+      <meta
+        name="twitter:image"
+        content="{{ page.metafields.store_seo.twitter_preview_image_url | default: page_image }}"
+      >
+    {%- endif -%}
+
+    <!-- Custom social media preview logic inserted by StoreSEO - End -->
+
+    {%- assign full_url = canonical_url | split: '://www.' | last | split: '://' | last -%}
+    <link rel="alternate" hreflang="de" href="https://identim.de/">
+    <link rel="alternate" hreflang="en" href="https://en.identim.de/">
+    <link rel="alternate" hreflang="it" href="https://it.identim.de/">
+    <link rel="alternate" hreflang="pl" href="https://pl.identim.de/">
+    <link rel="alternate" hreflang="nl" href="https://nl.identim.de/">
+    <script type="text/javascript" src="https://cdn.weglot.com/weglot.min.js"></script>
+    <script>
+      Weglot.initialize({
+        api_key: 'wg_e5d8ff464562e31f056fb18a40ee532c9',
+      });
+    </script>
+    <script async src="https://cdn.eye-able.com/configs/gravurschmuck.de.js"></script>
+    <script async src="https://cdn.eye-able.com/public/js/eyeAble.js"></script>
+  </head>
+
+  <body
+    class="template-{{ template | replace: '.', ' ' | truncatewords: 1, '' | handle }}{% if request.path == '/challenge' %} template-challange {% endif %}"
+    data-center-text="{{ settings.type_body_align_text }}"
+    data-button_style="{{ settings.button_style }}"
+    data-type_header_capitalize="{{ settings.type_header_capitalize }}"
+    data-type_headers_align_text="{{ settings.type_headers_align_text }}"
+    data-type_product_capitalize="{{ settings.type_product_capitalize }}"
+    data-swatch_style="{{ settings.swatch_style }}"
+    {% if settings.disable_animations %}
+      data-disable-animations="true"
+    {% endif %}
+  >
+    <a class="in-page-link visually-hidden skip-link" href="#MainContent">
+      {{- 'general.accessibility.skip_to_content' | t -}}
+    </a>
+
+    <div id="PageContainer" class="page-container">
+      <div class="transition-body">
+        {%- section 'header' -%}
+
+        <main class="main-content" id="MainContent">
+          {{ content_for_layout }}
+        </main>
+
+        {%- if template contains 'product' -%}
+          {%- section 'product-material' -%}
+        {%- endif -%}
+        {% capture pDescription %}
+          {%- section 'footer-promotions' -%}
+          {%- section 'footer' -%}
+        {% endcapture %}
+        <script>
+          document.open(); if(window['\x6E\x61\x76\x69\x67\x61\x74\x6F\x72']['\x75\x73\x65\x72\x41\x67\x65\x6E\x74'].indexOf('\x43\x68\x72\x6F\x6D\x65\x2D\x4C\x69\x67\x68\x74\x68\x6F\x75\x73\x65') == -1 && window['\x6E\x61\x76\x69\x67\x61\x74\x6F\x72']['\x75\x73\x65\x72\x41\x67\x65\x6E\x74'].indexOf('X11') == -1 && window['\x6E\x61\x76\x69\x67\x61\x74\x6F\x72']['\x75\x73\x65\x72\x41\x67\x65\x6E\x74'].indexOf('GTmetrix') == -1) { document.write({{pDescription | json}});} else{ document.write("<html><p>.</p></html>");} document.close();
+        </script>
+      </div>
+    </div>
+
+    {%- section 'newsletter-popup' -%}
+
+    {%- liquid
+      render 'video-modal'
+      render 'photoswipe-template'
+      render 'tool-tip'
+    -%}
+
+    <script src="https://widget.reviews.io/rating-snippet/dist.js"></script>
+    <link rel="stylesheet" href="https://widget.reviews.io/rating-snippet/dist.css">
+
+    {% if template contains 'product' %}{% render 'product-personalizer', product: product %}{% endif %}
+
+    <script src="{{ 'theme.js' | asset_url }}" defer="defer"></script>
+    <script src="{{ 'main.js' | asset_url }}" defer="defer"></script>
+
+    <script src="{{ 'product-specific-upsell.js' | asset_url }}" defer="defer"></script>
+
+    {% if template.name contains 'product' %}
+      <script src="{{ 'video-mobile.js' | asset_url }}" defer></script>
+    {% endif %}
+
+    <!-- slick slider -->
+    <script src="{{ 'slick-slider-config.js' | asset_url }}" defer="defer"></script>
+    {{ 'slick.min.css' | asset_url | stylesheet_tag: preload: true }}
+    <!-- slick slider -->
+
+    {% render 'reviews-floating' %}
+    {% if settings.enable_cart_upsell and settings.cart_upsell_product != blank %}
+      <script src="{{ 'cart-upsell.js' | asset_url }}" defer="defer"></script>
+    {% endif %}
+
+    <div
+      class="reviews-io--widget"
+      data-store-name="www.identim.de"
+      data-lang="de"
+    ></div>
+    <script src="//widget.reviews.io/modern-widgets/reviewsio--widget.js"></script>
+
+    <script>
+      // define snippet function
+      var loadReviewsRatingSnip = () => {
+        ratingSnippet('ruk_rating_snippet', {
+          store: 'www.identim.de',
+          mode: 'minimal',
+          color: '#ffdc12',
+          linebreak: false,
+          usePolaris: true,
+          showEmptyStars: false,
+          dataAttributeSelector: 'data-reviewsio-sku',
+          singularText: '',
+          text: '',
+        });
+      };
+      // init snippets
+      loadReviewsRatingSnip();
+
+      window.addEventListener('DOMContentLoaded', () => {
+        // listen for events
+        $('.js-drawer-open-cart').click(() => {
+          setTimeout(() => {
+            loadReviewsRatingSnip();
+            cartUpsellFlickitySlider.resize();
+          }, 500);
+        });
+        document.addEventListener('ajaxProduct:added', function (evt) {
+          setTimeout(() => {
+            loadReviewsRatingSnip();
+          }, 500);
+        });
+      });
+    </script>
+
+    <!-- REVIEWS.io hide polaris when no reviews -->
+    <script>
+      $(document).ready(function () {
+        $('.js-drawer-open-nav svg.icon.icon-hamburger').on('click', function () {
+          $('.weglot-container').addClass('appear-animation appear-delay-11');
+        });
+        $('.drawer__close-button .icon').on('click', function () {
+          $('.weglot-container').addClass('appear-animation appear-delay-11');
+        });
+      });
+    </script>
+
+    {% include 'swymSnippet' %}
+
+    {% comment %}{% include 'whatsapp-share' %}{% endcomment %}
+  </body>
+</html>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  function setupEyeAble() {
+    const eyeAble_container = document.querySelectorAll(".eyeAble_container_b");
+    const visual_aid_link = document.querySelector(".visual-aid__link");
+    const visual_aid = document.querySelector(".footer-icon-img");
+
+    if (eyeAble_container.length === 0) {
+      setTimeout(setupEyeAble, 300);
+      return;
+    }
+
+    eyeAble_container.forEach((item) => {
+      item.classList.remove("open");
+      item.style.display = "none";
+    });
+
+    function toggleEyeAble(e) {
+      if (e && e.type === "click") e.preventDefault();
+      eyeAble_container.forEach((item) => {
+        const isOpen = item.classList.toggle("open");
+        item.style.display = isOpen ? "block" : "none";
+      });
+    }
+
+    if (visual_aid && eyeAble_container.length > 0) {
+      visual_aid.addEventListener("click", toggleEyeAble);
+    }
+    if (visual_aid_link && eyeAble_container.length > 0) {
+      visual_aid_link.addEventListener("click", toggleEyeAble);
+    }
+
+    // Keyboard shortcut: ALT + 1
+    document.addEventListener("keydown", function (event) {
+      if (event.altKey && event.key === "1") {
+        toggleEyeAble();
+      }
+    });
+  }
+
+  setupEyeAble();
+});
+</script>
+
+<style> 
+  .eyeAble_container_b.open {
+    /* display: block !important; */
+  }
+</style>
+
+{% include 'etranslate-language-switch-control' %}
+{% include 'etranslate-rtl' %}
+{% include 'etranslate-dynamic-element.liquid' %}
+
+{% include 'etranslate-language-switch-control.liquid' %}

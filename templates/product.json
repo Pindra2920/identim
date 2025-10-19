@@ -1,0 +1,199 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "size_chart": "",
+            "variant_labels": false,
+            "picker_type": "dropdown",
+            "color_swatches": false
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "surface_pickup_enable": true
+          }
+        },
+        "6d1816f0-6814-4064-95a4-7d7a9a5b1ec8": {
+          "type": "payment_methods",
+          "settings": {}
+        },
+        "df9b03bf-be37-48b8-bfda-b95ec378f104": {
+          "type": "avantage_product",
+          "settings": {
+            "content": "Kostenloser Versand",
+            "image": "<svg width=\"20\" height=\"21\" viewbox=\"0 0 20 21\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M17.95 0.0102539H11.1833C10.8518 0.0102539 10.5339 0.14195 10.2995 0.37637C10.065 0.610791 9.93334 0.928733 9.93334 1.26025C9.93334 1.59177 10.065 1.90972 10.2995 2.14414C10.5339 2.37856 10.8518 2.51025 11.1833 2.51025H17.2917C17.3469 2.51025 17.3999 2.5322 17.439 2.57127C17.4781 2.61034 17.5 2.66333 17.5 2.71859V13.7353C17.5 13.7905 17.4781 13.8435 17.439 13.8826C17.3999 13.9216 17.3469 13.9436 17.2917 13.9436H5.83334C5.77809 13.9436 5.7251 13.9216 5.68603 13.8826C5.64696 13.8435 5.62501 13.7905 5.62501 13.7353V11.2353C5.62597 11.0697 5.57762 10.9077 5.48612 10.7697C5.39462 10.6318 5.26411 10.5243 5.11124 10.4608C4.95837 10.3973 4.79007 10.3808 4.62778 10.4134C4.46549 10.4459 4.31657 10.5261 4.20001 10.6436L0.241677 14.6019C0.16357 14.6794 0.101575 14.7716 0.0592673 14.8731C0.0169601 14.9747 -0.00482178 15.0836 -0.00482178 15.1936C-0.00482178 15.3036 0.0169601 15.4125 0.0592673 15.5141C0.101575 15.6156 0.16357 15.7078 0.241677 15.7853L4.22501 19.7603C4.30219 19.839 4.39423 19.9016 4.49579 19.9445C4.59735 19.9875 4.70642 20.0098 4.81668 20.0103C5.03769 20.0103 5.24965 19.9225 5.40593 19.7662C5.56221 19.6099 5.65001 19.3979 5.65001 19.1769V16.6769C5.64652 16.6495 5.64852 16.6217 5.65587 16.5951C5.66323 16.5685 5.6758 16.5436 5.69286 16.5219C5.70992 16.5002 5.73112 16.4821 5.75524 16.4686C5.77936 16.4552 5.80591 16.4467 5.83334 16.4436H17.95C18.4937 16.4436 19.0151 16.2276 19.3996 15.8432C19.784 15.4587 20 14.9373 20 14.3936V2.05192C19.9978 1.50967 19.7809 0.990385 19.3966 0.607736C19.0124 0.225087 18.4923 0.0102494 17.95 0.0102539Z\" fill=\"#0C0C09\"></path>\n</svg>",
+            "content1": "30 Tage Rückgaberecht",
+            "image1": "<svg width=\"20\" height=\"20\" viewbox=\"0 0 20 20\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M18.3333 5.63526C18.4105 5.63619 18.4865 5.61564 18.5527 5.57591C18.6189 5.53618 18.6728 5.47883 18.7083 5.41026C18.7472 5.34467 18.7677 5.26983 18.7677 5.19359C18.7677 5.11735 18.7472 5.04251 18.7083 4.97692L15.7083 0.810257C15.6323 0.691709 15.5274 0.594371 15.4035 0.527335C15.2797 0.460299 15.1408 0.425753 15 0.426924H10.625C10.5145 0.426924 10.4085 0.470823 10.3304 0.548963C10.2522 0.627103 10.2083 0.733084 10.2083 0.843591V5.21859C10.2083 5.3291 10.2522 5.43508 10.3304 5.51322C10.4085 5.59136 10.5145 5.63526 10.625 5.63526H18.3333Z\" fill=\"#0C0C09\"></path>\n<path d=\"M0.833323 6.88525C0.722816 6.88525 0.616835 6.92915 0.538695 7.00729C0.460555 7.08543 0.416656 7.19141 0.416656 7.30192V18.7603C0.416656 18.9813 0.504454 19.1932 0.660734 19.3495C0.817014 19.5058 1.02898 19.5936 1.24999 19.5936H18.75C18.971 19.5936 19.183 19.5058 19.3392 19.3495C19.4955 19.1932 19.5833 18.9813 19.5833 18.7603V7.30192C19.5833 7.19141 19.5394 7.08543 19.4613 7.00729C19.3831 6.92915 19.2772 6.88525 19.1667 6.88525H0.833323ZM10.4167 15.0103C10.4167 14.8997 10.4606 14.7938 10.5387 14.7156C10.6168 14.6375 10.7228 14.5936 10.8333 14.5936H16.6667C16.7772 14.5936 16.8831 14.6375 16.9613 14.7156C17.0394 14.7938 17.0833 14.8997 17.0833 15.0103V16.6769C17.0833 16.7874 17.0394 16.8934 16.9613 16.9715C16.8831 17.0497 16.7772 17.0936 16.6667 17.0936H10.8333C10.7228 17.0936 10.6168 17.0497 10.5387 16.9715C10.4606 16.8934 10.4167 16.7874 10.4167 16.6769V15.0103Z\" fill=\"#0C0C09\"></path>\n<path d=\"M8.95833 0.843592C8.95833 0.733085 8.91443 0.627105 8.83629 0.548964C8.75815 0.470824 8.65217 0.426926 8.54167 0.426926H5C4.8692 0.428848 4.7407 0.461533 4.62488 0.522337C4.50906 0.583142 4.40919 0.670357 4.33333 0.776926L1.33333 5.01026C1.29446 5.07585 1.27396 5.15069 1.27396 5.22693C1.27396 5.30317 1.29446 5.378 1.33333 5.44359C1.36942 5.49996 1.41855 5.54681 1.47657 5.58018C1.53459 5.61354 1.5998 5.63243 1.66667 5.63526H8.53333C8.64384 5.63526 8.74982 5.59136 8.82796 5.51322C8.9061 5.43508 8.95 5.3291 8.95 5.21859L8.95833 0.843592Z\" fill=\"#0C0C09\"></path>\n</svg>",
+            "content2": "",
+            "image2": "",
+            "content3": "",
+            "image3": "",
+            "content4": "",
+            "image4": "",
+            "content5": "",
+            "image5": ""
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "is_tab": true
+          }
+        },
+        "tab": {
+          "type": "tab",
+          "settings": {
+            "title": "VERSAND",
+            "content": "<p></p>",
+            "page": "versand-1"
+          }
+        },
+        "ae38ce14-33f3-4d1d-a522-eeb74810a6d0": {
+          "type": "tab",
+          "settings": {
+            "title": "RÜCKVERSAND",
+            "content": "<p></p>",
+            "page": "ruckversand"
+          }
+        },
+        "contact": {
+          "type": "contact",
+          "settings": {
+            "title": "HAST DU EINE FRAGE?",
+            "phone": false
+          }
+        }
+      },
+      "block_order": [
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "6d1816f0-6814-4064-95a4-7d7a9a5b1ec8",
+        "df9b03bf-be37-48b8-bfda-b95ec378f104",
+        "description",
+        "tab",
+        "ae38ce14-33f3-4d1d-a522-eeb74810a6d0",
+        "contact"
+      ],
+      "custom_css": [
+        "div.social_banner {display: none !important;}"
+      ],
+      "settings": {
+        "sku_enable": false,
+        "text_nav": "<p>Über <strong>130.000 </strong>zufriedene Kunden</p>",
+        "show_top_nav": true,
+        "social_proof_background": "#f2f2f2",
+        "social_proof_text": "#000000",
+        "social_proof_image_1": "shopify://shop_images/2_7b0caeb7-2dc2-4b96-aaa2-bb0bb4f9b538.png",
+        "social_proof_image_2": "shopify://shop_images/1_4a374da3-1cb5-46ae-933f-a5eb5e8673d1.png",
+        "ppl_social_proof": "Yannick, Alex",
+        "text_social_proof": "und 30.000 lieben unsere Produkte",
+        "check": true,
+        "image_position": "left",
+        "image_size": "large",
+        "product_zoom_enable": true,
+        "thumbnail_position": "beside",
+        "thumbnail_arrows": false,
+        "mobile_layout": "full",
+        "enable_video_looping": true,
+        "product_video_style": "muted"
+      }
+    },
+    "318a112c-8469-4a64-8518-94f5d29e26d9": {
+      "type": "advanced-content",
+      "blocks": {
+        "template--18497550090506__318a112c-8469-4a64-8518-94f5d29e26d9-liquid-1": {
+          "type": "liquid",
+          "settings": {
+            "code": "<script src=\"https://widget.reviews.io/carousel-inline-iframeless/dist.js?_t=2023111710\"></script>\n<link rel=\"stylesheet\" href=\"https://assets.reviews.io/css/widgets/carousel-widget.css?_t=2023111710\">\n<link rel=\"stylesheet\" href=\"https://assets.reviews.io/iconfont/reviewsio-icons/style.css?_t=2023111710\">\n<div id=\"reviewsio-carousel-widget\"></div>\n<script>\n\nnew carouselInlineWidget('reviewsio-carousel-widget',{\n      /*Your REVIEWS.io account ID:*/\n      store: 'www.identim.de',\n      sku: '',\n      lang: 'de',\n      carousel_type: 'default',\n      styles_carousel: 'CarouselWidget--sideHeader--withcards',\n\n      /*Widget settings:*/\n      options:{\n        general:{\n          /*What reviews should the widget display? Available options: company, product, third_party. You can choose one type or multiple separated by comma.*/\n          review_type: 'company, product, third_party',\n          /*Minimum number of reviews required for widget to be displayed*/\n          min_reviews: '1',\n          /*Maximum number of reviews to include in the carousel widget.*/\n          max_reviews: '20',\n          address_format: 'CITY, COUNTRY',\n          /*Carousel auto-scrolling speed. 3000 = 3 seconds. If you want to disable auto-scroll, set this value to false.*/\n          enable_auto_scroll: 10000,\n        },\n        header:{\n          /*Show overall rating stars*/\n          enable_overall_stars: true,\n          rating_decimal_places: 2,\n        },\n        reviews: {\n          /*Show customer name*/\n          enable_customer_name: true,\n          /*Show customer location*/\n          enable_customer_location: true,\n          /*Show \"verified review\" badge*/\n          enable_verified_badge: true,\n          /*Show \"verified subscriber\" badge*/\n          enable_subscriber_badge: true,\n          /*Show \"I recommend this product\" badge (Only for product reviews)*/\n          enable_recommends_badge: true,\n          /*Show photos attached to reviews*/\n          enable_photos: true,\n          /*Show videos attached to reviews*/\n          enable_videos: true,\n          /*Show when review was written*/\n          enable_review_date: true,\n          /*Hide reviews written by the same customer (This may occur when customer reviews multiple products)*/\n          disable_same_customer: true,\n          /*Minimum star rating*/\n          min_review_percent: 4,\n          /*Show 3rd party review source*/\n          third_party_source: true,\n          /*Hide reviews without comments (still shows if review has a photo)*/\n          hide_empty_reviews: true,\n          /*Show product name*/\n          enable_product_name: true,\n          /*Show only reviews which have specific tags (multiple semicolon separated tags allowed i.e tag1;tag2)*/\n          tags: \"\",\n          /*Show branch, only one input*/\n          branch: \"\",\n          enable_branch_name: false,\n        },\n        popups: {\n          /*Make review items clickable (When they are clicked, a popup appears with more information about a customer and review)*/\n          enable_review_popups:  false,\n          /*Show \"was this review helpful\" buttons*/\n          enable_helpful_buttons: false,\n          /*Show how many times review was upvoted as helpful*/\n          enable_helpful_count: false,\n          /*Show share buttons*/\n          enable_share_buttons: false,\n        },\n    },\n    translations: {\n      verified_customer:  \"Verifizierter Kunde\",\n    },\n    styles:{\n      /*Base font size is a reference size for all text elements. When base value gets changed, all TextHeading and TexBody elements get proportionally adjusted.*/\n      '--base-font-size': '16px',\n      '--base-maxwidth':'100%',\n\n      /*Logo styles:*/\n      '--reviewsio-logo-style':'var(--logo-inverted)',\n\n      /*Star styles:*/\n      '--common-star-color':'#FFDC0F',\n      '--common-star-disabled-color':' rgba(0,0,0,0.25)',\n      '--medium-star-size':' 22px',\n      '--small-star-size':'19px', /*Modal*/\n      '--x-small-star-size':'16px',\n      '--x-small-star-display':'inline-flex',\n\n      /*Header styles:*/\n      '--header-order':'1',\n      '--header-width':'280px',\n      '--header-bg-start-color':'#434343',\n      '--header-bg-end-color':'#0E1311',\n      '--header-gradient-direction':'135deg',\n      '--header-padding':'1.5em',\n      '--header-border-width':'0px',\n      '--header-border-color':'rgba(0,0,0,0.1)',\n      '--header-border-radius':'0px',\n      '--header-shadow-size':'10px',\n      '--header-shadow-color':'rgba(0, 0, 0, 0.05)',\n\n      /*Header content styles:*/\n      '--header-star-color':'#FFDC0F',\n      '--header-disabled-star-color':'inherit',\n      '--header-heading-text-color':'#ffffff',\n      '--header-heading-font-size':'inherit',\n      '--header-heading-font-weight':'inherit',\n      '--header-heading-line-height':'inherit',\n      '--header-heading-text-transform':'inherit',\n      '--header-subheading-text-color':'#ffffff',\n      '--header-subheading-font-size':'inherit',\n      '--header-subheading-font-weight':'300',\n      '--header-subheading-line-height':'inherit',\n      '--header-subheading-text-transform':'inherit',\n\n      /*Review item styles:*/\n      '--item-maximum-columns':'5',/*Must be 3 or larger*/\n      '--item-background-start-color':'#ffffff',\n      '--item-background-end-color':'#ffffff',\n      '--item-gradient-direction':'135deg',\n      '--item-padding':'1.5em',\n      '--item-border-width':'1',\n      '--item-border-color':'#000000',\n      '--item-border-radius':'1',\n      '--item-shadow-size':'10px',\n      '--item-shadow-color':'#000000',\n\n      /*Heading styles:*/\n      '--heading-text-color':' #0E1311',\n      '--heading-text-font-weight':' 600',\n      '--heading-text-font-family':' inherit',\n      '--heading-text-line-height':' 1.4',\n      '--heading-text-letter-spacing':'0',\n      '--heading-text-transform':'none',\n\n      /*Body text styles:*/\n      '--body-text-color':' #0E1311',\n      '--body-text-font-weight':'400',\n      '--body-text-font-family':' inherit',\n      '--body-text-line-height':' 1.4',\n      '--body-text-letter-spacing':'0',\n      '--body-text-transform':'none',\n\n      /*Scroll button styles:*/\n      '--scroll-button-icon-color':'#0E1311',\n      '--scroll-button-icon-size':'24px',\n      '--scroll-button-bg-color':'transparent',\n\n      '--scroll-button-border-width':'0px',\n      '--scroll-button-border-color':'rgba(0,0,0,0.1)',\n\n      '--scroll-button-border-radius':'60px',\n      '--scroll-button-shadow-size':'0px',\n      '--scroll-button-shadow-color':'rgba(0,0,0,0.1)',\n      '--scroll-button-horizontal-position':'3px',\n      '--scroll-button-vertical-position':'0px',\n\n      /*Badge styles:*/\n      '--badge-icon-color':'#23A973',\n      '--badge-icon-font-size':'15px',\n      '--badge-text-color':'#0E1311',\n      '--badge-text-font-size':'inherit',\n      '--badge-text-letter-spacing':'inherit',\n      '--badge-text-transform':'inherit',\n\n      /*Author styles:*/\n      '--author-font-size':'inherit',\n      '--author-font-weight':'inherit',\n      '--author-text-transform':'inherit',\n\n      /*Product photo or review photo styles:*/\n      '--photo-video-thumbnail-size':'60px',\n      '--photo-video-thumbnail-border-radius':'0px',\n\n      /*Popup styles:*/\n      '--popup-backdrop-color':'rgba(0,0,0,0.75)',\n      '--popup-color':'#ffffff',\n      '--popup-star-color':'inherit',\n      '--popup-disabled-star-color':'inherit',\n      '--popup-heading-text-color':'inherit',\n      '--popup-body-text-color':'inherit',\n      '--popup-badge-icon-color':'inherit',\n      '--popup-badge-icon-font-size':'19px',\n      '--popup-badge-text-color':'inherit',\n      '--popup-badge-text-font-size':'14px',\n      '--popup-border-width':'0px',\n      '--popup-border-color':'rgba(0,0,0,0.1)',\n      '--popup-border-radius':'0px',\n      '--popup-shadow-size':'0px',\n      '--popup-shadow-color':'rgba(0,0,0,0.1)',\n      '--popup-icon-color':'#0E1311',\n\n      /*Tooltip styles:*/\n      '--tooltip-bg-color':'#0E1311',\n      '--tooltip-text-color':'#ffffff',\n    },\n});\n\n</script>",
+            "width": "100%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "template--18497550090506__318a112c-8469-4a64-8518-94f5d29e26d9-liquid-1"
+      ],
+      "settings": {
+        "full_width": true,
+        "space_around": true
+      }
+    },
+    "sub": {
+      "type": "product-full-width",
+      "disabled": true,
+      "settings": {
+        "max_width": true
+      }
+    },
+    "d7d739e9-f888-4193-84e4-6c9b8f480d23": {
+      "type": "advanced-content",
+      "blocks": {
+        "template--17985082523914__d7d739e9-f888-4193-84e4-6c9b8f480d23-liquid-1": {
+          "type": "liquid",
+          "settings": {
+            "code": "<script src=\"https://widget.reviews.io/polaris/build.js\"></script>\n<div id=\"ReviewsWidget\"></div>\n<script>\nnew ReviewsWidget('#ReviewsWidget', {\n//Your REVIEWS.io Store ID and widget type:\nstore: 'www.identim.de',\nwidget: 'polaris',\n\n//Content settings (store_review,product_review,third_party_review,questions). Choose what to display in this widget:\noptions: {\n    types: 'product_review',\n    lang: 'de',\n    //Possible layout options: bordered, large and reverse.\n    layout: '',\n    //How many reviews & questions to show per page?\n    per_page: 3,\n    store_review:{\n      hide_if_no_results: true,\n    },\n    third_party_review:{\n      hide_if_no_results: true,\n    },\n    product_review: {\n      sku: \"{{ product.variants | map: 'sku' | join: ';' }};{{ product.variants | map: 'id' | join: ';' }}\",\n      enable_rich_snippets: true,\n\n      /* Your custom Structured Data */\n      structured_data: {\n\n        category: {{ product.type | json }},\n        {% capture gtin_length %}{{ product.variants.first.barcode | size }}{% endcapture %}\n\n\n        {% if gtin_length == \"14\" %}\n           gtin14:\"{{product.variants.first.barcode}}\",\n        {% elsif gtin_length == \"13\" %}\n           gtin13:\"{{product.variants.first.barcode}}\",\n        {% elsif gtin_length == \"12\" %}\n           gtin12:\"{{product.variants.first.barcode}}\",\n        {% endif %}\n\n        url: \"{{ shop.url }}{{ product.url }}\",\n\n        {%- if product.featured_image -%}\n          image: \"https:{{ product.featured_image | product_img_url: 'grande' }}\",\n        {%- endif -%}\n\n        {% if variant.image %}\n          {% assign variant_image_size = variant.image.width | append: 'x' %}\n          image: \"http:{{ variant.image.src | img_url: variant_image_size }}\",\n        {% endif %}\n\n        description: \"{{ product.description | strip_html | strip_newlines | escape }}\",\n        {% assign ruk_current_variant = product.selected_or_first_available_variant %}\n        {% assign ruk_variant_count = product.variants | size %}\n        {% assign ruk_count = 0 %}\n\n        {% if product.variants %}\n          {% assign ruk_count = ruk_count | plus: 1 %}\n\n          offers: [{\n              type: \"Offer\",\n              priceCurrency: \"{{ cart.currency.iso_code }}\",\n              price: \"{{ ruk_current_variant.price | money_without_currency }}\",\n              itemCondition: \"http://schema.org/NewCondition\",\n              availability: \"http://schema.org/{% if product.available %}InStock{% else %}OutOfStock{% endif %}\",\n              url: \"{{ shop.url }}{{ ruk_current_variant.url }}\",\n\n              {% if ruk_current_variant.image %}\n                  {% assign variant_image_size = ruk_current_variant.image.width | append: 'x' %}\n                  image: \"https:{{ ruk_current_variant.image.src | img_url: variant_image_size }}\",\n              {% else %}\n                  image: \"https:{{ product.featured_image.src | img_url: 'grande' }}\",\n              {% endif %}\n\n              {% if ruk_current_variant.title != 'Default Title' %}\n                  name: \"{{ product.title | strip_html | escape }} - {{ fa_current_variant.title | escape }}\",\n              {% else %}\n                  name: \"{{ product.title | strip_html | escape }}\",\n              {% endif %}\n\n              {% if ruk_current_variant.barcode.size == 12 %}\n                  gtin12: \"{{ ruk_current_variant.barcode }}\",\n              {% endif %}\n\n              {% if ruk_current_variant.barcode.size == 13 %}\n                  gtin13: \"{{ ruk_current_variant.barcode }}\",\n              {% endif %}\n\n              {% if ruk_current_variant.barcode.size == 14 %}\n                  gtin14: \"{{ ruk_current_variant.barcode }}\",\n              {% endif %}\n\n              {% if ruk_current_variant.sku != blank %}\n                  sku: \"{{ ruk_current_variant.sku }}\",\n              {% else %}\n                  sku: \"{{ ruk_current_variant.id }}\",\n              {% endif %}\n\n              {% if product.description != blank %}\n                  description: \"{{ product.description | strip_html | escape | strip_newlines }}\",\n              {% endif %}\n\n              priceValidUntil: \"{{ 'now' | date: '%s' | plus: 31536000 | date: '%Y-%m-%d' | uri_encode | replace:'+','%20' }}\"\n          }],\n        {% endif %}\n\n        brand: {\n          type: 'Brand',\n          name: '{{ product.vendor | escape }}',\n        },\n      },\n    },\n\n    /* Toggle Options */\n    questions:{\n          hide_if_no_results:false,\n          enable_ask_question:true,\n          show_dates:true,\n          grouping:\"{{ product.variants | map: 'sku' | join: ';' }};{{ product.variants | map: 'id' | join: ';' }}\"\n    },\n\n    //Header settings:\n    header:{\n        enable_summary: true, //Show overall rating & review count\n        enable_ratings: true,\n        enable_attributes: true,\n        enable_image_gallery: true, //Show photo & video gallery\n        enable_percent_recommended: false, //Show what percentage of reviewers recommend it\n        enable_write_review: true, //Show \"Write Review\" button\n        enable_ask_question: false, //Show \"Ask Question\" button\n        enable_sub_header: false, //Show subheader\n        rating_decimal_places: 2,\n        use_write_review_button:  false, //Show \"be the first to leave a review\" text as a button\n    },\n\n    //Filtering settings:\n    filtering:{\n        enable: false, //Show filtering options\n        enable_text_search: false, //Show search field\n        enable_sorting: true, //Show sorting options (most recent, most popular)\n        enable_product_filter: true, //Show product options filter\n        enable_media_filter: false, //Show reviews with images/video/media options\n        enable_overall_rating_filter: false, //Show overall rating breakdown filter\n        enable_language_filter: false, // Filter by review language\n        enable_language_filter_language_change: false, // Update widget language based on language selected\n        enable_ratings_filters: true, //Show product attributes filter\n        enable_attributes_filters: true, //Show author attributes filter\n    },\n\n    //Review settings:\n    reviews:{\n        enable_avatar: false, //Show author avatar\n        enable_reviewer_name:  true, //Show author name\n        enable_reviewer_address:  true, //Show author location\n        reviewer_address_format: 'city, country', //Author location display format\n        enable_verified_badge: true, //Show \"Verified Customer\" badge\n        enable_subscriber_badge: true, //Show \"Verified Subscriber\" badge\n        review_content_filter: 'undefined', //Filter content\n        enable_reviewer_recommends: true, //Show \"I recommend it\" badge\n        enable_attributes: true, //Show author attributes\n        enable_product_name: true, //Show display product name\n        enable_review_title: true, //Show review title\n        enable_replies: false, //Show review replies\n        enable_images: true, //Show display review photos\n        enable_ratings: true, //Show product attributes (additional ratings)\n        enable_share: false, //Show share buttons\n        enable_helpful_vote: false, //Show \"was this helpful?\" section\n        enable_helpful_display: false, //Show how many times times review upvoted\n        enable_report: false, //Show report button\n        enable_date: true, //Show when review was published\n        enable_third_party_source: true, // Show third party source\n\n\n    },\n},\n//Translation settings\ntranslations: {\n    'Verifizierter Kunde': 'Verifizierter Kunde'\n},\n//Style settings:\nstyles: {\n    //Base font size is a reference size for all text elements. When base value gets changed, all TextHeading and TexBody elements get proportionally adjusted.\n    '--base-font-size': '16px',\n\n    //Button styles (shared between buttons):\n    '--common-button-font-family': 'inherit',\n    '--common-button-font-size':'16px',\n    '--common-button-font-weight':'500',\n    '--common-button-letter-spacing':'0',\n    '--common-button-text-transform':'none',\n    '--common-button-vertical-padding':'10px',\n    '--common-button-horizontal-padding':'20px',\n    '--common-button-border-width':'2px',\n    '--common-button-border-radius':'0px',\n\n    //Primary button styles:\n    '--primary-button-bg-color': '#0E1311',\n    '--primary-button-border-color': '#0E1311',\n    '--primary-button-text-color': '#ffffff',\n\n    //Secondary button styles:\n    '--secondary-button-bg-color': 'transparent',\n    '--secondary-button-border-color': '#0E1311',\n    '--secondary-button-text-color': '#0E1311',\n\n    //Star styles:\n    '--common-star-color': '#FFDC0F',\n    '--common-star-disabled-color': 'rgba(0,0,0,0.25)',\n    '--medium-star-size': '22px',\n    '--small-star-size': '19px',\n\n    //Heading styles:\n    '--heading-text-color': '#0E1311',\n    '--heading-text-font-weight': '600',\n    '--heading-text-font-family': 'inherit',\n    '--heading-text-line-height': '1.4',\n    '--heading-text-letter-spacing': '0',\n    '--heading-text-transform': 'none',\n\n    //Body text styles:\n    '--body-text-color': '#0E1311',\n    '--body-text-font-weight': '400',\n    '--body-text-font-family': 'inherit',\n    '--body-text-line-height': '1.4',\n    '--body-text-letter-spacing': '0',\n    '--body-text-transform': 'none',\n\n    //Input field styles:\n    '--inputfield-text-font-family': 'inherit',\n    '--input-text-font-size': '14px',\n    '--inputfield-text-font-weight': '400',\n    '--inputfield-text-color': '#0E1311',\n    '--inputfield-border-color': 'rgba(0,0,0,0.2)',\n    '--inputfield-background-color': 'transparent',\n    '--inputfield-border-width': '1px',\n    '--inputfield-border-radius': '0px',\n\n    '--common-border-color': 'rgba(0,0,0,0.15)',\n    '--common-border-width': '1px',\n    '--common-sidebar-width': '190px',\n\n    //Slider indicator (for attributes) styles:\n    '--slider-indicator-bg-color': 'rgba(0,0,0,0.1)',\n    '--slider-indicator-button-color': '#0E1311',\n    '--slider-indicator-width': '190px',\n\n    //Badge styles:\n    '--badge-icon-color': '#2FB898',\n    '--badge-icon-font-size': 'inherit',\n    '--badge-text-color': '#0E1311',\n    '--badge-text-font-size': 'inherit',\n    '--badge-text-letter-spacing': 'inherit',\n    '--badge-text-transform': 'inherit',\n\n    //Author styles:\n    '--author-font-size': 'inherit',\n    '--author-text-transform': 'none',\n\n    //Author avatar styles:\n    '--avatar-thumbnail-size': '60px',\n    '--avatar-thumbnail-border-radius': '100px',\n    '--avatar-thumbnail-text-color': '#0E1311',\n    '--avatar-thumbnail-bg-color': 'rgba(0,0,0,0.1)',\n\n    //Product photo or review photo styles:\n    '--photo-video-thumbnail-size': '80px',\n    '--photo-video-thumbnail-border-radius': '0px',\n\n    //Media (photo & video) slider styles:\n    '--mediaslider-scroll-button-icon-color': '#0E1311',\n    '--mediaslider-scroll-button-bg-color': 'rgba(255, 255, 255, 0.85)',\n    '--mediaslider-overlay-text-color': '#ffffff',\n    '--mediaslider-overlay-bg-color': 'rgba(0, 0, 0, 0.8))',\n    '--mediaslider-item-size': '110px',\n\n    //Pagination & tabs styles (normal):\n    '--pagination-tab-text-color': '#0E1311',\n    '--pagination-tab-text-transform': 'none',\n    '--pagination-tab-text-letter-spacing': '0',\n    '--pagination-tab-text-font-size': '14px',\n    '--pagination-tab-text-font-weight': '600',\n\n    //Pagination & tabs styles (active):\n    '--pagination-tab-active-text-color': '#0E1311',\n    '--pagination-tab-active-text-font-weight': '600',\n    '--pagination-tab-active-border-color': '#0E1311',\n    '--pagination-tab-border-width': '3px',\n},\n});\n</script>",
+            "width": "100%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "template--17985082523914__d7d739e9-f888-4193-84e4-6c9b8f480d23-liquid-1"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": false
+      }
+    },
+    "recently-viewed": {
+      "type": "recently-viewed",
+      "disabled": true,
+      "settings": {
+        "recent_count": 5
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {
+        "show_product_recommendations": true,
+        "product_recommendations_heading": "Das wird Dir auch gefallen",
+        "related_count": 5
+      }
+    },
+    "collection-return": {
+      "type": "collection-return",
+      "disabled": true,
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "318a112c-8469-4a64-8518-94f5d29e26d9",
+    "sub",
+    "d7d739e9-f888-4193-84e4-6c9b8f480d23",
+    "recently-viewed",
+    "product-recommendations",
+    "collection-return"
+  ]
+}

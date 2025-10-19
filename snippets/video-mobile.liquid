@@ -1,0 +1,15 @@
+{% for media in product.media %}
+     {%- if media.media_type =='video' or media.media_type =='external_video' -%}
+     <div class="lb-product-header-video-ab-test">
+        <div class="lb-product-header-video">
+          <div class="lb-product-header-video-opener button" id="lb-product-header-video-opener"><img src={{ media | img_url }}></div>              
+          <div class="lb-product-header-video-inner" id="lb-product-header-video-inner">        
+            {{ media | video_tag: controls: true }}   
+            <div class="cloose" id="cloose"><img src="https://cdn.shopify.com/s/files/1/2252/1373/files/close_small_50f8a73f-4834-469e-b139-71596ee4592e.png?v=1618185611" style="width: 32px;"></div>
+          </div>
+        </div>
+        </div>
+     {% break %}
+     {%- endif -%}
+{% endfor %}
+

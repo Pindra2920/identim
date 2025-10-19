@@ -1,0 +1,434 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "rich-text": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "title": "Kontakt"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Du hast Fragen? Gerne kannst Du uns Mo-Fr von 10-17 Uhr unter folgender Rufnummer erreichen:</p><p><strong>+49 7171 9988475 </strong></p><p>Du kannst uns natürlich auch jederzeit eine Nachricht senden. Wir melden uns immer innerhalb von 24 Stunden bei Dir.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ],
+      "disabled": true,
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "form": {
+      "type": "contact-form",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "text": "",
+        "show_phone": false,
+        "narrow_column": true
+      }
+    },
+    "rich_text_aQqeqX": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_39nRfr": {
+          "type": "heading",
+          "settings": {
+            "title": "Wie können wir Dir helfen?"
+          }
+        },
+        "text_BGxbWY": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Du brauchst Unterstützung bei deiner Bestellung, hast Fragen zu unserem Schmuck oder möchtest dich beraten lassen? Hier findest du schnell die Antworten, die du suchst.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_39nRfr",
+        "text_BGxbWY"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "text_columns_CQYtwy": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_Q9mqnQ": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": false,
+            "image_width": 650,
+            "title": "Kontaktiere uns per E-Mail  <svg id=\"Envelope_24\" width=\"24\" height=\"24\" viewbox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\"><rect width=\"24\" height=\"24\" stroke=\"none\" fill=\"#000000\" opacity=\"0\"></rect><g transform=\"matrix(0.71 0 0 0.71 12 12)\"><path style=\"stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;\" transform=\" translate(-15, -15)\" d=\"M 2.5371094 6 L 13.835938 16.544922 C 14.488937 17.153922 15.511063 17.153922 16.164062 16.544922 L 27.462891 6 L 2.5371094 6 z M 1 7.3007812 L 1 24 L 29 24 L 29 7.3007812 L 17.529297 18.007812 C 16.820297 18.669812 15.91 19 15 19 C 14.09 19 13.179703 18.669813 12.470703 18.007812 L 1 7.3007812 z\" stroke-linecap=\"round\"></path></g></svg>",
+            "text": "<p>Unser Team beantwortet Deine Anfrage innerhalb von 24 Stunden.<br/>Bitte teile uns deinen Namen und ggf. deine Bestellnummer mit.</p>",
+            "button_label": "shop@identim.de",
+            "button_link": "mailto:shop@identim.de"
+          }
+        },
+        "text_block_GGN8in": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": false,
+            "image_width": 650,
+            "title": "Schreibe uns per Whatsapp <svg id=\"WhatsApp_24\" width=\"24\" height=\"24\" viewbox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\"><rect width=\"24\" height=\"24\" stroke=\"none\" fill=\"#000000\" opacity=\"0\"></rect><g transform=\"matrix(0.83 0 0 0.83 12 12)\"><path style=\"stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;\" transform=\" translate(-15, -15)\" d=\"M 15 3 C 8.373 3 3 8.373 3 15 C 3 17.251208 3.6323415 19.350068 4.7109375 21.150391 L 3.1074219 27 L 9.0820312 25.431641 C 10.829354 26.425062 12.84649 27 15 27 C 21.627 27 27 21.627 27 15 C 27 8.373 21.627 3 15 3 z M 10.892578 9.4023438 C 11.087578 9.4023438 11.287937 9.4011562 11.460938 9.4101562 C 11.674938 9.4151563 11.907859 9.4308281 12.130859 9.9238281 C 12.395859 10.509828 12.972875 11.979906 13.046875 12.128906 C 13.120875 12.277906 13.173313 12.453437 13.070312 12.648438 C 12.972312 12.848437 12.921344 12.969484 12.777344 13.146484 C 12.628344 13.318484 12.465078 13.532109 12.330078 13.662109 C 12.181078 13.811109 12.027219 13.974484 12.199219 14.271484 C 12.371219 14.568484 12.968563 15.542125 13.851562 16.328125 C 14.986562 17.342125 15.944188 17.653734 16.242188 17.802734 C 16.540187 17.951734 16.712766 17.928516 16.884766 17.728516 C 17.061766 17.533516 17.628125 16.864406 17.828125 16.566406 C 18.023125 16.268406 18.222188 16.319969 18.492188 16.417969 C 18.766188 16.515969 20.227391 17.235766 20.525391 17.384766 C 20.823391 17.533766 21.01875 17.607516 21.09375 17.728516 C 21.17075 17.853516 21.170828 18.448578 20.923828 19.142578 C 20.676828 19.835578 19.463922 20.505734 18.919922 20.552734 C 18.370922 20.603734 17.858562 20.7995 15.351562 19.8125 C 12.327563 18.6215 10.420484 15.524219 10.271484 15.324219 C 10.122484 15.129219 9.0605469 13.713906 9.0605469 12.253906 C 9.0605469 10.788906 9.8286563 10.071437 10.097656 9.7734375 C 10.371656 9.4754375 10.692578 9.4023438 10.892578 9.4023438 z\" stroke-linecap=\"round\"></path></g></svg>",
+            "text": "<p>Deine Fragen unkompliziert und direkt über WhatsApp.<br/>Bitte teile uns deinen Namen und ggf. deine Bestellnummer mit.</p>",
+            "button_label": "NACHRICHT SCHREIBEN",
+            "button_link": "https://wa.me/+4915170106789"
+          }
+        },
+        "text_block_6jgW8Q": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": false,
+            "image_width": 650,
+            "title": "Telefon-Support <svg id=\"Phone_24\" width=\"24\" height=\"24\" viewbox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\"><rect width=\"24\" height=\"24\" stroke=\"none\" fill=\"#000000\" opacity=\"0\"></rect><g transform=\"matrix(0.87 0 0 0.87 12 12)\"><path style=\"stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;\" transform=\" translate(-15.5, -14.5)\" d=\"M 21.225 17.889 C 20.819000000000003 17.651 20.32 17.656 19.916 17.896 L 17.87 19.115000000000002 C 17.412000000000003 19.388 16.84 19.356 16.42 19.028000000000002 C 15.694000000000003 18.461000000000002 14.525000000000002 17.507 13.508000000000003 16.490000000000002 C 12.491000000000003 15.473000000000003 11.537000000000003 14.304000000000002 10.970000000000002 13.578000000000003 C 10.642000000000003 13.158000000000003 10.610000000000003 12.586000000000002 10.883000000000003 12.128000000000004 L 12.102000000000002 10.082000000000004 C 12.343000000000002 9.678000000000004 12.345000000000002 9.175000000000004 12.107000000000003 8.769000000000004 L 9.105 3.641 C 8.814 3.145 8.236 2.901 7.6770000000000005 3.0380000000000003 C 7.134 3.17 6.429 3.492 5.69 4.232 C 3.3760000000000003 6.546 2.1470000000000002 10.449 10.849 19.151 C 19.551000000000002 27.853 23.453 26.625 25.768 24.31 C 26.509 23.569 26.830000000000002 22.863 26.963 22.319 C 27.098000000000003 21.761 26.858 21.186999999999998 26.363 20.897 C 25.127 20.174 22.461 18.613 21.225 17.889 z\" stroke-linecap=\"round\"></path></g></svg>",
+            "text": "<p>Unser Kundenservice-Team steht dir Montag-Freitag zwischen 09:00 - 18:00 Uhr zur Verfügung.</p>",
+            "button_label": "+49 7171 9988475",
+            "button_link": "tel:+4971719988475"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_Q9mqnQ",
+        "text_block_GGN8in",
+        "text_block_6jgW8Q"
+      ],
+      "custom_css": [],
+      "settings": {
+        "title": "",
+        "align_text": "left",
+        "divider": false
+      }
+    },
+    "rich_text_bxYjtb": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_hKtT6h": {
+          "type": "heading",
+          "settings": {
+            "title": "FAQ`S - Eventuell wird deine Frage hier schon beantwortet!"
+          }
+        }
+      },
+      "block_order": [
+        "heading_hKtT6h"
+      ],
+      "settings": {
+        "align_text": "left",
+        "narrow_column": true,
+        "divider": true
+      }
+    },
+    "faq_KUdQCf": {
+      "type": "faq",
+      "blocks": {
+        "rich_text_HT7f69": {
+          "type": "rich-text",
+          "settings": {
+            "title": "",
+            "text": "<p><strong>FRAGEN ZUR BESTELLUNG:</strong></p>",
+            "align_text": "left"
+          }
+        },
+        "question_8AKVMa": {
+          "type": "question",
+          "settings": {
+            "title": "Wann kommt meine Bestellung an?",
+            "text": "<p><em>Im Regelfall sollte Deine Sendung innerhalb von 1-3 Werktagen bei Dir eintreffen.<br/>Falls Deine Bestellung noch nicht angekommen ist, folge den folgenden Punkten:<br/>Bitte gib </em><a href=\"https://www.dhl.de/de/privatkunden/dhl-sendungsverfolgung.html\" title=\"https://www.dhl.de/de/privatkunden/dhl-sendungsverfolgung.html\"><em>HIER</em></a><em> Deine Sendungsnummer ein, die Du per E-Mail erhalten hast.<br/>Sollte Dein Paket laut der Sendungsverfolgung schon bei Dir angekommen sein, aber Du es nicht erhalten hast, wende Dich bitte an Unseren Kundenservice.<br/><br/>Telefon: </em><a href=\"tel:+497171 9988475\" title=\"tel:+497171 9988475\"><em>+497171 9988475</em></a><em><br/>Whatsapp: </em><a href=\"https://wa.me/+4915170106789\" title=\"https://wa.me/+4915170106789\"><em>+4915170106789</em></a><em><br/>E-Mail: </em><a href=\"mailto:shop@identim.de\" title=\"mailto:shop@identim.de\"><em>shop@identim.de</em></a></p>"
+          }
+        },
+        "question_fqXhek": {
+          "type": "question",
+          "settings": {
+            "title": "Ich habe keine Bestellbestätigung erhalten.",
+            "text": "<p><em>Keine Sorge. Das bedeutet nicht, dass wir keine Bestellung erhalten haben.<br/>Gründe hierfür könnten sein:<br/>Hast Du Deine richtige E-Mail Adresse hinterlegt?<br/>Wenn das nicht der Fall sein sollte, bitte benachrichtige Uns, sodass wir Deine E-Mail Adresse korrigieren und Dir erneut eine Bestellbestätigung zusenden können.<br/>Bitte siehe nach, ob die Bestellbestätigung sich eventuell in Deinem Spam/Jung-Mail Order befindet.<br/></em></p><p><em>Immer noch nicht gefunden?<br/>Dann wende Dich bitte an unseren Support.</em></p><p><em>Telefon: </em><a href=\"tel:+497171 9988475\" title=\"tel:+497171 9988475\"><em>+497171 9988475</em></a><em><br/>Whatsapp: </em><a href=\"https://wa.me/+4915170106789\" title=\"https://wa.me/+4915170106789\"><em>+4915170106789</em></a><em><br/>E-Mail: </em><a href=\"mailto:shop@identim.de\" title=\"mailto:shop@identim.de\"><em>shop@identim.de</em></a></p>"
+          }
+        },
+        "question_6t6Awj": {
+          "type": "question",
+          "settings": {
+            "title": "Mein Paket wurde noch nicht verschickt. Woran liegt das?",
+            "text": "<p><em>Bitte kontrolliere, ob Deine Adresse richtig oder fehlerlos hinterlegt worden ist.<br/>Eventuell wurde die Hausnummer vergessen.</em></p>"
+          }
+        },
+        "question_AA4PhP": {
+          "type": "question",
+          "settings": {
+            "title": "Kann ich meine Bestellung ändern oder stornieren?",
+            "text": "<p><em>Änderungen von Bestellungen sind leider nicht möglich.<br/>Der Kundenservice kann für Dich jedoch einzelne Positionen oder die gesamte Bestellung stornieren, sodass Du ganz einfach erneut Deinen gewünschten Artikel bestellen kannst. Solltest Du einen Rabattcode verwendet haben, aktivieren wir diesen gerne erneut für Dich. <br/>Eine Stornierung Deiner Bestellung ist jedoch nur möglich, solange sie noch nicht versendet wurde. Bitte kontaktiere hierfür den Kundenservice.<br/><br/>Telefon: </em><a href=\"tel:+497171 9988475\" title=\"tel:+497171 9988475\"><em>+497171 9988475</em></a><em><br/>Whatsapp: </em><a href=\"https://wa.me/+4915170106789\" title=\"https://wa.me/+4915170106789\"><em>+4915170106789</em></a><em><br/>E-Mail: </em><a href=\"mailto:shop@identim.de\" title=\"mailto:shop@identim.de\"><em>shop@identim.de</em></a></p>"
+          }
+        },
+        "rich_text_zd8jpC": {
+          "type": "rich-text",
+          "settings": {
+            "title": "",
+            "text": "<p><strong>VERSAND UND ZAHLUNGSMÖGLICHKEITEN:</strong></p>",
+            "align_text": "left"
+          }
+        },
+        "question_qBHYaJ": {
+          "type": "question",
+          "settings": {
+            "title": "Gibt es Versandkosten für Deutschland?",
+            "text": "<p><em>All unsere Kunden aus Deutschland genießen KOSTENLOSEN VERSAND & RÜCKVERSAND!<br/>Mehr Informationen hierzu findest Du </em><a href=\"https://identim.myshopify.com/pages/versand\" title=\"VERSAND\"><em>HIER</em></a></p>"
+          }
+        },
+        "question_QjzGen": {
+          "type": "question",
+          "settings": {
+            "title": "Ist eine Lieferung in die Schweiz möglich?",
+            "text": "<p>Ja, wir liefern auch in die Schweiz! Deine Bestellung wird bereits verzollt geliefert, sodass für dich keine zusätzlichen Zollformalitäten anfallen.</p>"
+          }
+        },
+        "question_xEzzDL": {
+          "type": "question",
+          "settings": {
+            "title": "In welche Länder liefert ihr noch?",
+            "text": "<p><a href=\"https://identim.de/pages/versandbedingungen\" title=\"Versand und Retoure\"><em>HIER</em></a><em> findest Du alle Länder in die wir liefern!</em></p>"
+          }
+        },
+        "rich_text_4yt8PY": {
+          "type": "rich-text",
+          "settings": {
+            "title": "",
+            "text": "<p><strong>MEINE BESTELLUNG IST FALSCH/DEFEKT ODER UNVOLLSTÄNDIG:</strong></p>",
+            "align_text": "left"
+          }
+        },
+        "question_HnHQBU": {
+          "type": "question",
+          "settings": {
+            "title": "Ich habe den Falschen Artikel erhalten - Was soll ich tun?",
+            "text": "<p><em>Setze Dich mit Unserem Kundenservice in Verbindung.<br/></em><em><strong>WICHTIG:</strong></em><em> Bitte teile uns folgende Punkte in Deiner Nachricht mit: Name, Bestellnummer und ein Foto des falschen/defekten Artikels.<br/><br/>Telefon: </em><a href=\"tel:+497171 9988475\" title=\"tel:+497171 9988475\"><em>+497171 9988475</em></a><em><br/>Whatsapp: </em><a href=\"https://wa.me/+4915170106789\" title=\"https://wa.me/+4915170106789\"><em>+4915170106789</em></a><em><br/>E-Mail: </em><a href=\"mailto:shop@identim.de\" title=\"mailto:shop@identim.de\"><em>shop@identim.de</em></a></p>"
+          }
+        },
+        "question_qmqJqe": {
+          "type": "question",
+          "settings": {
+            "title": "Mein Schmuckstück ist defekt. Ich möchte meine Garantieanspruch geltend machen.",
+            "text": "<p><em>Das ist kein Problem!<br/>Bitte gehe folgend vor:</em></p><ul><li><em>Setzte Dich mit Unserem Kundenservice in Verbindung</em></li><li><em>Bitte gib in der Nachricht folgende Punkte an: Name, Bestellnummer und ein Foto des defekten Schmuckstücks.</em></li><li><em>Wie es weitergeht, teilt Dir dann der Kundenservice mit.<br/></em></li></ul><p><em>Telefon: </em><a href=\"tel:+497171 9988475\" title=\"tel:+497171 9988475\"><em>+497171 9988475</em></a><em><br/>Whatsapp: </em><a href=\"https://wa.me/+4915170106789\" title=\"https://wa.me/+4915170106789\"><em>+4915170106789</em></a><em><br/>E-Mail: </em><a href=\"mailto:shop@identim.de\" title=\"mailto:shop@identim.de\"><em>shop@identim.de</em></a></p>"
+          }
+        },
+        "question_eVKFnp": {
+          "type": "question",
+          "settings": {
+            "title": "Der Inhalt in meinem Paket fehlt. Wie gehe ich nun vor?",
+            "text": "<p><em>Setze Dich mit Unserem Kundenservice in Verbindung.<br/><br/>Telefon: </em><a href=\"tel:+497171 9988475\" title=\"tel:+497171 9988475\"><em>+497171 9988475</em></a><em><br/>Whatsapp: </em><a href=\"https://wa.me/+4915170106789\" title=\"https://wa.me/+4915170106789\"><em>+4915170106789</em></a><em><br/>E-Mail: </em><a href=\"mailto:shop@identim.de\" title=\"mailto:shop@identim.de\"><em>shop@identim.de</em></a><em><br/><br/>WICHTIG: Bitte gib in der Nachricht folgende Punkte an: Name, Bestellnummer und ein Bild vom Paket.</em></p>"
+          }
+        },
+        "rich_text_xXc9Bi": {
+          "type": "rich-text",
+          "settings": {
+            "title": "",
+            "text": "<p><strong>GRAVUREN:</strong></p>",
+            "align_text": "left"
+          }
+        },
+        "question_GRAXrY": {
+          "type": "question",
+          "settings": {
+            "title": "Welche Schriftarten gibt es?",
+            "text": "<p><em>Wir haben 12 Schriftarten für Euch zur Verfügung. Diese kannst Du wählen nach dem Du in dem Bedienfeld ausgewählt hast welche Seiten Deines Schmuckstücks graviert werden sollen.</em></p>"
+          }
+        },
+        "question_Hmpthf": {
+          "type": "question",
+          "settings": {
+            "title": "Wo kann ich eine Vorschau meiner Gravur sehen?",
+            "text": "<p><em>Deine Persönliche Gravur wird Dir als Vorschau in dem Gravur Textfeld angezeigt! Sobald Du die Schriftart änderst, ändert sich auch die Schrift in dem Feld in die gewählte Schriftart. So kannst Du sehen wie es dann am Ende aussehen wird.</em></p>"
+          }
+        },
+        "question_GatbiN": {
+          "type": "question",
+          "settings": {
+            "title": "Kann man gravierte Schmuckstücke zurück schicken?",
+            "text": "<p><em>Leider sind gravierte Schmuckstücke, von der Rückgabe ausgenommen und können nicht zurück gesendet werden.</em></p>"
+          }
+        },
+        "question_iEnG9f": {
+          "type": "question",
+          "settings": {
+            "title": "Ich weiß nicht ob mir der Schmuck gefällt, was tun?",
+            "text": "<p><em>Gerne kannst Du, wenn Du Dir unsicher bist ob Dir der Schmuck gefällt, es ohne Gravur bestellen und kostenlos zurück senden und es erneut aber diesmal mit Gravur bestellen. So findest du am besten heraus ob Du es auch behalten möchtest.</em></p>"
+          }
+        },
+        "question_gUmeRc": {
+          "type": "question",
+          "settings": {
+            "title": "Wie und in welcher Größe wird meine Gravur platziert?",
+            "text": "<p><em>Wir passen die Größe der Schrift auf das bestellte Schmuckstück an und stellen so sicher, dass es stimmig aussieht. Auch werden zu lange Texte getrennt und auf zwei oder mehr Zeilen graviert. Falls Du dir unsicher bis kannst du uns gerne kontaktieren und wir besprechen wie Dein Text am besten graviert wird.</em></p>"
+          }
+        },
+        "question_AjFH79": {
+          "type": "question",
+          "settings": {
+            "title": "Ich habe einen speziellen Gravur Wunsch!",
+            "text": "<p><em>Falls Du einen speziellen Gravur Wunsch hast, kannst Du uns gerne per WhatsApp oder Email kontaktieren! Sende uns einfach eine kleine Zeichnung zu und wir schauen was im Rahmen der Möglichkeiten liegt. Verschiedene Formen, Striche und weiteres ist alles möglich 😊.</em></p>"
+          }
+        },
+        "rich_text_FwfJpj": {
+          "type": "rich-text",
+          "settings": {
+            "title": "",
+            "text": "<p><strong>RÜCKSENDUNG & RÜCKERSTATTUNG:</strong></p>",
+            "align_text": "left"
+          }
+        },
+        "question_EbVM8j": {
+          "type": "question",
+          "settings": {
+            "title": "Kann ich meine Bestellung zurück senden?",
+            "text": "<p><em>Selbstverständlich ist das möglich. Falls Dir Dein Schmuckstück nicht gefällt kannst Du Innerhalb von 30 Tagen deine Bestellung zurück senden und wir erstatten wir den vollen Betrag.<br/>Mehr Informationen dazu findest Du </em><a href=\"https://identim.myshopify.com/pages/ruckversand\" title=\"Rückversand\"><em>HIER</em></a></p>"
+          }
+        },
+        "question_XEXAdn": {
+          "type": "question",
+          "settings": {
+            "title": "Habt Ihr meine Rücksendung schon erhalten?",
+            "text": "<p><em>Wenn Du Dein Paket ordnungsgemäß an Uns geschickt hast, werden wir Dir nach Erhalt der Ware, den Kaufbetrag innerhalb von 2 Tagen erstatten. Der Betrag wird Dir mit der Zahlungsart gutgeschrieben, die Du bei Deiner Bestellung verwendet hast.<br/><br/>Mit Deiner Sendungsnummer Deiner Retoure kannst Du </em><a href=\"https://www.dhl.de/de/privatkunden/dhl-sendungsverfolgung.html\" title=\"https://www.dhl.de/de/privatkunden/dhl-sendungsverfolgung.html\"><em>HIER</em></a><em> einsehen, wo sich das Paket befindet.<br/><br/></em><em><strong>WICHTIG:</strong></em><em> Bitte beachte, dass Du Dein Rücksendeschein immer gut aufbewahrst, bis die Erstattung erfolgt ist.</em></p>"
+          }
+        },
+        "question_gLqmn8": {
+          "type": "question",
+          "settings": {
+            "title": "Wie tausche ich meinen Artikel in eine andere Länge/Größe um?",
+            "text": "<p><em>Hierfür bitten wir dich deine Bestellung regulär zurück zu senden und eine neue Bestellung für deine Gewünschte Länge/Größe aufzugeben.</em></p>"
+          }
+        },
+        "rich_text_cN3zNU": {
+          "type": "rich-text",
+          "settings": {
+            "title": "",
+            "text": "<p><strong>FRAGEN ZU GESCHENKGUTSCHEINEN:</strong></p>",
+            "align_text": "left"
+          }
+        },
+        "question_VT6pfJ": {
+          "type": "question",
+          "settings": {
+            "title": "Wie lange ist mein Geschenkgutschein gültig",
+            "text": "<p><em>Unsere Gutscheine sind ab Kauf 3 Jahre gültig.</em></p>"
+          }
+        },
+        "question_Rmz4Jp": {
+          "type": "question",
+          "settings": {
+            "title": "Muss ich direkt den ganzen Wert des Gutscheines einlösen?",
+            "text": "<p><em>Nein, der Rechnungsbetrag wird von Deinem Gutschein Wert abgezogen. Der Restbetrag bleibt bestehen und ist bei Deinem nächsten Einkauf mit dem Code einlösbar.</em></p>"
+          }
+        },
+        "question_fb8dGj": {
+          "type": "question",
+          "settings": {
+            "title": "Kann ich meine Rückgaberecht geltend machen, obwohl ich mit einem Geschenkgutschein eingekauft habe?",
+            "text": "<p><em>Ja, der Betrag wird Dir dann wieder auf Deinen Gutschein gutgeschrieben.</em></p>"
+          }
+        },
+        "rich_text_cy34M4": {
+          "type": "rich-text",
+          "settings": {
+            "title": "",
+            "text": "<p><strong>FRAGEN ZU RABATTEN:</strong></p>",
+            "align_text": "left"
+          }
+        },
+        "question_bNdj4P": {
+          "type": "question",
+          "settings": {
+            "title": "Wieso funktioniert mein Rabattcode nicht?",
+            "text": "<p><em>Gründe hierfür könnten sein:</em></p><ul><li><em>Vergewissere Dich, dass der Rabattcode nicht auf bestimmte Produkte oder Kategorien ausgestellt ist.</em></li><li><em>Der Welcome Rabatt, bei der Newsletter Anmeldung, ist nur einmal verwendbar.</em></li><li><em>Die Gültigkeit des Codes ist abgelaufen.</em></li></ul>"
+          }
+        },
+        "question_6AP3dJ": {
+          "type": "question",
+          "settings": {
+            "title": "Ich habe vergessen meinen Rabattcode einzulösen",
+            "text": "<p><em>Bitte wende Dich in diesem Fall an unseren Kundenservice.<br/><br/>Telefon: </em><a href=\"tel:+497171 9988475\" title=\"tel:+497171 9988475\"><em>+497171 9988475</em></a><em><br/>Whatsapp: </em><a href=\"https://wa.me/+4915170106789\" title=\"https://wa.me/+4915170106789\"><em>+4915170106789</em></a><em><br/>E-Mail: </em><a href=\"mailto:shop@identim.de\" title=\"mailto:shop@identim.de\"><em>shop@identim.de</em></a></p>"
+          }
+        },
+        "question_NJFLHx": {
+          "type": "question",
+          "settings": {
+            "title": "Ich habe mich für den Newsletter angemeldet aber habe keinen Rabattcode erhalten. Woran liegt das?",
+            "text": "<p><em>Es tut uns sehr leid, dass Du keinen Code erhalten hast!</em></p><ul><li><em>Bitte kontrolliere Deinen Spam Ordner. Eventuell hat die Email sich dort versteckt.</em></li><li><em>Bitte stelle sicher, dass Du nach Deiner Anmeldung die E-Mail mit dem Betreff: \"Bestätige, dass Du E-Mail-Marketing erhalten möchtest.\" geöffnet hast und auf den Button \"Abonnieren\" geklickt hast. Erst wenn Du auf die Bestätigungsseite weitergeleitet wirst, hast Du Deine Anmeldung erfolgreich abgeschlossen.</em></li></ul><p><em>Falls Du an diesem Punkt immer noch keinen Rabattcode erhalten hast, bitte wende Dich an Unseren Kundenservice.</em></p><p><em>Telefon: </em><a href=\"tel:+497171 9988475\" title=\"tel:+497171 9988475\"><em>+497171 9988475</em></a><em><br/>Whatsapp: </em><a href=\"https://wa.me/+4915170106789\" title=\"https://wa.me/+4915170106789\"><em>+4915170106789</em></a><em><br/>E-Mail: </em><a href=\"mailto:shop@identim.de\" title=\"mailto:shop@identim.de\"><em>shop@identim.de</em></a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "rich_text_HT7f69",
+        "question_8AKVMa",
+        "question_fqXhek",
+        "question_6t6Awj",
+        "question_AA4PhP",
+        "rich_text_zd8jpC",
+        "question_qBHYaJ",
+        "question_QjzGen",
+        "question_xEzzDL",
+        "rich_text_4yt8PY",
+        "question_HnHQBU",
+        "question_qmqJqe",
+        "question_eVKFnp",
+        "rich_text_xXc9Bi",
+        "question_GRAXrY",
+        "question_Hmpthf",
+        "question_GatbiN",
+        "question_iEnG9f",
+        "question_gUmeRc",
+        "question_AjFH79",
+        "rich_text_FwfJpj",
+        "question_EbVM8j",
+        "question_XEXAdn",
+        "question_gLqmn8",
+        "rich_text_cN3zNU",
+        "question_VT6pfJ",
+        "question_Rmz4Jp",
+        "question_fb8dGj",
+        "rich_text_cy34M4",
+        "question_bNdj4P",
+        "question_6AP3dJ",
+        "question_NJFLHx"
+      ],
+      "custom_css": [],
+      "settings": {
+        "title": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich-text",
+    "form",
+    "rich_text_aQqeqX",
+    "text_columns_CQYtwy",
+    "rich_text_bxYjtb",
+    "faq_KUdQCf"
+  ]
+}

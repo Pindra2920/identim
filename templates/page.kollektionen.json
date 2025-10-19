@@ -1,0 +1,262 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "85111a5f-0491-4469-9aa6-5ef1ef49dc5a": {
+      "type": "rich-text",
+      "blocks": {
+        "template--17985081508106__85111a5f-0491-4469-9aa6-5ef1ef49dc5a-heading-1": {
+          "type": "heading",
+          "settings": {
+            "title": "Alle Kollektionen"
+          }
+        }
+      },
+      "block_order": [
+        "template--17985081508106__85111a5f-0491-4469-9aa6-5ef1ef49dc5a-heading-1"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "divider": false
+      }
+    },
+    "8bc9f0eb-ea81-4b71-be9b-cb6bb5f61553": {
+      "type": "promo-grid",
+      "blocks": {
+        "bcfe5b28-19a1-402f-a6c2-0d0ddecdee66": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "NEU",
+            "heading": "Future of brilliance collection",
+            "textarea": "Luxus neu definiert - Lab Diamanten gefasst in 585 Gold mit einem eleganten Stoffarmband.",
+            "cta_text1": "jetzt ansehen",
+            "cta_link1": "shopify://collections/future-of-brilliance",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/2.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 600,
+            "text_size": 80,
+            "text_align": "vertical-bottom horizontal-left",
+            "focal_point": "top",
+            "color_accent": "#ffffff",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_XUVPqa": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "Signature Collection",
+            "textarea": "Einfache und dennoch Aussagekraft Design mit unserer Signatare Collection",
+            "cta_text1": "jetzt ansehen",
+            "cta_link1": "shopify://collections/signature-collection",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/20240731-DSC07202-Verbessert-SR-3_KLEINER_1.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 600,
+            "text_size": 80,
+            "text_align": "vertical-bottom horizontal-left",
+            "focal_point": "top",
+            "color_accent": "#ffffff",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_pEtQNK": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "Minimal Collection",
+            "textarea": "4 neue Ketten und Armbänder Modelle. Minimalistisch tragen Sie nicht zu dick auf und werten jedes Outfit dezent auf.",
+            "cta_text1": "jetzt ansehen",
+            "cta_link1": "shopify://collections/minimalistic-cc",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/FLASH_SALE_10_3.png",
+            "video_url": "",
+            "width": "50",
+            "height": 600,
+            "text_size": 80,
+            "text_align": "vertical-bottom horizontal-left",
+            "focal_point": "top",
+            "color_accent": "#ffffff",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_HTkbfy": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "art nouveau",
+            "textarea": "An die Jugendstil Zeit angelehnt mit Rosen & den typisch verspielten Elementen verzierte Schmuckstücke.",
+            "cta_text1": "jetzt ansehen",
+            "cta_link1": "shopify://collections/art-nouveau-collection",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/DSC02174-Verbessert-RD_1.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 600,
+            "text_size": 80,
+            "text_align": "vertical-bottom horizontal-left",
+            "focal_point": "top",
+            "color_accent": "#ffffff",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "template--17985081508106__8bc9f0eb-ea81-4b71-be9b-cb6bb5f61553-advanced-1": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "99 Collection",
+            "textarea": "Eine Mischung aus 3 neuen Halsketten und Armband Modellen + ganz neuen Ring Designs.",
+            "cta_text1": "jetzt ansehen",
+            "cta_link1": "shopify://collections/99-collektion",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/DSC02788-Verbessert-RD.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 600,
+            "text_size": 80,
+            "text_align": "vertical-bottom horizontal-left",
+            "focal_point": "bottom",
+            "color_accent": "#ffffff",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "612acc98-9a24-4aed-8283-37b78b69f77e": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "Basic Chain Collection",
+            "textarea": "Große Auswahl an Ketten ohne Anhänger. Ob etwas breiter oder sehr fein und minimalistisch.",
+            "cta_text1": "jetzt ansehen",
+            "cta_link1": "shopify://collections/herren-halsketten",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/DSC01063-Verbessert-RD.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 600,
+            "text_size": 80,
+            "text_align": "vertical-bottom horizontal-left",
+            "focal_point": "center",
+            "color_accent": "#ffffff",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "a744f28e-811e-4d10-b59e-a9ad2b74d487": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "Pendant Collection",
+            "textarea": "Unsere größte Anhänger Kollektion mit über 46 Anhängern. Inklusive Kette vervollständigen Sie dein Outfit.",
+            "cta_text1": "jetzt ansehen",
+            "cta_link1": "shopify://collections/new-arrivals-herren",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/DSC02622-Verbessert-RD.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 600,
+            "text_size": 80,
+            "text_align": "vertical-bottom horizontal-left",
+            "focal_point": "bottom",
+            "color_accent": "#ffffff",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "de8b76cd-9a3f-48e2-83c1-df65093dac93": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "Faith Collection",
+            "textarea": "Die größte Kreuz Kollektion auf dem Markt. Kreuze aus Silber & Gold jetzt bei identim finden und shoppen.",
+            "cta_text1": "jetzt ansehen",
+            "cta_link1": "shopify://collections/faith-collection",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/DSC7026_-_Kopie.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 600,
+            "text_size": 80,
+            "text_align": "vertical-bottom horizontal-left",
+            "focal_point": "center",
+            "color_accent": "#ffffff",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "37532af2-4637-4f96-8b71-03435af9ff09": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "Autumn Collection",
+            "textarea": "Wunderschöne neue Anhänger aus 925 Sterlingsilber mit rhodium oder 18 Karat Gold finish.",
+            "cta_text1": "jetzt ansehen",
+            "cta_link1": "shopify://collections/autumn-collection",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/67074_2.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 600,
+            "text_size": 80,
+            "text_align": "vertical-bottom horizontal-left",
+            "focal_point": "bottom",
+            "color_accent": "#ffffff",
+            "boxed": false,
+            "framed": false
+          }
+        }
+      },
+      "block_order": [
+        "bcfe5b28-19a1-402f-a6c2-0d0ddecdee66",
+        "advanced_XUVPqa",
+        "advanced_pEtQNK",
+        "advanced_HTkbfy",
+        "template--17985081508106__8bc9f0eb-ea81-4b71-be9b-cb6bb5f61553-advanced-1",
+        "612acc98-9a24-4aed-8283-37b78b69f77e",
+        "a744f28e-811e-4d10-b59e-a9ad2b74d487",
+        "de8b76cd-9a3f-48e2-83c1-df65093dac93",
+        "37532af2-4637-4f96-8b71-03435af9ff09"
+      ],
+      "settings": {
+        "full_width": false,
+        "gutter_size": 20,
+        "space_above": false,
+        "space_below": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "85111a5f-0491-4469-9aa6-5ef1ef49dc5a",
+    "8bc9f0eb-ea81-4b71-be9b-cb6bb5f61553"
+  ]
+}

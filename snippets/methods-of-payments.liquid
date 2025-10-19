@@ -1,0 +1,16 @@
+<div class="methods-of-payment text-center {{classname}}">
+  {% comment %}
+    <img src="{{ 'paypal' | payment_type_img_url }}" alt="paypal" />
+    <img src="{{ 'master' | payment_type_img_url }}" alt="master" />
+    <img src="{{ 'visa' | payment_type_img_url }}" alt="visa" />
+    <img src="{{ 'american_express' | payment_type_img_url }}" alt="american_express" />
+    <img src="{{ 'klarna' | payment_type_img_url }}" alt="klarna" />
+    <img src="{{ 'apple_pay' | payment_type_img_url }}" alt="apple_pay" />
+  {% endcomment %}
+  {{ 'paypal' | payment_type_svg_tag }}
+  {{ 'master' | payment_type_svg_tag }}
+  {{ 'visa' | payment_type_svg_tag }}
+  {{ 'american_express' | payment_type_svg_tag }}
+  {{ 'klarna' | payment_type_svg_tag }}
+  {{ 'apple_pay' | payment_type_svg_tag }}
+</div>

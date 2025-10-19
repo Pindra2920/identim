@@ -1,0 +1,82 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "0e006c6f-c2c2-45e6-9032-2f5e96585c73": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_YY8nyq": {
+          "type": "heading",
+          "settings": {
+            "title": "B2B Lösungen"
+          }
+        },
+        "text_K7Bknj": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Sind Sie auf der Suche nach einem starken und zuverlässigen Partner im Schmuckbereich für Ihren Store? Dann sind Sie bei uns genau richtig! Als etablierte Schmuckmarke mit langjähriger Erfahrung bieten wir nicht nur einzigartige Designs, sondern auch eine Reihe von Vorteilen, die Ihren Store bereichern werden:<br/><br/><strong>Exklusivität</strong>: Unsere Schmuckstücke sind einzigartig und exklusiv. Wir bieten Designs, die Sie nirgendwo anders finden, was Ihrem Store einen Wettbewerbsvorteil verschafft und Ihre Kunden begeistert.<br/><br/><strong>Hochwertige Qualität</strong>: Wir legen großen Wert auf Qualität und Langlebigkeit. Unsere Produkte werden aus erstklassigen Materialien gefertigt und unterliegen strengen Qualitätskontrollen, um sicherzustellen, dass Ihre Kunden nur das Beste erhalten.<br/><br/><strong>Trendbewusstsein</strong>: Unsere Designs sind nicht nur einzigartig, sondern auch am Puls der Zeit. Wir beobachten ständig die neuesten Trends, um sicherzustellen, dass unsere Kollektionen modern und ansprechend bleiben.<br/><br/><strong>Faires Preis-Leistungs-Verhältnis</strong>: Trotz der Verwendung von Premium-Materialien und -Techniken bieten wir unsere Produkte zu fairen Preisen an. Dies ermöglicht es Ihnen, Qualität zu einem erschwinglichen Preis anzubieten und gleichzeitig eine gesunde Gewinnmarge zu erzielen.<br/><br/><strong>Professionelle Unterstützung und Präsentationsberatung</strong>: Unser erfahrenes Team steht Ihnen nicht nur bei der Auswahl der richtigen Produkte zur Seite, sondern unterstützt Sie auch bei der optimalen Präsentation in Ihrem Store. Wir bieten Beratung zur Warenpräsentation und Visual Merchandising-Strategien, um die Attraktivität unserer Schmuckstücke in Ihrem Geschäft zu maximieren und den Verkauf zu fördern.<br/><br/>Entdecken Sie mit uns die perfekte Ergänzung für Ihr Sortiment und heben Sie sich mit unseren exklusiven Schmuckstücken von der Konkurrenz ab!</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_YY8nyq",
+        "text_K7Bknj"
+      ],
+      "settings": {
+        "align_text": "left",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "featured_content_XzqRaD": {
+      "type": "featured-content",
+      "settings": {
+        "title": "",
+        "text": "<p>Unser B2b Shop befindet sich in der Zielgeraden! <br/>Bis dahin stehen wir gerne per Mail oder Telefon zur Verfügung.</p><p></p><p>Telefon: +49 7171 9988474</p><p>E-Mail: sales@identim.de</p>",
+        "link": "",
+        "link_text": "",
+        "align_text": "left",
+        "narrow_column": true,
+        "enlarge_text": false,
+        "divider": false
+      }
+    },
+    "168027690235d3d845": {
+      "type": "apps",
+      "blocks": {
+        "57477624-749e-4f73-b72a-7abff5b88323": {
+          "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/form-embed-block/2632fe16-c075-4321-a88b-50b567f42507",
+          "settings": {
+            "formId": "<div class=\"klaviyo-form-SuVFR9\"></div>"
+          }
+        }
+      },
+      "block_order": [
+        "57477624-749e-4f73-b72a-7abff5b88323"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "0e006c6f-c2c2-45e6-9032-2f5e96585c73",
+    "featured_content_XzqRaD",
+    "168027690235d3d845"
+  ]
+}

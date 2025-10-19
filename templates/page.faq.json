@@ -1,0 +1,295 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "faq": {
+      "type": "faq",
+      "blocks": {
+        "faq-0": {
+          "type": "rich-text",
+          "settings": {
+            "title": "FRAGEN ZUR BESTELLUNG",
+            "text": "",
+            "align_text": "left"
+          }
+        },
+        "faq-1": {
+          "type": "question",
+          "settings": {
+            "title": "Wie lange dauert die Lieferung?",
+            "text": "<p>In der Regel sollte deine Bestellung innerhalb von <strong>1-3 Werktagen</strong> bei dir eintreffen. Falls dein Paket länger benötigt, folge bitte diesen Schritten:</p><ol><li>Gib <a href=\"https://identim.de/pages/faq\"><strong>hier</strong></a> deine Sendungsnummer ein, die du per E-Mail von uns erhalten hast.</li><li>Laut Sendungsverfolgung wurde dein Paket zugestellt, aber du hast es nicht erhalten? Bitte kontaktiere unseren Kundenservice:</li></ol><p><strong>Telefon</strong>: +49 7171 9988475</p><p><strong>WhatsApp</strong>: +49 151 70106789</p><p><strong>E-Mail</strong>: <a>shop@identim.de</a></p><p>Wir kümmern uns um dein Anliegen!</p>"
+          }
+        },
+        "e7411467-5f3e-43b0-9e59-7263a25b0407": {
+          "type": "question",
+          "settings": {
+            "title": "Ich habe keine Bestellbestätigung erhalten.",
+            "text": "<p>Keine Sorge – das bedeutet nicht, dass deine Bestellung nicht bei uns eingegangen ist. Mögliche Gründe dafür könnten sein:</p><ol><li><strong>Falsche E-Mail-Adresse:</strong> Hast du vielleicht eine falsche E-Mail-Adresse angegeben? Melde dich bei uns, damit wir die Adresse korrigieren und dir die Bestellbestätigung erneut zusenden können.</li><li><strong>Spam-Ordner:</strong> Überprüfe bitte, ob die Bestellbestätigung in deinem Spam- oder Junk-Mail-Ordner gelandet ist.</li></ol><p>Immer noch nichts gefunden? Dann kontaktiere bitte unseren Support:</p><ul><li><strong>Telefon</strong>: +49 7171 9988475</li><li><strong>WhatsApp</strong>: +49 151 70106789</li><li><strong>E-Mail</strong>: <a>shop@identim.de</a></li></ul><p>Wir kümmern uns darum!</p>"
+          }
+        },
+        "ffdc0dc6-66ee-4438-be0b-4162d1056a35": {
+          "type": "question",
+          "settings": {
+            "title": "Mein Paket wurde noch nicht verschickt. Woran liegt das?",
+            "text": "<p>Bitte überprüfe, ob deine Adresse korrekt und vollständig hinterlegt wurde. Häufige Fehlerquellen sind:</p><ul><li><strong>Fehlende Hausnummer:</strong> Wurde die Hausnummer vergessen?</li><li><strong>Falsche Adressangaben:</strong> Kontrolliere, ob alle Angaben fehlerfrei sind.</li></ul><p>Solltest du unsicher sein oder Unterstützung benötigen, melde dich gerne bei unserem Kundenservice:</p><ul><li><strong>Telefon</strong>: +49 7171 9988475</li><li><strong>WhatsApp</strong>: +49 151 70106789</li><li><strong>E-Mail</strong>: <a>shop@identim.de</a></li></ul><p>Wir helfen dir schnell weiter!</p>"
+          }
+        },
+        "521323ba-29d3-44dd-98ed-26bf084d24f1": {
+          "type": "question",
+          "settings": {
+            "title": "Kann ich meine Bestellung ändern oder stornieren?",
+            "text": "<p>Eine Änderung deiner Bestellung ist leider nicht möglich. Aber keine Sorge: Unser Kundenservice kann einzelne Artikel oder die gesamte Bestellung für dich stornieren, sodass du deine gewünschten Artikel einfach neu bestellen kannst.</p><p>Falls du bei deiner ursprünglichen Bestellung einen Rabattcode verwendet hast, aktivieren wir diesen gerne erneut für dich.</p><p><strong>Wichtig:</strong> Eine Stornierung ist nur möglich, solange deine Bestellung noch nicht versendet wurde. Bitte kontaktiere dafür unseren Kundenservice:</p><ul><li><strong>Telefon</strong>: +49 7171 9988475</li><li><strong>WhatsApp</strong>: +49 151 70106789</li><li><strong>E-Mail</strong>: <a>shop@identim.de</a></li></ul><p>Wir helfen dir gerne weiter!</p>"
+          }
+        },
+        "74944404-aa77-4dd4-87b8-607339ee3e36": {
+          "type": "rich-text",
+          "settings": {
+            "title": "VERSAND UND ZAHLUNGSMÖGLICHKEITEN",
+            "text": "",
+            "align_text": "left"
+          }
+        },
+        "2788d8f0-61de-455f-91f3-8a55e35ac2d3": {
+          "type": "question",
+          "settings": {
+            "title": "Fallen Versandkosten innerhalb Deutschlands an?",
+            "text": "<p>Für alle unsere Kunden in Deutschland ist der Versand <strong>kostenlos</strong> – und auch der Rückversand ist für dich gratis!</p><p>Weitere Informationen findest du <a href=\"https://identim.de/pages/faq\"><strong>hier</strong></a>.</p>"
+          }
+        },
+        "03015450-eb3b-4f88-b337-06aca43a3d35": {
+          "type": "question",
+          "settings": {
+            "title": "Ist eine Lieferung in die Schweiz möglich?",
+            "text": "<p>Ja, wir liefern auch in die Schweiz! Deine Bestellung wird bereits verzollt geliefert, sodass für dich keine zusätzlichen Zollformalitäten anfallen.</p>"
+          }
+        },
+        "207e11c5-2193-44e5-bcbb-4e47bb4d0264": {
+          "type": "question",
+          "settings": {
+            "title": "In welche Länder liefert ihr?",
+            "text": "<p>Wir liefern in viele Länder weltweit. Eine vollständige Liste aller Lieferländer findest du <a href=\"https://identim.de/pages/faq\"><strong>hier</strong></a>.</p>"
+          }
+        },
+        "175e6974-38ab-4175-bd7d-745a5e89a898": {
+          "type": "rich-text",
+          "settings": {
+            "title": "MEINE BESTELLUNG IST FALSCH/DEFEKT ODER UNVOLLSTÄNDIG",
+            "text": "",
+            "align_text": "left"
+          }
+        },
+        "ad6e7c0f-c917-4d34-80b7-de026da343bf": {
+          "type": "question",
+          "settings": {
+            "title": "Ich habe den falschen Artikel erhalten – was kann ich tun?",
+            "text": "<p>Bitte kontaktiere unseren Kundenservice, damit wir das Problem schnell lösen können.</p><p><strong>Wichtig:</strong> Teile uns in deiner Nachricht folgende Informationen mit:</p><ul><li>Deinen Namen</li><li>Deine Bestellnummer</li><li>Ein Foto des falschen Artikels</li></ul><p>So erreichst du uns:</p><ul><li><strong>Telefon</strong>: +49 7171 9988475</li><li><strong>WhatsApp</strong>: +49 151 70106789</li><li><strong>E-Mail</strong>: <a>shop@identim.de</a></li></ul><p>Wir kümmern uns um dein Anliegen!</p>"
+          }
+        },
+        "f6dd3f1f-6b51-4bb5-9117-50d4350e00ca": {
+          "type": "question",
+          "settings": {
+            "title": "Mein Schmuckstück ist defekt – wie mache ich meinen Garantieanspruch geltend?",
+            "text": "<p>Kein Problem, wir kümmern uns darum! Bitte folge diesen Schritten:</p><ol><li>Kontaktiere unseren Kundenservice.</li><li>Gib in deiner Nachricht folgende Informationen an.</li></ol><ul><li>Deinen Namen</li><li>Deine Bestellnummer</li><li>Ein Foto des defekten Schmuckstücks</li></ul><p>Unser Kundenservice wird dir anschließend alle weiteren Schritte mitteilen.</p><p>So erreichst du uns:</p><ul><li><strong>Telefon</strong>: +49 7171 9988475</li><li><strong>WhatsApp</strong>: +49 151 70106789</li><li><strong>E-Mail</strong>: <a>shop@identim.de</a></li></ul><p>Wir sorgen dafür, dass dein Anliegen schnell gelöst wird!</p>"
+          }
+        },
+        "e675dfda-80a9-4865-8d3a-f0fb8ef1dc1d": {
+          "type": "question",
+          "settings": {
+            "title": "Der Inhalt meines Pakets fehlt – was soll ich tun?",
+            "text": "<p>Falls etwas in deinem Paket fehlt, kontaktiere bitte umgehend unseren Kundenservice.</p><p><strong>Wichtig:</strong> Teile uns in deiner Nachricht folgende Informationen mit:</p><ul><li>Deinen Namen</li><li>Deine Bestellnummer</li><li>Ein Foto des Pakets (inklusive Verpackung)</li></ul><p>So erreichst du uns:</p><ul><li><strong>Telefon</strong>: +49 7171 9988475</li><li><strong>WhatsApp</strong>: +49 151 70106789</li><li><strong>E-Mail</strong>: <a>shop@identim.de</a></li></ul><p>Wir klären das Problem schnellstmöglich für dich!</p>"
+          }
+        },
+        "7c506948-54bb-47f7-a3f4-9951c3bb716d": {
+          "type": "rich-text",
+          "settings": {
+            "title": "GRAVUREN",
+            "text": "",
+            "align_text": "left"
+          }
+        },
+        "ca86c965-5a75-4a45-95e5-7f01b7abeec0": {
+          "type": "question",
+          "settings": {
+            "title": "Welche Schriftarten stehen zur Auswahl?",
+            "text": "<p>Wir bieten dir <strong>12 verschiedene Schriftarten</strong>, aus denen du wählen kannst. Sobald du im Bestellvorgang auswählst, welche Seite deines Schmuckstücks graviert werden soll, kannst du die gewünschte Schriftart bequem festlegen.</p>"
+          }
+        },
+        "90ca837a-0f33-4b35-a63d-3220a4468874": {
+          "type": "question",
+          "settings": {
+            "title": "Wo kann ich eine Vorschau meiner Gravur sehen?",
+            "text": "<p>Deine persönliche Gravur wird dir direkt im <strong>Gravur-Textfeld</strong> als Vorschau angezeigt. Ändere einfach die Schriftart, und die Vorschau im Feld passt sich automatisch an. So kannst du sehen, wie dein Schmuckstück später aussehen wird.</p>"
+          }
+        },
+        "7762d020-74b8-4ada-819c-3269bd3713fc": {
+          "type": "question",
+          "settings": {
+            "title": "Kann man gravierte Schmuckstücke zurückschicken?",
+            "text": "<p>Leider können gravierte Schmuckstücke nicht zurückgegeben werden, da sie individuell für dich angefertigt wurden.</p>"
+          }
+        },
+        "ab77ae5a-9089-44d5-83ac-36db43f22f1e": {
+          "type": "question",
+          "settings": {
+            "title": "Ich weiß nicht, ob mir der Schmuck gefällt – was kann ich tun?",
+            "text": "<p>Wenn du unsicher bist, bestelle den Schmuck zunächst <strong>ohne Gravur</strong>. So kannst du ihn in Ruhe ansehen und, falls er dir nicht gefällt, kostenlos zurücksenden. Gefällt er dir, kannst du ihn anschließend erneut bestellen – diesmal mit Gravur.</p>"
+          }
+        },
+        "cf248895-a65e-4c99-bbe7-6ca35ce3ea8e": {
+          "type": "question",
+          "settings": {
+            "title": "Wie und in welcher Größe wird meine Gravur platziert?",
+            "text": "<p>Die Größe der Schrift wird individuell an dein Schmuckstück angepasst, sodass sie perfekt darauf abgestimmt ist. Längere Texte werden bei Bedarf auf zwei oder mehr Zeilen aufgeteilt, um ein harmonisches Ergebnis zu gewährleisten.</p><p>Wenn du unsicher bist, kannst du uns gerne kontaktieren. Gemeinsam besprechen wir, wie dein Text am besten graviert werden kann.</p>"
+          }
+        },
+        "16972948-9e1d-4a66-990e-04c6584a1a93": {
+          "type": "question",
+          "settings": {
+            "title": "Ich habe einen speziellen Gravurwunsch – was kann ich tun?",
+            "text": "<p>Falls du einen besonderen Gravurwunsch hast, kontaktiere uns gerne per <strong>WhatsApp</strong> oder <strong>E-Mail</strong>. Sende uns einfach eine kleine Skizze oder Beschreibung, und wir prüfen, was möglich ist. Ob besondere Formen, Linien oder andere kreative Ideen – vieles ist umsetzbar! 😊</p><p>Hier erreichst du uns:</p><ul><li><strong>WhatsApp</strong>: +49 151 70106789</li><li><strong>E-Mail</strong>: <a>shop@identim.de</a></li></ul><p>Wir freuen uns auf deine Ideen!</p>"
+          }
+        },
+        "ad12b86a-5bdb-46c4-9812-fd023f823b47": {
+          "type": "rich-text",
+          "settings": {
+            "title": "RÜCKSENDUNG & RÜCKERSTATTUNG",
+            "text": "",
+            "align_text": "left"
+          }
+        },
+        "6428e9d2-9f1a-4c45-8f3c-a08b8c9f7220": {
+          "type": "question",
+          "settings": {
+            "title": "Kann ich meine Bestellung zurücksenden?",
+            "text": "<p>Selbstverständlich ist das möglich. Falls dir dein Schmuckstück nicht gefällt, kannst du es innerhalb von <strong>30 Tagen</strong> zurücksenden, und wir erstatten dir den vollen Betrag.</p><p>Weitere Informationen dazu findest du <a href=\"https://identim.de/pages/faq\"><strong>hier</strong></a>.</p>"
+          }
+        },
+        "37dd39c2-ef6b-45c8-8d3d-37828a5b1c18": {
+          "type": "question",
+          "settings": {
+            "title": "Habt ihr meine Rücksendung schon erhalten?",
+            "text": "<p>Wenn du dein Paket ordnungsgemäß an uns zurückgeschickt hast, erstatten wir dir den Kaufbetrag innerhalb von <strong>2 Tagen</strong>, nachdem wir die Ware erhalten haben. Der Betrag wird dir über die gleiche Zahlungsart gutgeschrieben, die du bei deiner Bestellung verwendet hast.</p><p>Mit deiner Sendungsnummer kannst du <a href=\"https://identim.de/pages/faq\"><strong>hier</strong></a> den Status deiner Retoure einsehen.</p><p><strong>Wichtig:</strong> Bitte bewahre den Rücksendeschein gut auf, bis die Erstattung abgeschlossen ist.</p>"
+          }
+        },
+        "1ec75f29-ef85-4884-a90e-af8d6d75e99f": {
+          "type": "question",
+          "settings": {
+            "title": "Wie tausche ich meinen Artikel in eine andere Länge oder Größe um?",
+            "text": "<p>Um einen Artikel in eine andere Länge oder Größe umzutauschen, sende bitte deine Bestellung regulär zurück und gib eine neue Bestellung für die gewünschte Länge oder Größe auf.</p><p>Weitere Informationen zur Rücksendung findest du <a href=\"https://identim.de/pages/faq\"><strong>hier</strong></a>.</p>"
+          }
+        },
+        "bade549b-f2a8-4fd5-b841-ab38536edcac": {
+          "type": "rich-text",
+          "settings": {
+            "title": "FRAGEN ZU GESCHENKGUTSCHEINEN",
+            "text": "",
+            "align_text": "left"
+          }
+        },
+        "8b5859e7-87db-4a60-9c72-adea24c242e6": {
+          "type": "question",
+          "settings": {
+            "title": "Wie lange ist mein Geschenkgutschein gültig",
+            "text": "<p><em>Unsere Gutscheine sind ab Kauf 3 Jahre gültig.</em></p>"
+          }
+        },
+        "6cdecab7-2e24-49d7-9aeb-854797b95b99": {
+          "type": "question",
+          "settings": {
+            "title": "Muss ich den gesamten Wert meines Gutscheins auf einmal einlösen?",
+            "text": "<p>Nein, das ist nicht nötig. Der Rechnungsbetrag wird einfach vom Wert deines Gutscheins abgezogen. Der verbleibende Restbetrag bleibt bestehen und kann bei deinem nächsten Einkauf mit dem gleichen Code eingelöst werden.</p>"
+          }
+        },
+        "6726c50c-43d4-40b3-a0dc-15333908cef8": {
+          "type": "question",
+          "settings": {
+            "title": "Kann ich mein Rückgaberecht nutzen, wenn ich mit einem Geschenkgutschein bezahlt habe?",
+            "text": "<p>Ja, das ist möglich! Der Betrag wird dir in diesem Fall wieder auf deinen Geschenkgutschein gutgeschrieben.</p>"
+          }
+        },
+        "cc33b80b-94e3-4884-a773-24520d86bfdf": {
+          "type": "rich-text",
+          "settings": {
+            "title": "FRAGEN ZU RABATTEN",
+            "text": "",
+            "align_text": "left"
+          }
+        },
+        "306d5caf-97c1-4670-a0a1-c0f7e17a0571": {
+          "type": "question",
+          "settings": {
+            "title": "Warum funktioniert mein Rabattcode nicht?",
+            "text": "<p>Das kann verschiedene Gründe haben:</p><ol><li><strong>Einschränkungen:</strong> Überprüfe, ob der Rabattcode nur für bestimmte Produkte oder Kategorien gilt.</li><li><strong>Welcome-Rabatt:</strong> Der Willkommensrabatt für die Newsletter-Anmeldung kann nur einmal verwendet werden.</li><li><strong>Ablaufdatum:</strong> Der Rabattcode könnte abgelaufen sein.</li></ol><p>Falls du weiterhin Probleme hast, melde dich gerne bei uns! 😊</p>"
+          }
+        },
+        "b8acf51d-55d7-4971-a84d-9e24e107f38c": {
+          "type": "question",
+          "settings": {
+            "title": "Ich habe vergessen, meinen Rabattcode einzulösen – was kann ich tun?",
+            "text": "<p>Kein Problem! Bitte kontaktiere unseren Kundenservice, und wir prüfen, wie wir dir weiterhelfen können.</p><ul><li><strong>Telefon</strong>: +49 7171 9988475</li><li><strong>WhatsApp</strong>: +49 151 70106789</li><li><strong>E-Mail</strong>: <a>shop@identim.de</a></li></ul><p>Wir kümmern uns gerne um dein Anliegen!</p>"
+          }
+        },
+        "f4cad061-3843-457d-a765-53c9cb5566ae": {
+          "type": "question",
+          "settings": {
+            "title": "Ich habe mich für den Newsletter angemeldet, aber keinen Rabattcode erhalten – woran liegt das?",
+            "text": "<p>Es tut uns leid, dass du deinen Rabattcode nicht erhalten hast! Hier sind mögliche Gründe und was du tun kannst:</p><ol><li><strong>Spam-Ordner prüfen:</strong> Schau bitte in deinem Spam-Ordner nach. Manchmal landet unsere E-Mail dort.</li><li><strong>Anmeldung bestätigen:</strong> Stelle sicher, dass du die E-Mail mit dem Betreff <strong>\"Bestätige, dass du E-Mail-Marketing erhalten möchtest\"</strong> geöffnet und auf den Button <strong>\"Abonnieren\"</strong> geklickt hast. Erst nach dieser Bestätigung wird deine Anmeldung erfolgreich abgeschlossen.</li><li><strong>Kein Code erhalten?</strong> Falls du dennoch keinen Rabattcode erhalten hast, kontaktiere bitte unseren Kundenservice:</li></ol><p>Wir helfen dir gerne weiter!</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq-0",
+        "faq-1",
+        "e7411467-5f3e-43b0-9e59-7263a25b0407",
+        "ffdc0dc6-66ee-4438-be0b-4162d1056a35",
+        "521323ba-29d3-44dd-98ed-26bf084d24f1",
+        "74944404-aa77-4dd4-87b8-607339ee3e36",
+        "2788d8f0-61de-455f-91f3-8a55e35ac2d3",
+        "03015450-eb3b-4f88-b337-06aca43a3d35",
+        "207e11c5-2193-44e5-bcbb-4e47bb4d0264",
+        "175e6974-38ab-4175-bd7d-745a5e89a898",
+        "ad6e7c0f-c917-4d34-80b7-de026da343bf",
+        "f6dd3f1f-6b51-4bb5-9117-50d4350e00ca",
+        "e675dfda-80a9-4865-8d3a-f0fb8ef1dc1d",
+        "7c506948-54bb-47f7-a3f4-9951c3bb716d",
+        "ca86c965-5a75-4a45-95e5-7f01b7abeec0",
+        "90ca837a-0f33-4b35-a63d-3220a4468874",
+        "7762d020-74b8-4ada-819c-3269bd3713fc",
+        "ab77ae5a-9089-44d5-83ac-36db43f22f1e",
+        "cf248895-a65e-4c99-bbe7-6ca35ce3ea8e",
+        "16972948-9e1d-4a66-990e-04c6584a1a93",
+        "ad12b86a-5bdb-46c4-9812-fd023f823b47",
+        "6428e9d2-9f1a-4c45-8f3c-a08b8c9f7220",
+        "37dd39c2-ef6b-45c8-8d3d-37828a5b1c18",
+        "1ec75f29-ef85-4884-a90e-af8d6d75e99f",
+        "bade549b-f2a8-4fd5-b841-ab38536edcac",
+        "8b5859e7-87db-4a60-9c72-adea24c242e6",
+        "6cdecab7-2e24-49d7-9aeb-854797b95b99",
+        "6726c50c-43d4-40b3-a0dc-15333908cef8",
+        "cc33b80b-94e3-4884-a773-24520d86bfdf",
+        "306d5caf-97c1-4670-a0a1-c0f7e17a0571",
+        "b8acf51d-55d7-4971-a84d-9e24e107f38c",
+        "f4cad061-3843-457d-a765-53c9cb5566ae"
+      ],
+      "settings": {
+        "title": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "faq"
+  ]
+}
